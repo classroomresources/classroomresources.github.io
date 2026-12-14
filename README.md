@@ -25,3 +25,5 @@ Large games stay on R2/VPS. Until the move, iframes point at assets.unblockedgam
 4. Add cards to homepage New shelf, `/new-games/`, its category hub and `/games/` A-Z.
 5. Append URLs to `sitemap.xml` with honest lastmod; verify internal links.
 6. One commit/push; verify live + indexable; check GSC for cannibalization weekly.
+
+Thumbnail pattern (fixed 2026-12-15): mirror games use `https://assets.unblockedgamesclassroom.com/games/mirror/<slug>/catalog-cover.webp` (= .com `thumb_url()` = `game_src()` + `catalog-cover.webp`); only non-mirror editorial games use `/assets/img/games/<slug>.webp`. Card images carry an inline SVG gradient+initials onerror fallback so a missing cover never leaves a blank card.

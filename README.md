@@ -39,6 +39,7 @@ jelly-drift https://apptopia.com/google-play/app/com.Dani.JellyDrift/about ·
 apes-vs-helium https://mdtowerz.itch.io/apesvshelium ·
 melon-sandbox https://sekaiapp.com/play/store-1c2393da
 Run 3 thumbnail is referenced as run-3.webp?v=2 (old cached 404 triggered the fallback).
+Supercar Battle cover was a wrong logo image; replaced 2026-12-15 with real Supercar Battle 3D gameplay screenshot (640x400 WebP q80, referenced as supercar-battle.webp?v=2), source for provenance: https://playhop.com/kk/best-online-browser-games
 
 Header/footer (2026-12-15): sticky header with 3D gradient SVG icon tiles (logo + 9 category
 pills, no emoji/external icons), search kept; multi-column footer (brand+trust points,

@@ -1,1914 +1,1914 @@
 {
- "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-15",
- "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
- "games": [
-  {
-   "slug": "subway-surfers",
-   "title": "Subway Surfers",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 18.1,
-   "req_7d": 4107,
-   "page": "/games/subway-surfers/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/subway-surfers/index.html",
-   "thumbnail": "/assets/img/games/subway-surfers.webp",
-   "future_repo_path": "/<games-repo>/subway-surfers/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/subway-surfers.webp",
-   "thumbnail_width": 384,
-   "thumbnail_height": 240
-  },
-  {
-   "slug": "run-3",
-   "title": "Run 3",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 18.8,
-   "req_7d": 3186,
-   "page": "/games/run-3/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/run-3/index.html",
-   "thumbnail": "/assets/img/games/run-3.webp",
-   "future_repo_path": "/<games-repo>/run-3/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/run-3/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "basketball-stars",
-   "title": "Basketball Stars",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "2-player"
-   ],
-   "size_mb": 15.0,
-   "req_7d": 1719,
-   "page": "/games/basketball-stars/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/basketball-stars/index.html",
-   "thumbnail": "/assets/img/games/basketball-stars.webp",
-   "future_repo_path": "/<games-repo>/basketball-stars/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/basketball-stars.webp",
-   "thumbnail_width": 384,
-   "thumbnail_height": 240
-  },
-  {
-   "slug": "cookie-clicker",
-   "title": "Cookie Clicker",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 4.7,
-   "req_7d": 1690,
-   "page": "/games/cookie-clicker/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/cookie-clicker/index.html",
-   "thumbnail": "/assets/img/games/cookie-clicker.webp",
-   "future_repo_path": "/<games-repo>/cookie-clicker/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/cookie-clicker.webp",
-   "thumbnail_width": 384,
-   "thumbnail_height": 240
-  },
-  {
-   "slug": "magic-tiles-3",
-   "title": "Magic Tiles 3",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "music"
-   ],
-   "size_mb": 5.1,
-   "req_7d": 1527,
-   "page": "/games/magic-tiles-3/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/magic-tiles-3/index.html",
-   "thumbnail": "/assets/img/games/magic-tiles-3.webp",
-   "future_repo_path": "/<games-repo>/magic-tiles-3/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/magic-tiles-3/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "retro-bowl",
-   "title": "Retro Bowl",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "management"
-   ],
-   "size_mb": 4.3,
-   "req_7d": 1434,
-   "page": "/games/retro-bowl/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/retro-bowl/index.html",
-   "thumbnail": "/assets/img/games/retro-bowl.webp",
-   "future_repo_path": "/<games-repo>/retro-bowl/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/retro-bowl.webp",
-   "thumbnail_width": 384,
-   "thumbnail_height": 240
-  },
-  {
-   "slug": "tower-square",
-   "title": "Tower Square",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "stacking"
-   ],
-   "size_mb": 12.6,
-   "req_7d": 1411,
-   "page": "/games/tower-square/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/tower-square/index.html",
-   "thumbnail": "/assets/img/games/tower-square.webp",
-   "future_repo_path": "/<games-repo>/tower-square/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tower-square/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "among-us",
-   "title": "Among Us",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "social",
-    "2-player"
-   ],
-   "size_mb": 0.0,
-   "req_7d": 1379,
-   "page": "/games/among-us/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/among-us/index.html",
-   "thumbnail": "/assets/img/games/among-us.webp",
-   "future_repo_path": "/<games-repo>/among-us/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/among-us/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "parking-fury-2",
-   "title": "Parking Fury 2",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "driving"
-   ],
-   "size_mb": 3.4,
-   "req_7d": 1190,
-   "page": "/games/parking-fury-2/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-fury-2/index.html",
-   "thumbnail": "/assets/img/games/parking-fury-2.webp",
-   "future_repo_path": "/<games-repo>/parking-fury-2/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-fury-2/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "tunnel-rush",
-   "title": "Tunnel Rush",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 13.2,
-   "req_7d": 1014,
-   "page": "/games/tunnel-rush/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/tunnel-rush/index.html",
-   "thumbnail": "/assets/img/games/tunnel-rush.webp",
-   "future_repo_path": "/<games-repo>/tunnel-rush/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/tunnel-rush.webp",
-   "thumbnail_width": 384,
-   "thumbnail_height": 240
-  },
-  {
-   "slug": "soccer-bros-2",
-   "title": "Soccer Bros 2",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "multiplayer",
-    "2-player"
-   ],
-   "size_mb": 12.8,
-   "req_7d": 959,
-   "page": "/games/soccer-bros-2/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-bros-2/index.html",
-   "thumbnail": "/assets/img/games/soccer-bros-2.webp",
-   "future_repo_path": "/<games-repo>/soccer-bros-2/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-bros-2/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "hollow-knight",
-   "title": "Hollow Knight",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "platformer"
-   ],
-   "size_mb": 0.7,
-   "req_7d": 876,
-   "page": "/games/hollow-knight/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/index.html",
-   "thumbnail": "/assets/img/games/hollow-knight.webp",
-   "future_repo_path": "/<games-repo>/hollow-knight/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "chrome-dino",
-   "title": "Chrome Dino",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 0.2,
-   "req_7d": 872,
-   "page": "/games/chrome-dino/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/chrome-dino/index.html",
-   "thumbnail": "/assets/img/games/chrome-dino.webp",
-   "future_repo_path": "/<games-repo>/chrome-dino/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/chrome-dino.webp",
-   "thumbnail_width": 384,
-   "thumbnail_height": 240
-  },
-  {
-   "slug": "fishing-frenzy",
-   "title": "Fishing Frenzy",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 7.8,
-   "req_7d": 847,
-   "page": "/games/fishing-frenzy/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fishing-frenzy/index.html",
-   "thumbnail": "/assets/img/games/fishing-frenzy.webp",
-   "future_repo_path": "/<games-repo>/fishing-frenzy/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/fishing-frenzy/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "drift-boss",
-   "title": "Drift Boss",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "driving"
-   ],
-   "size_mb": 11.9,
-   "req_7d": 718,
-   "page": "/games/drift-boss/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/drift-boss/index.html",
-   "thumbnail": "/assets/img/games/drift-boss.webp",
-   "future_repo_path": "/<games-repo>/drift-boss/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/drift-boss/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "a-small-world-cup",
-   "title": "A Small World Cup",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "2-player"
-   ],
-   "size_mb": 3.3,
-   "req_7d": 689,
-   "page": "/games/a-small-world-cup/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/a-small-world-cup/index.html",
-   "thumbnail": "/assets/img/games/a-small-world-cup.webp",
-   "future_repo_path": "/<games-repo>/a-small-world-cup/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/a-small-world-cup/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "soccer-random",
-   "title": "Soccer Random",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "2-player",
-    "multiplayer"
-   ],
-   "size_mb": 3.4,
-   "req_7d": 681,
-   "page": "/games/soccer-random/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-random/index.html",
-   "thumbnail": "/assets/img/games/soccer-random.webp",
-   "future_repo_path": "/<games-repo>/soccer-random/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-random/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "little-alchemy-2",
-   "title": "Little Alchemy 2",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "crafting"
-   ],
-   "size_mb": 0.7,
-   "req_7d": 602,
-   "page": "/games/little-alchemy-2/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/little-alchemy-2/index.html",
-   "thumbnail": "/assets/img/games/little-alchemy-2.webp",
-   "future_repo_path": "/<games-repo>/little-alchemy-2/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/little-alchemy-2/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "defend-the-tank",
-   "title": "Defend the Tank",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "strategy"
-   ],
-   "size_mb": 5.1,
-   "req_7d": 563,
-   "page": "/games/defend-the-tank/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/defend-the-tank/index.html",
-   "thumbnail": "/assets/img/games/defend-the-tank.webp",
-   "future_repo_path": "/<games-repo>/defend-the-tank/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/defend-the-tank/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "motox3m-3",
-   "title": "Moto X3M 3",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "stunts"
-   ],
-   "size_mb": 8.7,
-   "req_7d": 553,
-   "page": "/games/motox3m-3/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/motox3m-3/index.html",
-   "thumbnail": "/assets/img/games/motox3m-3.webp",
-   "future_repo_path": "/<games-repo>/motox3m-3/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/motox3m-3/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "snake",
-   "title": "Snake",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 3.2,
-   "req_7d": 546,
-   "page": "/games/snake/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snake/index.html",
-   "thumbnail": "/assets/img/games/snake.webp",
-   "future_repo_path": "/<games-repo>/snake/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snake/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "uno",
-   "title": "UNO",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "cards",
-    "2-player"
-   ],
-   "size_mb": 9.0,
-   "req_7d": 538,
-   "page": "/games/uno/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/uno/index.html",
-   "thumbnail": "/assets/img/games/uno.webp",
-   "future_repo_path": "/<games-repo>/uno/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/uno/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "nut-simulator",
-   "title": "Nut Simulator",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 9.0,
-   "req_7d": 519,
-   "page": "/games/nut-simulator/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/nut-simulator/index.html",
-   "thumbnail": "/assets/img/games/nut-simulator.webp",
-   "future_repo_path": "/<games-repo>/nut-simulator/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/nut-simulator/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "happy-fishing",
-   "title": "Happy Fishing",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "relaxing"
-   ],
-   "size_mb": 2.4,
-   "req_7d": 518,
-   "page": "/games/happy-fishing/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/happy-fishing/index.html",
-   "thumbnail": "/assets/img/games/happy-fishing.webp",
-   "future_repo_path": "/<games-repo>/happy-fishing/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/happy-fishing/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "fireboy-and-watergirl-4",
-   "title": "Fireboy and Watergirl 4",
-   "category": "2-player-games",
-   "tags": [
-    "2-player",
-    "puzzle",
-    "platformer"
-   ],
-   "size_mb": 10.7,
-   "req_7d": 510,
-   "page": "/games/fireboy-and-watergirl-4/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fireboy-and-watergirl-4/index.html",
-   "thumbnail": "/assets/img/games/fireboy-and-watergirl-4.webp",
-   "future_repo_path": "/<games-repo>/fireboy-and-watergirl-4/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/fireboy-and-watergirl-4/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "pizza-clicker",
-   "title": "Pizza Clicker",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 3.4,
-   "req_7d": 471,
-   "page": "/games/pizza-clicker/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/pizza-clicker/index.html",
-   "thumbnail": "/assets/img/games/pizza-clicker.webp",
-   "future_repo_path": "/<games-repo>/pizza-clicker/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/pizza-clicker/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "drag-racing-club",
-   "title": "Drag Racing Club",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "cars"
-   ],
-   "size_mb": 5.7,
-   "req_7d": 443,
-   "page": "/games/drag-racing-club/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/drag-racing-club/index.html",
-   "thumbnail": "/assets/img/games/drag-racing-club.webp",
-   "future_repo_path": "/<games-repo>/drag-racing-club/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/drag-racing-club/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "world-s-hardest-game",
-   "title": "World's Hardest Game",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 6.3,
-   "req_7d": 428,
-   "page": "/games/world-s-hardest-game/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game/index.html",
-   "thumbnail": "/assets/img/games/world-s-hardest-game.webp",
-   "future_repo_path": "/<games-repo>/world-s-hardest-game/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game/catalog-cover.webp",
-   "thumbnail_width": 800,
-   "thumbnail_height": 457
-  },
-  {
-   "slug": "table-tennis-tour",
-   "title": "Table Tennis Tour",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "arcade"
-   ],
-   "size_mb": 4.3,
-   "req_7d": 388,
-   "page": "/games/table-tennis-tour/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/table-tennis-tour/index.html",
-   "thumbnail": "/assets/img/games/table-tennis-tour.webp",
-   "future_repo_path": "/<games-repo>/table-tennis-tour/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/table-tennis-tour/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "parking-rush",
-   "title": "Parking Rush",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "parking"
-   ],
-   "size_mb": 2.8,
-   "req_7d": 381,
-   "page": "/games/parking-rush/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-rush/index.html",
-   "thumbnail": "/assets/img/games/parking-rush.webp",
-   "future_repo_path": "/<games-repo>/parking-rush/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-rush/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "cannon-basketball-4",
-   "title": "Cannon Basketball 4",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "puzzle"
-   ],
-   "size_mb": 6.0,
-   "req_7d": 369,
-   "page": "/games/cannon-basketball-4/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/cannon-basketball-4/index.html",
-   "thumbnail": "/assets/img/games/cannon-basketball-4.webp",
-   "future_repo_path": "/<games-repo>/cannon-basketball-4/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/cannon-basketball-4/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "drive-mad",
-   "title": "Drive Mad",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "physics"
-   ],
-   "size_mb": 2.9,
-   "req_7d": 363,
-   "page": "/games/drive-mad/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/drive-mad/index.html",
-   "thumbnail": "/assets/img/games/drive-mad.webp",
-   "future_repo_path": "/<games-repo>/drive-mad/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/drive-mad/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "snow-rider",
-   "title": "Snow Rider",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "winter"
-   ],
-   "size_mb": 13.2,
-   "req_7d": 343,
-   "page": "/games/snow-rider/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rider/index.html",
-   "thumbnail": "/assets/img/games/snow-rider.webp",
-   "future_repo_path": "/<games-repo>/snow-rider/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rider/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "deltarune",
-   "title": "Deltarune",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "rpg"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 329,
-   "page": "/games/deltarune/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/deltarune/index.html",
-   "thumbnail": "/assets/img/games/deltarune.webp",
-   "future_repo_path": "/<games-repo>/deltarune/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/deltarune/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "jelly-drift",
-   "title": "Jelly Drift",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "drift"
-   ],
-   "size_mb": 0.3,
-   "req_7d": 312,
-   "page": "/games/jelly-drift/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/jelly-drift/index.html",
-   "thumbnail": "/assets/img/games/jelly-drift.webp",
-   "future_repo_path": "/<games-repo>/jelly-drift/",
-   "added": "2026-12-15",
-   "thumbnail_source": null,
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "a-game-about-feeding-a-black-hole",
-   "title": "A Game About Feeding a Black Hole",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "physics"
-   ],
-   "size_mb": 0.4,
-   "req_7d": 311,
-   "page": "/games/a-game-about-feeding-a-black-hole/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/a-game-about-feeding-a-black-hole/index.html",
-   "thumbnail": "/assets/img/games/a-game-about-feeding-a-black-hole.webp",
-   "future_repo_path": "/<games-repo>/a-game-about-feeding-a-black-hole/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/a-game-about-feeding-a-black-hole/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "crossy-road",
-   "title": "Crossy Road",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "arcade"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 302,
-   "page": "/games/crossy-road/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/crossy-road/index.html",
-   "thumbnail": "/assets/img/games/crossy-road.webp",
-   "future_repo_path": "/<games-repo>/crossy-road/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/crossy-road/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "hover-racer-drive",
-   "title": "Hover Racer Drive",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "future"
-   ],
-   "size_mb": 17.6,
-   "req_7d": 299,
-   "page": "/games/hover-racer-drive/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hover-racer-drive/index.html",
-   "thumbnail": "/assets/img/games/hover-racer-drive.webp",
-   "future_repo_path": "/<games-repo>/hover-racer-drive/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hover-racer-drive/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "rocket-league-2d",
-   "title": "Rocket League 2D",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "cars",
-    "2-player"
-   ],
-   "size_mb": 3.3,
-   "req_7d": 295,
-   "page": "/games/rocket-league-2d/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-league-2d/index.html",
-   "thumbnail": "/assets/img/games/rocket-league-2d.webp",
-   "future_repo_path": "/<games-repo>/rocket-league-2d/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-league-2d/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "recoil",
-   "title": "Recoil",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "shooter"
-   ],
-   "size_mb": 3.0,
-   "req_7d": 287,
-   "page": "/games/recoil/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/recoil/index.html",
-   "thumbnail": "/assets/img/games/recoil.webp",
-   "future_repo_path": "/<games-repo>/recoil/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/recoil/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "guess-the-flag",
-   "title": "Guess the Flag",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "geography"
-   ],
-   "size_mb": 0.8,
-   "req_7d": 284,
-   "page": "/games/guess-the-flag/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/guess-the-flag/index.html",
-   "thumbnail": "/assets/img/games/guess-the-flag.webp",
-   "future_repo_path": "/<games-repo>/guess-the-flag/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/guess-the-flag/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "football-aim",
-   "title": "Football Aim",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "football"
-   ],
-   "size_mb": 4.7,
-   "req_7d": 283,
-   "page": "/games/football-aim/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/football-aim/index.html",
-   "thumbnail": "/assets/img/games/football-aim.webp",
-   "future_repo_path": "/<games-repo>/football-aim/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/football-aim/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "spiral-roll",
-   "title": "Spiral Roll",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 7.8,
-   "req_7d": 278,
-   "page": "/games/spiral-roll/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/spiral-roll/index.html",
-   "thumbnail": "/assets/img/games/spiral-roll.webp",
-   "future_repo_path": "/<games-repo>/spiral-roll/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/spiral-roll/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "doodle-baseball",
-   "title": "Doodle Baseball",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "baseball"
-   ],
-   "size_mb": 8.4,
-   "req_7d": 265,
-   "page": "/games/doodle-baseball/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-baseball/index.html",
-   "thumbnail": "/assets/img/games/doodle-baseball.webp",
-   "future_repo_path": "/<games-repo>/doodle-baseball/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-baseball/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "hill-climb-racing-lite",
-   "title": "Hill Climb Racing Lite",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "physics"
-   ],
-   "size_mb": 9.3,
-   "req_7d": 263,
-   "page": "/games/hill-climb-racing-lite/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hill-climb-racing-lite/index.html",
-   "thumbnail": "/assets/img/games/hill-climb-racing-lite.webp",
-   "future_repo_path": "/<games-repo>/hill-climb-racing-lite/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hill-climb-racing-lite/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "monkey-mart",
-   "title": "Monkey Mart",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "management"
-   ],
-   "size_mb": 6.5,
-   "req_7d": 260,
-   "page": "/games/monkey-mart/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-mart/index.html",
-   "thumbnail": "/assets/img/games/monkey-mart.webp",
-   "future_repo_path": "/<games-repo>/monkey-mart/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-mart/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "spend-jeff-bezos-money",
-   "title": "Spend Jeff Bezos Money",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "clicker"
-   ],
-   "size_mb": 18.6,
-   "req_7d": 251,
-   "page": "/games/spend-jeff-bezos-money/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/spend-jeff-bezos-money/index.html",
-   "thumbnail": "/assets/img/games/spend-jeff-bezos-money.webp",
-   "future_repo_path": "/<games-repo>/spend-jeff-bezos-money/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/spend-jeff-bezos-money/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "sandspiel",
-   "title": "Sandspiel",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "sandbox"
-   ],
-   "size_mb": 1.2,
-   "req_7d": 248,
-   "page": "/games/sandspiel/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sandspiel/index.html",
-   "thumbnail": "/assets/img/games/sandspiel.webp",
-   "future_repo_path": "/<games-repo>/sandspiel/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sandspiel/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "world-s-hardest-game-2",
-   "title": "World's Hardest Game 2",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 6.3,
-   "req_7d": 244,
-   "page": "/games/world-s-hardest-game-2/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game-2/index.html",
-   "thumbnail": "/assets/img/games/world-s-hardest-game-2.webp",
-   "future_repo_path": "/<games-repo>/world-s-hardest-game-2/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game-2/catalog-cover.webp",
-   "thumbnail_width": 800,
-   "thumbnail_height": 457
-  },
-  {
-   "slug": "bomb-pass",
-   "title": "Bomb Pass",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "2-player"
-   ],
-   "size_mb": 0.7,
-   "req_7d": 233,
-   "page": "/games/bomb-pass/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/bomb-pass/index.html",
-   "thumbnail": "/assets/img/games/bomb-pass.webp",
-   "future_repo_path": "/<games-repo>/bomb-pass/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bomb-pass/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "rooftop-snipers",
-   "title": "Rooftop Snipers",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "2-player"
-   ],
-   "size_mb": 8.5,
-   "req_7d": 226,
-   "page": "/games/rooftop-snipers/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/rooftop-snipers/index.html",
-   "thumbnail": "/assets/img/games/rooftop-snipers.webp",
-   "future_repo_path": "/<games-repo>/rooftop-snipers/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/rooftop-snipers/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "candy-jump",
-   "title": "Candy Jump",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "platformer"
-   ],
-   "size_mb": 0.7,
-   "req_7d": 221,
-   "page": "/games/candy-jump/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/candy-jump/index.html",
-   "thumbnail": "/assets/img/games/candy-jump.webp",
-   "future_repo_path": "/<games-repo>/candy-jump/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/candy-jump/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "block-blast",
-   "title": "Block Blast",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "blocks"
-   ],
-   "size_mb": 10.3,
-   "req_7d": 220,
-   "page": "/games/block-blast/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/block-blast/index.html",
-   "thumbnail": "/assets/img/games/block-blast.webp",
-   "future_repo_path": "/<games-repo>/block-blast/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/block-blast/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "idle-lumber-inc",
-   "title": "Idle Lumber Inc",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 0.4,
-   "req_7d": 218,
-   "page": "/games/idle-lumber-inc/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/idle-lumber-inc/index.html",
-   "thumbnail": "/assets/img/games/idle-lumber-inc.webp",
-   "future_repo_path": "/<games-repo>/idle-lumber-inc/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/idle-lumber-inc/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "sonic-2-community-s-cut",
-   "title": "Sonic 2 Community's Cut",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "platformer"
-   ],
-   "size_mb": 5.8,
-   "req_7d": 216,
-   "page": "/games/sonic-2-community-s-cut/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-2-community-s-cut/index.html",
-   "thumbnail": "/assets/img/games/sonic-2-community-s-cut.webp",
-   "future_repo_path": "/<games-repo>/sonic-2-community-s-cut/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-2-community-s-cut/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "supercar-battle",
-   "title": "Supercar Battle",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "cars"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 213,
-   "page": "/games/supercar-battle/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/supercar-battle/index.html",
-   "thumbnail": "/assets/img/games/supercar-battle.webp",
-   "future_repo_path": "/<games-repo>/supercar-battle/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/supercar-battle/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "sonic-revert",
-   "title": "Sonic Revert",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "platformer"
-   ],
-   "size_mb": 14.9,
-   "req_7d": 210,
-   "page": "/games/sonic-revert/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-revert/index.html",
-   "thumbnail": "/assets/img/games/sonic-revert.webp",
-   "future_repo_path": "/<games-repo>/sonic-revert/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-revert/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "ages-of-conflict",
-   "title": "Ages of Conflict",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "strategy"
-   ],
-   "size_mb": 0.0,
-   "req_7d": 209,
-   "page": "/games/ages-of-conflict/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/ages-of-conflict/index.html",
-   "thumbnail": "/assets/img/games/ages-of-conflict.webp",
-   "future_repo_path": "/<games-repo>/ages-of-conflict/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/ages-of-conflict/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "fancy-pants-adventure",
-   "title": "Fancy Pants Adventure",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "platformer"
-   ],
-   "size_mb": 10.7,
-   "req_7d": 208,
-   "page": "/games/fancy-pants-adventure/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fancy-pants-adventure/index.html",
-   "thumbnail": "/assets/img/games/fancy-pants-adventure.webp",
-   "future_repo_path": "/<games-repo>/fancy-pants-adventure/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/fancy-pants-adventure/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "doodle-cricket",
-   "title": "Doodle Cricket",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "cricket"
-   ],
-   "size_mb": 1.0,
-   "req_7d": 207,
-   "page": "/games/doodle-cricket/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-cricket/index.html",
-   "thumbnail": "/assets/img/games/doodle-cricket.webp",
-   "future_repo_path": "/<games-repo>/doodle-cricket/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-cricket/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "planet-clicker",
-   "title": "Planet Clicker",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 7.7,
-   "req_7d": 205,
-   "page": "/games/planet-clicker/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/planet-clicker/index.html",
-   "thumbnail": "/assets/img/games/planet-clicker.webp",
-   "future_repo_path": "/<games-repo>/planet-clicker/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/planet-clicker/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "basket-random",
-   "title": "Basket Random",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "2-player"
-   ],
-   "size_mb": 0.5,
-   "req_7d": 204,
-   "page": "/games/basket-random/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-random/index.html",
-   "thumbnail": "/assets/img/games/basket-random.webp",
-   "future_repo_path": "/<games-repo>/basket-random/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-random/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "archers",
-   "title": "Archers",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "2-player"
-   ],
-   "size_mb": 7.8,
-   "req_7d": 201,
-   "page": "/games/archers/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/archers/index.html",
-   "thumbnail": "/assets/img/games/archers.webp",
-   "future_repo_path": "/<games-repo>/archers/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/archers/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "death-run-3d",
-   "title": "Death Run 3D",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 6.3,
-   "req_7d": 197,
-   "page": "/games/death-run-3d/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/death-run-3d/index.html",
-   "thumbnail": "/assets/img/games/death-run-3d.webp",
-   "future_repo_path": "/<games-repo>/death-run-3d/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/death-run-3d/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "house-of-hazards",
-   "title": "House of Hazards",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "2-player"
-   ],
-   "size_mb": 13.2,
-   "req_7d": 195,
-   "page": "/games/house-of-hazards/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/house-of-hazards/index.html",
-   "thumbnail": "/assets/img/games/house-of-hazards.webp",
-   "future_repo_path": "/<games-repo>/house-of-hazards/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/house-of-hazards/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "sandboxels",
-   "title": "Sandboxels",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "sandbox"
-   ],
-   "size_mb": 2.1,
-   "req_7d": 194,
-   "page": "/games/sandboxels/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sandboxels/index.html",
-   "thumbnail": "/assets/img/games/sandboxels.webp",
-   "future_repo_path": "/<games-repo>/sandboxels/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sandboxels/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "plinko",
-   "title": "Plinko",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 0.9,
-   "req_7d": 194,
-   "page": "/games/plinko/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/plinko/index.html",
-   "thumbnail": "/assets/img/games/plinko.webp",
-   "future_repo_path": "/<games-repo>/plinko/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/plinko/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "2048-cupcakes",
-   "title": "2048 Cupcakes",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "numbers"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 194,
-   "page": "/games/2048-cupcakes/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-cupcakes/index.html",
-   "thumbnail": "/assets/img/games/2048-cupcakes.webp",
-   "future_repo_path": "/<games-repo>/2048-cupcakes/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-cupcakes/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "connect-3",
-   "title": "Connect 3",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "match"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 193,
-   "page": "/games/connect-3/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/connect-3/index.html",
-   "thumbnail": "/assets/img/games/connect-3.webp",
-   "future_repo_path": "/<games-repo>/connect-3/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/connect-3/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "blob-eater",
-   "title": "Blob Eater",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "arcade"
-   ],
-   "size_mb": 16.0,
-   "req_7d": 190,
-   "page": "/games/blob-eater/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/blob-eater/index.html",
-   "thumbnail": "/assets/img/games/blob-eater.webp",
-   "future_repo_path": "/<games-repo>/blob-eater/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/blob-eater/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "big-shot-boxing",
-   "title": "Big Shot Boxing",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "boxing"
-   ],
-   "size_mb": 8.4,
-   "req_7d": 188,
-   "page": "/games/big-shot-boxing/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/big-shot-boxing/index.html",
-   "thumbnail": "/assets/img/games/big-shot-boxing.webp",
-   "future_repo_path": "/<games-repo>/big-shot-boxing/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/big-shot-boxing/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "bloxors",
-   "title": "Bloxors",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "blocks"
-   ],
-   "size_mb": 9.0,
-   "req_7d": 187,
-   "page": "/games/bloxors/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxors/index.html",
-   "thumbnail": "/assets/img/games/bloxors.webp",
-   "future_repo_path": "/<games-repo>/bloxors/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxors/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "apes-vs-helium",
-   "title": "Apes vs Helium",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "physics"
-   ],
-   "size_mb": 0.8,
-   "req_7d": 186,
-   "page": "/games/apes-vs-helium/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/apes-vs-helium/index.html",
-   "thumbnail": "/assets/img/games/apes-vs-helium.webp",
-   "future_repo_path": "/<games-repo>/apes-vs-helium/",
-   "added": "2026-12-15",
-   "thumbnail_source": null,
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "flip-rush",
-   "title": "Flip Rush",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "stunts"
-   ],
-   "size_mb": 1.0,
-   "req_7d": 185,
-   "page": "/games/flip-rush/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/flip-rush/index.html",
-   "thumbnail": "/assets/img/games/flip-rush.webp",
-   "future_repo_path": "/<games-repo>/flip-rush/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/flip-rush/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "snowball-io",
-   "title": "Snowball.io",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "io"
-   ],
-   "size_mb": 17.4,
-   "req_7d": 183,
-   "page": "/games/snowball-io/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snowball-io/index.html",
-   "thumbnail": "/assets/img/games/snowball-io.webp",
-   "future_repo_path": "/<games-repo>/snowball-io/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snowball-io/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "knights-arena",
-   "title": "Knights Arena",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "arena"
-   ],
-   "size_mb": 0.8,
-   "req_7d": 183,
-   "page": "/games/knights-arena/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/knights-arena/index.html",
-   "thumbnail": "/assets/img/games/knights-arena.webp",
-   "future_repo_path": "/<games-repo>/knights-arena/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/knights-arena/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "solitare",
-   "title": "Solitaire",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "cards"
-   ],
-   "size_mb": 0.4,
-   "req_7d": 180,
-   "page": "/games/solitare/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/solitare/index.html",
-   "thumbnail": "/assets/img/games/solitare.webp",
-   "future_repo_path": "/<games-repo>/solitare/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/solitare/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "papa-s-pizzaria",
-   "title": "Papa's Pizzeria",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "management"
-   ],
-   "size_mb": 9.6,
-   "req_7d": 178,
-   "page": "/games/papa-s-pizzaria/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/papa-s-pizzaria/index.html",
-   "thumbnail": "/assets/img/games/papa-s-pizzaria.webp",
-   "future_repo_path": "/<games-repo>/papa-s-pizzaria/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/papa-s-pizzaria/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "axis-football-league",
-   "title": "Axis Football League",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "football"
-   ],
-   "size_mb": 13.2,
-   "req_7d": 176,
-   "page": "/games/axis-football-league/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/axis-football-league/index.html",
-   "thumbnail": "/assets/img/games/axis-football-league.webp",
-   "future_repo_path": "/<games-repo>/axis-football-league/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/axis-football-league/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "tunnel-rush-2",
-   "title": "Tunnel Rush 2",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 0.4,
-   "req_7d": 175,
-   "page": "/games/tunnel-rush-2/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/tunnel-rush-2/index.html",
-   "thumbnail": "/assets/img/games/tunnel-rush-2.webp",
-   "future_repo_path": "/<games-repo>/tunnel-rush-2/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tunnel-rush-2/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "pac-man-2027",
-   "title": "Pac-Man 2027",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 0.2,
-   "req_7d": 174,
-   "page": "/games/pac-man-2027/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/pac-man-2027/index.html",
-   "thumbnail": "/assets/img/games/pac-man-2027.webp",
-   "future_repo_path": "/<games-repo>/pac-man-2027/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/pac-man-2027/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "snow-rush-3d",
-   "title": "Snow Rush 3D",
-   "category": "racing-games",
-   "tags": [
-    "racing",
-    "winter"
-   ],
-   "size_mb": 15.9,
-   "req_7d": 173,
-   "page": "/games/snow-rush-3d/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rush-3d/index.html",
-   "thumbnail": "/assets/img/games/snow-rush-3d.webp",
-   "future_repo_path": "/<games-repo>/snow-rush-3d/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rush-3d/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "elastic-man",
-   "title": "Elastic Man",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "sandbox"
-   ],
-   "size_mb": 0.5,
-   "req_7d": 173,
-   "page": "/games/elastic-man/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-man/index.html",
-   "thumbnail": "/assets/img/games/elastic-man.webp",
-   "future_repo_path": "/<games-repo>/elastic-man/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-man/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "stickman-arena",
-   "title": "Stickman Arena",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "arena"
-   ],
-   "size_mb": 0.2,
-   "req_7d": 173,
-   "page": "/games/stickman-arena/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/stickman-arena/index.html",
-   "thumbnail": "/assets/img/games/stickman-arena.webp",
-   "future_repo_path": "/<games-repo>/stickman-arena/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/stickman-arena/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "minecraft-pocket-edition",
-   "title": "Minecraft Pocket Edition",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "sandbox"
-   ],
-   "size_mb": 13.1,
-   "req_7d": 172,
-   "page": "/games/minecraft-pocket-edition/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/minecraft-pocket-edition/index.html",
-   "thumbnail": "/assets/img/games/minecraft-pocket-edition.webp",
-   "future_repo_path": "/<games-repo>/minecraft-pocket-edition/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/minecraft-pocket-edition/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "bee-swarm-simulator-unblocked",
-   "title": "Bee Swarm Simulator",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 3.3,
-   "req_7d": 171,
-   "page": "/games/bee-swarm-simulator-unblocked/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/bee-swarm-simulator-unblocked/index.html",
-   "thumbnail": "/assets/img/games/bee-swarm-simulator-unblocked.webp",
-   "future_repo_path": "/<games-repo>/bee-swarm-simulator-unblocked/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bee-swarm-simulator-unblocked/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "monkey-clicker",
-   "title": "Monkey Clicker",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 0.6,
-   "req_7d": 169,
-   "page": "/games/monkey-clicker/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-clicker/index.html",
-   "thumbnail": "/assets/img/games/monkey-clicker.webp",
-   "future_repo_path": "/<games-repo>/monkey-clicker/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-clicker/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "burger-clicker",
-   "title": "Burger Clicker",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "idle"
-   ],
-   "size_mb": 2.0,
-   "req_7d": 167,
-   "page": "/games/burger-clicker/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/burger-clicker/index.html",
-   "thumbnail": "/assets/img/games/burger-clicker.webp",
-   "future_repo_path": "/<games-repo>/burger-clicker/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/burger-clicker/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "google-snake",
-   "title": "Google Snake",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "arcade"
-   ],
-   "size_mb": 0.8,
-   "req_7d": 166,
-   "page": "/games/google-snake/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/google-snake/index.html",
-   "thumbnail": "/assets/img/games/google-snake.webp",
-   "future_repo_path": "/<games-repo>/google-snake/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/google-snake/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "mini-putt",
-   "title": "Mini Putt",
-   "category": "sports-games",
-   "tags": [
-    "sports",
-    "golf"
-   ],
-   "size_mb": 7.6,
-   "req_7d": 165,
-   "page": "/games/mini-putt/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/mini-putt/index.html",
-   "thumbnail": "/assets/img/games/mini-putt.webp",
-   "future_repo_path": "/<games-repo>/mini-putt/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/mini-putt/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "space-invaders",
-   "title": "Space Invaders",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "arcade"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 164,
-   "page": "/games/space-invaders/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/space-invaders/index.html",
-   "thumbnail": "/assets/img/games/space-invaders.webp",
-   "future_repo_path": "/<games-repo>/space-invaders/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/space-invaders/catalog-cover.webp",
-   "thumbnail_width": 1280,
-   "thumbnail_height": 720
-  },
-  {
-   "slug": "melon-sandbox",
-   "title": "Melon Sandbox",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "sandbox"
-   ],
-   "size_mb": 1.0,
-   "req_7d": 163,
-   "page": "/games/melon-sandbox/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/melon-sandbox/index.html",
-   "thumbnail": "/assets/img/games/melon-sandbox.webp",
-   "future_repo_path": "/<games-repo>/melon-sandbox/",
-   "added": "2026-12-15",
-   "thumbnail_source": null,
-   "thumbnail_width": 640,
-   "thumbnail_height": 400
-  },
-  {
-   "slug": "territorial-io",
-   "title": "Territorial.io",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "strategy",
-    "io"
-   ],
-   "size_mb": 1.5,
-   "req_7d": 156,
-   "page": "/games/territorial-io/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/territorial-io/index.html",
-   "thumbnail": "/assets/img/games/territorial-io.webp",
-   "future_repo_path": "/<games-repo>/territorial-io/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/territorial-io/catalog-cover.webp",
-   "thumbnail_width": 800,
-   "thumbnail_height": 457
-  },
-  {
-   "slug": "tug-of-war",
-   "title": "Tug of War",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "2-player"
-   ],
-   "size_mb": 0.2,
-   "req_7d": 149,
-   "page": "/games/tug-of-war/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/tug-of-war/index.html",
-   "thumbnail": "/assets/img/games/tug-of-war.webp",
-   "future_repo_path": "/<games-repo>/tug-of-war/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tug-of-war/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "zombs-royale",
-   "title": "Zombs Royale",
-   "category": "multiplayer-games",
-   "tags": [
-    "multiplayer",
-    "io"
-   ],
-   "size_mb": 0.2,
-   "req_7d": 147,
-   "page": "/games/zombs-royale/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/zombs-royale/index.html",
-   "thumbnail": "/assets/img/games/zombs-royale.webp",
-   "future_repo_path": "/<games-repo>/zombs-royale/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/zombs-royale/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "wordle",
-   "title": "Wordle",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "words"
-   ],
-   "size_mb": 0.1,
-   "req_7d": 123,
-   "page": "/games/wordle/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/wordle/index.html",
-   "thumbnail": "/assets/img/games/wordle.webp",
-   "future_repo_path": "/<games-repo>/wordle/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/wordle/catalog-cover.webp",
-   "thumbnail_width": 640,
-   "thumbnail_height": 360
-  },
-  {
-   "slug": "slope-2",
-   "title": "Slope 2",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "runner"
-   ],
-   "size_mb": 7.8,
-   "req_7d": 105,
-   "page": "/games/slope-2/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/slope-2/index.html",
-   "thumbnail": "/assets/img/games/slope-2.webp",
-   "future_repo_path": "/<games-repo>/slope-2/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/slope-2/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "learn-to-fly",
-   "title": "Learn to Fly",
-   "category": "action-games",
-   "tags": [
-    "action",
-    "physics"
-   ],
-   "size_mb": 7.7,
-   "req_7d": 72,
-   "page": "/games/learn-to-fly/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/learn-to-fly/index.html",
-   "thumbnail": "/assets/img/games/learn-to-fly.webp",
-   "future_repo_path": "/<games-repo>/learn-to-fly/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/learn-to-fly/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "impossible-quiz",
-   "title": "Impossible Quiz",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "quiz"
-   ],
-   "size_mb": 11.7,
-   "req_7d": 60,
-   "page": "/games/impossible-quiz/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/impossible-quiz/index.html",
-   "thumbnail": "/assets/img/games/impossible-quiz.webp",
-   "future_repo_path": "/<games-repo>/impossible-quiz/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/impossible-quiz/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  },
-  {
-   "slug": "minesweeper",
-   "title": "Minesweeper",
-   "category": "puzzle-games",
-   "tags": [
-    "puzzle",
-    "logic"
-   ],
-   "size_mb": 0.3,
-   "req_7d": 31,
-   "page": "/games/minesweeper/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/index.html",
-   "thumbnail": "/assets/img/games/minesweeper.webp",
-   "future_repo_path": "/<games-repo>/minesweeper/",
-   "added": "2026-12-15",
-   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/catalog-cover.webp",
-   "thumbnail_width": 480,
-   "thumbnail_height": 300
-  }
- ]
+  "site": "https://unblockedgamesclassroom.github.io",
+  "updated": "2026-12-15",
+  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
+  "games": [
+    {
+      "slug": "subway-surfers",
+      "title": "Subway Surfers",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 18.1,
+      "req_7d": 4107,
+      "page": "/games/subway-surfers/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/subway-surfers/index.html",
+      "thumbnail": "/assets/img/games/subway-surfers.webp",
+      "future_repo_path": "/<games-repo>/subway-surfers/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/subway-surfers.webp",
+      "thumbnail_width": 384,
+      "thumbnail_height": 240
+    },
+    {
+      "slug": "run-3",
+      "title": "Run 3",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 18.8,
+      "req_7d": 3186,
+      "page": "/games/run-3/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/run-3/index.html",
+      "thumbnail": "/assets/img/games/run-3.webp?v=2",
+      "future_repo_path": "/<games-repo>/run-3/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/run-3/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "basketball-stars",
+      "title": "Basketball Stars",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "2-player"
+      ],
+      "size_mb": 15.0,
+      "req_7d": 1719,
+      "page": "/games/basketball-stars/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/basketball-stars/index.html",
+      "thumbnail": "/assets/img/games/basketball-stars.webp",
+      "future_repo_path": "/<games-repo>/basketball-stars/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/basketball-stars.webp",
+      "thumbnail_width": 384,
+      "thumbnail_height": 240
+    },
+    {
+      "slug": "cookie-clicker",
+      "title": "Cookie Clicker",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 4.7,
+      "req_7d": 1690,
+      "page": "/games/cookie-clicker/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/cookie-clicker/index.html",
+      "thumbnail": "/assets/img/games/cookie-clicker.webp",
+      "future_repo_path": "/<games-repo>/cookie-clicker/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/cookie-clicker.webp",
+      "thumbnail_width": 384,
+      "thumbnail_height": 240
+    },
+    {
+      "slug": "magic-tiles-3",
+      "title": "Magic Tiles 3",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "music"
+      ],
+      "size_mb": 5.1,
+      "req_7d": 1527,
+      "page": "/games/magic-tiles-3/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/magic-tiles-3/index.html",
+      "thumbnail": "/assets/img/games/magic-tiles-3.webp",
+      "future_repo_path": "/<games-repo>/magic-tiles-3/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/magic-tiles-3/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "retro-bowl",
+      "title": "Retro Bowl",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "management"
+      ],
+      "size_mb": 4.3,
+      "req_7d": 1434,
+      "page": "/games/retro-bowl/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/retro-bowl/index.html",
+      "thumbnail": "/assets/img/games/retro-bowl.webp",
+      "future_repo_path": "/<games-repo>/retro-bowl/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/retro-bowl.webp",
+      "thumbnail_width": 384,
+      "thumbnail_height": 240
+    },
+    {
+      "slug": "tower-square",
+      "title": "Tower Square",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "stacking"
+      ],
+      "size_mb": 12.6,
+      "req_7d": 1411,
+      "page": "/games/tower-square/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/tower-square/index.html",
+      "thumbnail": "/assets/img/games/tower-square.webp",
+      "future_repo_path": "/<games-repo>/tower-square/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tower-square/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "among-us",
+      "title": "Among Us",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "social",
+        "2-player"
+      ],
+      "size_mb": 0.0,
+      "req_7d": 1379,
+      "page": "/games/among-us/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/among-us/index.html",
+      "thumbnail": "/assets/img/games/among-us.webp",
+      "future_repo_path": "/<games-repo>/among-us/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/among-us/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "parking-fury-2",
+      "title": "Parking Fury 2",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving"
+      ],
+      "size_mb": 3.4,
+      "req_7d": 1190,
+      "page": "/games/parking-fury-2/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-fury-2/index.html",
+      "thumbnail": "/assets/img/games/parking-fury-2.webp",
+      "future_repo_path": "/<games-repo>/parking-fury-2/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-fury-2/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "tunnel-rush",
+      "title": "Tunnel Rush",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 13.2,
+      "req_7d": 1014,
+      "page": "/games/tunnel-rush/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/tunnel-rush/index.html",
+      "thumbnail": "/assets/img/games/tunnel-rush.webp",
+      "future_repo_path": "/<games-repo>/tunnel-rush/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/tunnel-rush.webp",
+      "thumbnail_width": 384,
+      "thumbnail_height": 240
+    },
+    {
+      "slug": "soccer-bros-2",
+      "title": "Soccer Bros 2",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "multiplayer",
+        "2-player"
+      ],
+      "size_mb": 12.8,
+      "req_7d": 959,
+      "page": "/games/soccer-bros-2/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-bros-2/index.html",
+      "thumbnail": "/assets/img/games/soccer-bros-2.webp",
+      "future_repo_path": "/<games-repo>/soccer-bros-2/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-bros-2/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "hollow-knight",
+      "title": "Hollow Knight",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "platformer"
+      ],
+      "size_mb": 0.7,
+      "req_7d": 876,
+      "page": "/games/hollow-knight/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/index.html",
+      "thumbnail": "/assets/img/games/hollow-knight.webp",
+      "future_repo_path": "/<games-repo>/hollow-knight/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "chrome-dino",
+      "title": "Chrome Dino",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 0.2,
+      "req_7d": 872,
+      "page": "/games/chrome-dino/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/chrome-dino/index.html",
+      "thumbnail": "/assets/img/games/chrome-dino.webp",
+      "future_repo_path": "/<games-repo>/chrome-dino/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/assets/img/games/chrome-dino.webp",
+      "thumbnail_width": 384,
+      "thumbnail_height": 240
+    },
+    {
+      "slug": "fishing-frenzy",
+      "title": "Fishing Frenzy",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 7.8,
+      "req_7d": 847,
+      "page": "/games/fishing-frenzy/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fishing-frenzy/index.html",
+      "thumbnail": "/assets/img/games/fishing-frenzy.webp",
+      "future_repo_path": "/<games-repo>/fishing-frenzy/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/fishing-frenzy/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "drift-boss",
+      "title": "Drift Boss",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving"
+      ],
+      "size_mb": 11.9,
+      "req_7d": 718,
+      "page": "/games/drift-boss/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/drift-boss/index.html",
+      "thumbnail": "/assets/img/games/drift-boss.webp",
+      "future_repo_path": "/<games-repo>/drift-boss/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/drift-boss/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "a-small-world-cup",
+      "title": "A Small World Cup",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "2-player"
+      ],
+      "size_mb": 3.3,
+      "req_7d": 689,
+      "page": "/games/a-small-world-cup/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/a-small-world-cup/index.html",
+      "thumbnail": "/assets/img/games/a-small-world-cup.webp",
+      "future_repo_path": "/<games-repo>/a-small-world-cup/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/a-small-world-cup/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "soccer-random",
+      "title": "Soccer Random",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "2-player",
+        "multiplayer"
+      ],
+      "size_mb": 3.4,
+      "req_7d": 681,
+      "page": "/games/soccer-random/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-random/index.html",
+      "thumbnail": "/assets/img/games/soccer-random.webp",
+      "future_repo_path": "/<games-repo>/soccer-random/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-random/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "little-alchemy-2",
+      "title": "Little Alchemy 2",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "crafting"
+      ],
+      "size_mb": 0.7,
+      "req_7d": 602,
+      "page": "/games/little-alchemy-2/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/little-alchemy-2/index.html",
+      "thumbnail": "/assets/img/games/little-alchemy-2.webp",
+      "future_repo_path": "/<games-repo>/little-alchemy-2/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/little-alchemy-2/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "defend-the-tank",
+      "title": "Defend the Tank",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "strategy"
+      ],
+      "size_mb": 5.1,
+      "req_7d": 563,
+      "page": "/games/defend-the-tank/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/defend-the-tank/index.html",
+      "thumbnail": "/assets/img/games/defend-the-tank.webp",
+      "future_repo_path": "/<games-repo>/defend-the-tank/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/defend-the-tank/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "motox3m-3",
+      "title": "Moto X3M 3",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "stunts"
+      ],
+      "size_mb": 8.7,
+      "req_7d": 553,
+      "page": "/games/motox3m-3/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/motox3m-3/index.html",
+      "thumbnail": "/assets/img/games/motox3m-3.webp",
+      "future_repo_path": "/<games-repo>/motox3m-3/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/motox3m-3/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "snake",
+      "title": "Snake",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 3.2,
+      "req_7d": 546,
+      "page": "/games/snake/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snake/index.html",
+      "thumbnail": "/assets/img/games/snake.webp",
+      "future_repo_path": "/<games-repo>/snake/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snake/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "uno",
+      "title": "UNO",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "cards",
+        "2-player"
+      ],
+      "size_mb": 9.0,
+      "req_7d": 538,
+      "page": "/games/uno/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/uno/index.html",
+      "thumbnail": "/assets/img/games/uno.webp",
+      "future_repo_path": "/<games-repo>/uno/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/uno/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "nut-simulator",
+      "title": "Nut Simulator",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 9.0,
+      "req_7d": 519,
+      "page": "/games/nut-simulator/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/nut-simulator/index.html",
+      "thumbnail": "/assets/img/games/nut-simulator.webp",
+      "future_repo_path": "/<games-repo>/nut-simulator/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/nut-simulator/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "happy-fishing",
+      "title": "Happy Fishing",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "relaxing"
+      ],
+      "size_mb": 2.4,
+      "req_7d": 518,
+      "page": "/games/happy-fishing/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/happy-fishing/index.html",
+      "thumbnail": "/assets/img/games/happy-fishing.webp",
+      "future_repo_path": "/<games-repo>/happy-fishing/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/happy-fishing/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "fireboy-and-watergirl-4",
+      "title": "Fireboy and Watergirl 4",
+      "category": "2-player-games",
+      "tags": [
+        "2-player",
+        "puzzle",
+        "platformer"
+      ],
+      "size_mb": 10.7,
+      "req_7d": 510,
+      "page": "/games/fireboy-and-watergirl-4/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fireboy-and-watergirl-4/index.html",
+      "thumbnail": "/assets/img/games/fireboy-and-watergirl-4.webp",
+      "future_repo_path": "/<games-repo>/fireboy-and-watergirl-4/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/fireboy-and-watergirl-4/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "pizza-clicker",
+      "title": "Pizza Clicker",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 3.4,
+      "req_7d": 471,
+      "page": "/games/pizza-clicker/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/pizza-clicker/index.html",
+      "thumbnail": "/assets/img/games/pizza-clicker.webp",
+      "future_repo_path": "/<games-repo>/pizza-clicker/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/pizza-clicker/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "drag-racing-club",
+      "title": "Drag Racing Club",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "cars"
+      ],
+      "size_mb": 5.7,
+      "req_7d": 443,
+      "page": "/games/drag-racing-club/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/drag-racing-club/index.html",
+      "thumbnail": "/assets/img/games/drag-racing-club.webp",
+      "future_repo_path": "/<games-repo>/drag-racing-club/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/drag-racing-club/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "world-s-hardest-game",
+      "title": "World's Hardest Game",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 6.3,
+      "req_7d": 428,
+      "page": "/games/world-s-hardest-game/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game/index.html",
+      "thumbnail": "/assets/img/games/world-s-hardest-game.webp",
+      "future_repo_path": "/<games-repo>/world-s-hardest-game/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game/catalog-cover.webp",
+      "thumbnail_width": 800,
+      "thumbnail_height": 457
+    },
+    {
+      "slug": "table-tennis-tour",
+      "title": "Table Tennis Tour",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "arcade"
+      ],
+      "size_mb": 4.3,
+      "req_7d": 388,
+      "page": "/games/table-tennis-tour/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/table-tennis-tour/index.html",
+      "thumbnail": "/assets/img/games/table-tennis-tour.webp",
+      "future_repo_path": "/<games-repo>/table-tennis-tour/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/table-tennis-tour/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "parking-rush",
+      "title": "Parking Rush",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "parking"
+      ],
+      "size_mb": 2.8,
+      "req_7d": 381,
+      "page": "/games/parking-rush/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-rush/index.html",
+      "thumbnail": "/assets/img/games/parking-rush.webp",
+      "future_repo_path": "/<games-repo>/parking-rush/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-rush/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "cannon-basketball-4",
+      "title": "Cannon Basketball 4",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "puzzle"
+      ],
+      "size_mb": 6.0,
+      "req_7d": 369,
+      "page": "/games/cannon-basketball-4/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/cannon-basketball-4/index.html",
+      "thumbnail": "/assets/img/games/cannon-basketball-4.webp",
+      "future_repo_path": "/<games-repo>/cannon-basketball-4/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/cannon-basketball-4/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "drive-mad",
+      "title": "Drive Mad",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "physics"
+      ],
+      "size_mb": 2.9,
+      "req_7d": 363,
+      "page": "/games/drive-mad/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/drive-mad/index.html",
+      "thumbnail": "/assets/img/games/drive-mad.webp",
+      "future_repo_path": "/<games-repo>/drive-mad/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/drive-mad/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "snow-rider",
+      "title": "Snow Rider",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "winter"
+      ],
+      "size_mb": 13.2,
+      "req_7d": 343,
+      "page": "/games/snow-rider/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rider/index.html",
+      "thumbnail": "/assets/img/games/snow-rider.webp",
+      "future_repo_path": "/<games-repo>/snow-rider/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rider/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "deltarune",
+      "title": "Deltarune",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "rpg"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 329,
+      "page": "/games/deltarune/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/deltarune/index.html",
+      "thumbnail": "/assets/img/games/deltarune.webp",
+      "future_repo_path": "/<games-repo>/deltarune/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/deltarune/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "jelly-drift",
+      "title": "Jelly Drift",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "drift"
+      ],
+      "size_mb": 0.3,
+      "req_7d": 312,
+      "page": "/games/jelly-drift/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/jelly-drift/index.html",
+      "thumbnail": "/assets/img/games/jelly-drift.webp",
+      "future_repo_path": "/<games-repo>/jelly-drift/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://apptopia.com/google-play/app/com.Dani.JellyDrift/about",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "a-game-about-feeding-a-black-hole",
+      "title": "A Game About Feeding a Black Hole",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "physics"
+      ],
+      "size_mb": 0.4,
+      "req_7d": 311,
+      "page": "/games/a-game-about-feeding-a-black-hole/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/a-game-about-feeding-a-black-hole/index.html",
+      "thumbnail": "/assets/img/games/a-game-about-feeding-a-black-hole.webp",
+      "future_repo_path": "/<games-repo>/a-game-about-feeding-a-black-hole/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/a-game-about-feeding-a-black-hole/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "crossy-road",
+      "title": "Crossy Road",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "arcade"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 302,
+      "page": "/games/crossy-road/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/crossy-road/index.html",
+      "thumbnail": "/assets/img/games/crossy-road.webp",
+      "future_repo_path": "/<games-repo>/crossy-road/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/crossy-road/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "hover-racer-drive",
+      "title": "Hover Racer Drive",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "future"
+      ],
+      "size_mb": 17.6,
+      "req_7d": 299,
+      "page": "/games/hover-racer-drive/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hover-racer-drive/index.html",
+      "thumbnail": "/assets/img/games/hover-racer-drive.webp",
+      "future_repo_path": "/<games-repo>/hover-racer-drive/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hover-racer-drive/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "rocket-league-2d",
+      "title": "Rocket League 2D",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "cars",
+        "2-player"
+      ],
+      "size_mb": 3.3,
+      "req_7d": 295,
+      "page": "/games/rocket-league-2d/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-league-2d/index.html",
+      "thumbnail": "/assets/img/games/rocket-league-2d.webp",
+      "future_repo_path": "/<games-repo>/rocket-league-2d/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-league-2d/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "recoil",
+      "title": "Recoil",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "shooter"
+      ],
+      "size_mb": 3.0,
+      "req_7d": 287,
+      "page": "/games/recoil/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/recoil/index.html",
+      "thumbnail": "/assets/img/games/recoil.webp",
+      "future_repo_path": "/<games-repo>/recoil/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/recoil/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "guess-the-flag",
+      "title": "Guess the Flag",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "geography"
+      ],
+      "size_mb": 0.8,
+      "req_7d": 284,
+      "page": "/games/guess-the-flag/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/guess-the-flag/index.html",
+      "thumbnail": "/assets/img/games/guess-the-flag.webp",
+      "future_repo_path": "/<games-repo>/guess-the-flag/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/guess-the-flag/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "football-aim",
+      "title": "Football Aim",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "football"
+      ],
+      "size_mb": 4.7,
+      "req_7d": 283,
+      "page": "/games/football-aim/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/football-aim/index.html",
+      "thumbnail": "/assets/img/games/football-aim.webp",
+      "future_repo_path": "/<games-repo>/football-aim/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/football-aim/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "spiral-roll",
+      "title": "Spiral Roll",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 7.8,
+      "req_7d": 278,
+      "page": "/games/spiral-roll/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/spiral-roll/index.html",
+      "thumbnail": "/assets/img/games/spiral-roll.webp",
+      "future_repo_path": "/<games-repo>/spiral-roll/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/spiral-roll/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "doodle-baseball",
+      "title": "Doodle Baseball",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "baseball"
+      ],
+      "size_mb": 8.4,
+      "req_7d": 265,
+      "page": "/games/doodle-baseball/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-baseball/index.html",
+      "thumbnail": "/assets/img/games/doodle-baseball.webp",
+      "future_repo_path": "/<games-repo>/doodle-baseball/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-baseball/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "hill-climb-racing-lite",
+      "title": "Hill Climb Racing Lite",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "physics"
+      ],
+      "size_mb": 9.3,
+      "req_7d": 263,
+      "page": "/games/hill-climb-racing-lite/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hill-climb-racing-lite/index.html",
+      "thumbnail": "/assets/img/games/hill-climb-racing-lite.webp",
+      "future_repo_path": "/<games-repo>/hill-climb-racing-lite/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hill-climb-racing-lite/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "monkey-mart",
+      "title": "Monkey Mart",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "management"
+      ],
+      "size_mb": 6.5,
+      "req_7d": 260,
+      "page": "/games/monkey-mart/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-mart/index.html",
+      "thumbnail": "/assets/img/games/monkey-mart.webp",
+      "future_repo_path": "/<games-repo>/monkey-mart/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-mart/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "spend-jeff-bezos-money",
+      "title": "Spend Jeff Bezos Money",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "clicker"
+      ],
+      "size_mb": 18.6,
+      "req_7d": 251,
+      "page": "/games/spend-jeff-bezos-money/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/spend-jeff-bezos-money/index.html",
+      "thumbnail": "/assets/img/games/spend-jeff-bezos-money.webp",
+      "future_repo_path": "/<games-repo>/spend-jeff-bezos-money/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/spend-jeff-bezos-money/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "sandspiel",
+      "title": "Sandspiel",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "sandbox"
+      ],
+      "size_mb": 1.2,
+      "req_7d": 248,
+      "page": "/games/sandspiel/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sandspiel/index.html",
+      "thumbnail": "/assets/img/games/sandspiel.webp",
+      "future_repo_path": "/<games-repo>/sandspiel/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sandspiel/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "world-s-hardest-game-2",
+      "title": "World's Hardest Game 2",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 6.3,
+      "req_7d": 244,
+      "page": "/games/world-s-hardest-game-2/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game-2/index.html",
+      "thumbnail": "/assets/img/games/world-s-hardest-game-2.webp",
+      "future_repo_path": "/<games-repo>/world-s-hardest-game-2/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game-2/catalog-cover.webp",
+      "thumbnail_width": 800,
+      "thumbnail_height": 457
+    },
+    {
+      "slug": "bomb-pass",
+      "title": "Bomb Pass",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "2-player"
+      ],
+      "size_mb": 0.7,
+      "req_7d": 233,
+      "page": "/games/bomb-pass/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/bomb-pass/index.html",
+      "thumbnail": "/assets/img/games/bomb-pass.webp",
+      "future_repo_path": "/<games-repo>/bomb-pass/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bomb-pass/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "rooftop-snipers",
+      "title": "Rooftop Snipers",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "2-player"
+      ],
+      "size_mb": 8.5,
+      "req_7d": 226,
+      "page": "/games/rooftop-snipers/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/rooftop-snipers/index.html",
+      "thumbnail": "/assets/img/games/rooftop-snipers.webp",
+      "future_repo_path": "/<games-repo>/rooftop-snipers/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/rooftop-snipers/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "candy-jump",
+      "title": "Candy Jump",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "platformer"
+      ],
+      "size_mb": 0.7,
+      "req_7d": 221,
+      "page": "/games/candy-jump/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/candy-jump/index.html",
+      "thumbnail": "/assets/img/games/candy-jump.webp",
+      "future_repo_path": "/<games-repo>/candy-jump/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/candy-jump/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "block-blast",
+      "title": "Block Blast",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "blocks"
+      ],
+      "size_mb": 10.3,
+      "req_7d": 220,
+      "page": "/games/block-blast/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/block-blast/index.html",
+      "thumbnail": "/assets/img/games/block-blast.webp",
+      "future_repo_path": "/<games-repo>/block-blast/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/block-blast/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "idle-lumber-inc",
+      "title": "Idle Lumber Inc",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 0.4,
+      "req_7d": 218,
+      "page": "/games/idle-lumber-inc/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/idle-lumber-inc/index.html",
+      "thumbnail": "/assets/img/games/idle-lumber-inc.webp",
+      "future_repo_path": "/<games-repo>/idle-lumber-inc/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/idle-lumber-inc/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "sonic-2-community-s-cut",
+      "title": "Sonic 2 Community's Cut",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "platformer"
+      ],
+      "size_mb": 5.8,
+      "req_7d": 216,
+      "page": "/games/sonic-2-community-s-cut/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-2-community-s-cut/index.html",
+      "thumbnail": "/assets/img/games/sonic-2-community-s-cut.webp",
+      "future_repo_path": "/<games-repo>/sonic-2-community-s-cut/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-2-community-s-cut/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "supercar-battle",
+      "title": "Supercar Battle",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "cars"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 213,
+      "page": "/games/supercar-battle/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/supercar-battle/index.html",
+      "thumbnail": "/assets/img/games/supercar-battle.webp",
+      "future_repo_path": "/<games-repo>/supercar-battle/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/supercar-battle/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "sonic-revert",
+      "title": "Sonic Revert",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "platformer"
+      ],
+      "size_mb": 14.9,
+      "req_7d": 210,
+      "page": "/games/sonic-revert/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-revert/index.html",
+      "thumbnail": "/assets/img/games/sonic-revert.webp",
+      "future_repo_path": "/<games-repo>/sonic-revert/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-revert/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "ages-of-conflict",
+      "title": "Ages of Conflict",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "strategy"
+      ],
+      "size_mb": 0.0,
+      "req_7d": 209,
+      "page": "/games/ages-of-conflict/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/ages-of-conflict/index.html",
+      "thumbnail": "/assets/img/games/ages-of-conflict.webp",
+      "future_repo_path": "/<games-repo>/ages-of-conflict/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/ages-of-conflict/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "fancy-pants-adventure",
+      "title": "Fancy Pants Adventure",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "platformer"
+      ],
+      "size_mb": 10.7,
+      "req_7d": 208,
+      "page": "/games/fancy-pants-adventure/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fancy-pants-adventure/index.html",
+      "thumbnail": "/assets/img/games/fancy-pants-adventure.webp",
+      "future_repo_path": "/<games-repo>/fancy-pants-adventure/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/fancy-pants-adventure/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "doodle-cricket",
+      "title": "Doodle Cricket",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "cricket"
+      ],
+      "size_mb": 1.0,
+      "req_7d": 207,
+      "page": "/games/doodle-cricket/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-cricket/index.html",
+      "thumbnail": "/assets/img/games/doodle-cricket.webp",
+      "future_repo_path": "/<games-repo>/doodle-cricket/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-cricket/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "planet-clicker",
+      "title": "Planet Clicker",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 7.7,
+      "req_7d": 205,
+      "page": "/games/planet-clicker/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/planet-clicker/index.html",
+      "thumbnail": "/assets/img/games/planet-clicker.webp",
+      "future_repo_path": "/<games-repo>/planet-clicker/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/planet-clicker/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "basket-random",
+      "title": "Basket Random",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "2-player"
+      ],
+      "size_mb": 0.5,
+      "req_7d": 204,
+      "page": "/games/basket-random/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-random/index.html",
+      "thumbnail": "/assets/img/games/basket-random.webp",
+      "future_repo_path": "/<games-repo>/basket-random/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-random/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "archers",
+      "title": "Archers",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "2-player"
+      ],
+      "size_mb": 7.8,
+      "req_7d": 201,
+      "page": "/games/archers/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/archers/index.html",
+      "thumbnail": "/assets/img/games/archers.webp",
+      "future_repo_path": "/<games-repo>/archers/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/archers/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "death-run-3d",
+      "title": "Death Run 3D",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 6.3,
+      "req_7d": 197,
+      "page": "/games/death-run-3d/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/death-run-3d/index.html",
+      "thumbnail": "/assets/img/games/death-run-3d.webp",
+      "future_repo_path": "/<games-repo>/death-run-3d/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/death-run-3d/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "house-of-hazards",
+      "title": "House of Hazards",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "2-player"
+      ],
+      "size_mb": 13.2,
+      "req_7d": 195,
+      "page": "/games/house-of-hazards/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/house-of-hazards/index.html",
+      "thumbnail": "/assets/img/games/house-of-hazards.webp",
+      "future_repo_path": "/<games-repo>/house-of-hazards/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/house-of-hazards/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "sandboxels",
+      "title": "Sandboxels",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "sandbox"
+      ],
+      "size_mb": 2.1,
+      "req_7d": 194,
+      "page": "/games/sandboxels/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/sandboxels/index.html",
+      "thumbnail": "/assets/img/games/sandboxels.webp",
+      "future_repo_path": "/<games-repo>/sandboxels/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/sandboxels/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "plinko",
+      "title": "Plinko",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 0.9,
+      "req_7d": 194,
+      "page": "/games/plinko/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/plinko/index.html",
+      "thumbnail": "/assets/img/games/plinko.webp",
+      "future_repo_path": "/<games-repo>/plinko/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/plinko/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "2048-cupcakes",
+      "title": "2048 Cupcakes",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "numbers"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 194,
+      "page": "/games/2048-cupcakes/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-cupcakes/index.html",
+      "thumbnail": "/assets/img/games/2048-cupcakes.webp",
+      "future_repo_path": "/<games-repo>/2048-cupcakes/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-cupcakes/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "connect-3",
+      "title": "Connect 3",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "match"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 193,
+      "page": "/games/connect-3/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/connect-3/index.html",
+      "thumbnail": "/assets/img/games/connect-3.webp",
+      "future_repo_path": "/<games-repo>/connect-3/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/connect-3/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "blob-eater",
+      "title": "Blob Eater",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "arcade"
+      ],
+      "size_mb": 16.0,
+      "req_7d": 190,
+      "page": "/games/blob-eater/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/blob-eater/index.html",
+      "thumbnail": "/assets/img/games/blob-eater.webp",
+      "future_repo_path": "/<games-repo>/blob-eater/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/blob-eater/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "big-shot-boxing",
+      "title": "Big Shot Boxing",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "boxing"
+      ],
+      "size_mb": 8.4,
+      "req_7d": 188,
+      "page": "/games/big-shot-boxing/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/big-shot-boxing/index.html",
+      "thumbnail": "/assets/img/games/big-shot-boxing.webp",
+      "future_repo_path": "/<games-repo>/big-shot-boxing/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/big-shot-boxing/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "bloxors",
+      "title": "Bloxors",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "blocks"
+      ],
+      "size_mb": 9.0,
+      "req_7d": 187,
+      "page": "/games/bloxors/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxors/index.html",
+      "thumbnail": "/assets/img/games/bloxors.webp",
+      "future_repo_path": "/<games-repo>/bloxors/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxors/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "apes-vs-helium",
+      "title": "Apes vs Helium",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "physics"
+      ],
+      "size_mb": 0.8,
+      "req_7d": 186,
+      "page": "/games/apes-vs-helium/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/apes-vs-helium/index.html",
+      "thumbnail": "/assets/img/games/apes-vs-helium.webp",
+      "future_repo_path": "/<games-repo>/apes-vs-helium/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://mdtowerz.itch.io/apesvshelium",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "flip-rush",
+      "title": "Flip Rush",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "stunts"
+      ],
+      "size_mb": 1.0,
+      "req_7d": 185,
+      "page": "/games/flip-rush/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/flip-rush/index.html",
+      "thumbnail": "/assets/img/games/flip-rush.webp",
+      "future_repo_path": "/<games-repo>/flip-rush/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/flip-rush/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "snowball-io",
+      "title": "Snowball.io",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "io"
+      ],
+      "size_mb": 17.4,
+      "req_7d": 183,
+      "page": "/games/snowball-io/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snowball-io/index.html",
+      "thumbnail": "/assets/img/games/snowball-io.webp",
+      "future_repo_path": "/<games-repo>/snowball-io/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snowball-io/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "knights-arena",
+      "title": "Knights Arena",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "arena"
+      ],
+      "size_mb": 0.8,
+      "req_7d": 183,
+      "page": "/games/knights-arena/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/knights-arena/index.html",
+      "thumbnail": "/assets/img/games/knights-arena.webp",
+      "future_repo_path": "/<games-repo>/knights-arena/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/knights-arena/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "solitare",
+      "title": "Solitaire",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "cards"
+      ],
+      "size_mb": 0.4,
+      "req_7d": 180,
+      "page": "/games/solitare/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/solitare/index.html",
+      "thumbnail": "/assets/img/games/solitare.webp",
+      "future_repo_path": "/<games-repo>/solitare/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/solitare/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "papa-s-pizzaria",
+      "title": "Papa's Pizzeria",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "management"
+      ],
+      "size_mb": 9.6,
+      "req_7d": 178,
+      "page": "/games/papa-s-pizzaria/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/papa-s-pizzaria/index.html",
+      "thumbnail": "/assets/img/games/papa-s-pizzaria.webp",
+      "future_repo_path": "/<games-repo>/papa-s-pizzaria/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/papa-s-pizzaria/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "axis-football-league",
+      "title": "Axis Football League",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "football"
+      ],
+      "size_mb": 13.2,
+      "req_7d": 176,
+      "page": "/games/axis-football-league/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/axis-football-league/index.html",
+      "thumbnail": "/assets/img/games/axis-football-league.webp",
+      "future_repo_path": "/<games-repo>/axis-football-league/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/axis-football-league/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "tunnel-rush-2",
+      "title": "Tunnel Rush 2",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 0.4,
+      "req_7d": 175,
+      "page": "/games/tunnel-rush-2/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/tunnel-rush-2/index.html",
+      "thumbnail": "/assets/img/games/tunnel-rush-2.webp",
+      "future_repo_path": "/<games-repo>/tunnel-rush-2/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tunnel-rush-2/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "pac-man-2027",
+      "title": "Pac-Man 2027",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 0.2,
+      "req_7d": 174,
+      "page": "/games/pac-man-2027/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/pac-man-2027/index.html",
+      "thumbnail": "/assets/img/games/pac-man-2027.webp",
+      "future_repo_path": "/<games-repo>/pac-man-2027/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/pac-man-2027/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "snow-rush-3d",
+      "title": "Snow Rush 3D",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "winter"
+      ],
+      "size_mb": 15.9,
+      "req_7d": 173,
+      "page": "/games/snow-rush-3d/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rush-3d/index.html",
+      "thumbnail": "/assets/img/games/snow-rush-3d.webp",
+      "future_repo_path": "/<games-repo>/snow-rush-3d/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rush-3d/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "elastic-man",
+      "title": "Elastic Man",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "sandbox"
+      ],
+      "size_mb": 0.5,
+      "req_7d": 173,
+      "page": "/games/elastic-man/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-man/index.html",
+      "thumbnail": "/assets/img/games/elastic-man.webp",
+      "future_repo_path": "/<games-repo>/elastic-man/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-man/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "stickman-arena",
+      "title": "Stickman Arena",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "arena"
+      ],
+      "size_mb": 0.2,
+      "req_7d": 173,
+      "page": "/games/stickman-arena/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/stickman-arena/index.html",
+      "thumbnail": "/assets/img/games/stickman-arena.webp",
+      "future_repo_path": "/<games-repo>/stickman-arena/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/stickman-arena/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "minecraft-pocket-edition",
+      "title": "Minecraft Pocket Edition",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "sandbox"
+      ],
+      "size_mb": 13.1,
+      "req_7d": 172,
+      "page": "/games/minecraft-pocket-edition/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/minecraft-pocket-edition/index.html",
+      "thumbnail": "/assets/img/games/minecraft-pocket-edition.webp",
+      "future_repo_path": "/<games-repo>/minecraft-pocket-edition/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/minecraft-pocket-edition/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "bee-swarm-simulator-unblocked",
+      "title": "Bee Swarm Simulator",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 3.3,
+      "req_7d": 171,
+      "page": "/games/bee-swarm-simulator-unblocked/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/bee-swarm-simulator-unblocked/index.html",
+      "thumbnail": "/assets/img/games/bee-swarm-simulator-unblocked.webp",
+      "future_repo_path": "/<games-repo>/bee-swarm-simulator-unblocked/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bee-swarm-simulator-unblocked/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "monkey-clicker",
+      "title": "Monkey Clicker",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 0.6,
+      "req_7d": 169,
+      "page": "/games/monkey-clicker/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-clicker/index.html",
+      "thumbnail": "/assets/img/games/monkey-clicker.webp",
+      "future_repo_path": "/<games-repo>/monkey-clicker/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-clicker/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "burger-clicker",
+      "title": "Burger Clicker",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "idle"
+      ],
+      "size_mb": 2.0,
+      "req_7d": 167,
+      "page": "/games/burger-clicker/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/burger-clicker/index.html",
+      "thumbnail": "/assets/img/games/burger-clicker.webp",
+      "future_repo_path": "/<games-repo>/burger-clicker/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/burger-clicker/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "google-snake",
+      "title": "Google Snake",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "arcade"
+      ],
+      "size_mb": 0.8,
+      "req_7d": 166,
+      "page": "/games/google-snake/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/google-snake/index.html",
+      "thumbnail": "/assets/img/games/google-snake.webp",
+      "future_repo_path": "/<games-repo>/google-snake/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/google-snake/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "mini-putt",
+      "title": "Mini Putt",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "golf"
+      ],
+      "size_mb": 7.6,
+      "req_7d": 165,
+      "page": "/games/mini-putt/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/mini-putt/index.html",
+      "thumbnail": "/assets/img/games/mini-putt.webp",
+      "future_repo_path": "/<games-repo>/mini-putt/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/mini-putt/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "space-invaders",
+      "title": "Space Invaders",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "arcade"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 164,
+      "page": "/games/space-invaders/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/space-invaders/index.html",
+      "thumbnail": "/assets/img/games/space-invaders.webp",
+      "future_repo_path": "/<games-repo>/space-invaders/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/space-invaders/catalog-cover.webp",
+      "thumbnail_width": 1280,
+      "thumbnail_height": 720
+    },
+    {
+      "slug": "melon-sandbox",
+      "title": "Melon Sandbox",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "sandbox"
+      ],
+      "size_mb": 1.0,
+      "req_7d": 163,
+      "page": "/games/melon-sandbox/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/melon-sandbox/index.html",
+      "thumbnail": "/assets/img/games/melon-sandbox.webp",
+      "future_repo_path": "/<games-repo>/melon-sandbox/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://sekaiapp.com/play/store-1c2393da",
+      "thumbnail_width": 640,
+      "thumbnail_height": 400
+    },
+    {
+      "slug": "territorial-io",
+      "title": "Territorial.io",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "strategy",
+        "io"
+      ],
+      "size_mb": 1.5,
+      "req_7d": 156,
+      "page": "/games/territorial-io/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/territorial-io/index.html",
+      "thumbnail": "/assets/img/games/territorial-io.webp",
+      "future_repo_path": "/<games-repo>/territorial-io/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/territorial-io/catalog-cover.webp",
+      "thumbnail_width": 800,
+      "thumbnail_height": 457
+    },
+    {
+      "slug": "tug-of-war",
+      "title": "Tug of War",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "2-player"
+      ],
+      "size_mb": 0.2,
+      "req_7d": 149,
+      "page": "/games/tug-of-war/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/tug-of-war/index.html",
+      "thumbnail": "/assets/img/games/tug-of-war.webp",
+      "future_repo_path": "/<games-repo>/tug-of-war/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tug-of-war/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "zombs-royale",
+      "title": "Zombs Royale",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "io"
+      ],
+      "size_mb": 0.2,
+      "req_7d": 147,
+      "page": "/games/zombs-royale/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/zombs-royale/index.html",
+      "thumbnail": "/assets/img/games/zombs-royale.webp",
+      "future_repo_path": "/<games-repo>/zombs-royale/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/zombs-royale/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "wordle",
+      "title": "Wordle",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "words"
+      ],
+      "size_mb": 0.1,
+      "req_7d": 123,
+      "page": "/games/wordle/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/wordle/index.html",
+      "thumbnail": "/assets/img/games/wordle.webp",
+      "future_repo_path": "/<games-repo>/wordle/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/wordle/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
+    },
+    {
+      "slug": "slope-2",
+      "title": "Slope 2",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner"
+      ],
+      "size_mb": 7.8,
+      "req_7d": 105,
+      "page": "/games/slope-2/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/slope-2/index.html",
+      "thumbnail": "/assets/img/games/slope-2.webp",
+      "future_repo_path": "/<games-repo>/slope-2/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/slope-2/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "learn-to-fly",
+      "title": "Learn to Fly",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "physics"
+      ],
+      "size_mb": 7.7,
+      "req_7d": 72,
+      "page": "/games/learn-to-fly/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/learn-to-fly/index.html",
+      "thumbnail": "/assets/img/games/learn-to-fly.webp",
+      "future_repo_path": "/<games-repo>/learn-to-fly/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/learn-to-fly/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "impossible-quiz",
+      "title": "Impossible Quiz",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "quiz"
+      ],
+      "size_mb": 11.7,
+      "req_7d": 60,
+      "page": "/games/impossible-quiz/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/impossible-quiz/index.html",
+      "thumbnail": "/assets/img/games/impossible-quiz.webp",
+      "future_repo_path": "/<games-repo>/impossible-quiz/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/impossible-quiz/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "minesweeper",
+      "title": "Minesweeper",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "logic"
+      ],
+      "size_mb": 0.3,
+      "req_7d": 31,
+      "page": "/games/minesweeper/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/index.html",
+      "thumbnail": "/assets/img/games/minesweeper.webp",
+      "future_repo_path": "/<games-repo>/minesweeper/",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    }
+  ]
 }

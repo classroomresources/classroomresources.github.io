@@ -33,8 +33,12 @@ srcs point at the self-hosted path; `games.json` `thumbnail` = self-hosted path,
 `thumbnail_source` = original assets-host URL. Daily adds: download cover, optimize the same
 way, commit it with the page — never hotlink thumbnails. Card images keep the inline SVG
 gradient+initials onerror fallback. Note: jelly-drift, apes-vs-helium, melon-sandbox had no
-cover on the assets host (404 on every pattern) — they use locally generated branded cover art
-until a real screenshot is captured.
+cover on the assets host (404 on every pattern); on 2026-12-15 their generated initials art was
+replaced with real gameplay screenshots (640x400 WebP q80), sources for provenance:
+jelly-drift https://apptopia.com/google-play/app/com.Dani.JellyDrift/about ·
+apes-vs-helium https://mdtowerz.itch.io/apesvshelium ·
+melon-sandbox https://sekaiapp.com/play/store-1c2393da
+Run 3 thumbnail is referenced as run-3.webp?v=2 (old cached 404 triggered the fallback).
 
 Header/footer (2026-12-15): sticky header with 3D gradient SVG icon tiles (logo + 9 category
 pills, no emoji/external icons), search kept; multi-column footer (brand+trust points,

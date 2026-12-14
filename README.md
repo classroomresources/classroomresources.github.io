@@ -26,4 +26,16 @@ Large games stay on R2/VPS. Until the move, iframes point at assets.unblockedgam
 5. Append URLs to `sitemap.xml` with honest lastmod; verify internal links.
 6. One commit/push; verify live + indexable; check GSC for cannibalization weekly.
 
-Thumbnail pattern (fixed 2026-12-15): mirror games use `https://assets.unblockedgamesclassroom.com/games/mirror/<slug>/catalog-cover.webp` (= .com `thumb_url()` = `game_src()` + `catalog-cover.webp`); only non-mirror editorial games use `/assets/img/games/<slug>.webp`. Card images carry an inline SVG gradient+initials onerror fallback so a missing cover never leaves a blank card.
+Thumbnails self-hosted since 2026-12-15: all 100 covers live in `assets/img/games/<slug>.webp`
+(downloaded from assets.unblockedgamesclassroom.com, re-encoded WebP q80, metadata stripped,
+native resolution kept — 94 are >=480px wide, 6 editorial covers are 384x240). Card/og:image
+srcs point at the self-hosted path; `games.json` `thumbnail` = self-hosted path,
+`thumbnail_source` = original assets-host URL. Daily adds: download cover, optimize the same
+way, commit it with the page — never hotlink thumbnails. Card images keep the inline SVG
+gradient+initials onerror fallback. Note: jelly-drift, apes-vs-helium, melon-sandbox had no
+cover on the assets host (404 on every pattern) — they use locally generated branded cover art
+until a real screenshot is captured.
+
+Header/footer (2026-12-15): sticky header with 3D gradient SVG icon tiles (logo + 9 category
+pills, no emoji/external icons), search kept; multi-column footer (brand+trust points,
+Categories, Popular Games top 8, Company/legal, disclaimer, copyright bar) on all 115 pages.

@@ -215,23 +215,23 @@
       "thumbnail_height": 360
     },
     {
-      "slug": "hollow-knight",
-      "title": "Hollow Knight",
+      "slug": "polybranch",
+      "title": "PolyBranch",
       "category": "action-games",
       "tags": [
         "action",
-        "platformer"
+        "timing"
       ],
-      "size_mb": 0.7,
-      "req_7d": 876,
-      "page": "/games/hollow-knight/",
-      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/index.html",
-      "thumbnail": "/assets/img/games/hollow-knight.webp",
-      "future_repo_path": "/<games-repo>/hollow-knight/",
+      "size_mb": 0.71,
+      "req_7d": 264,
+      "page": "/games/polybranch/",
+      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/polybranch/index.html",
+      "thumbnail": "/assets/img/games/polybranch.webp",
+      "future_repo_path": "/<games-repo>/polybranch/",
       "added": "2026-12-15",
-      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/catalog-cover.webp",
-      "thumbnail_width": 480,
-      "thumbnail_height": 300
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/polybranch/catalog-cover.webp",
+      "thumbnail_width": 640,
+      "thumbnail_height": 360
     },
     {
       "slug": "chrome-dino",
@@ -1907,6 +1907,46 @@
       "future_repo_path": "/<games-repo>/minesweeper/",
       "added": "2026-12-15",
       "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "aground",
+      "title": "Aground",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "survival",
+        "crafting"
+      ],
+      "size_mb": 29.2,
+      "req_7d": 4187,
+      "page": "/games/aground/",
+      "iframe_src": "/classroom-games/aground/",
+      "repo": "classroom-games",
+      "thumbnail": "/assets/img/games/aground.webp",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/aground/catalog-cover.webp",
+      "thumbnail_width": 480,
+      "thumbnail_height": 300
+    },
+    {
+      "slug": "1v1-lol",
+      "title": "1v1.LOL",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "shooter",
+        "building"
+      ],
+      "size_mb": 52.5,
+      "req_7d": 2450,
+      "page": "/games/1v1-lol/",
+      "iframe_src": "/classroom-games/1v1-lol/",
+      "repo": "classroom-games",
+      "thumbnail": "/assets/img/games/1v1-lol.webp",
+      "added": "2026-12-15",
+      "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/1v1-lol/catalog-cover.webp",
       "thumbnail_width": 480,
       "thumbnail_height": 300
     }

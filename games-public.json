@@ -160,9 +160,9 @@
       "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-bros-2/index.html"
     },
     {
-      "slug": "hollow-knight",
-      "title": "Hollow Knight",
-      "url": "https://unblockedgamesclassroom.github.io/games/hollow-knight/",
+      "slug": "polybranch",
+      "title": "PolyBranch",
+      "url": "https://unblockedgamesclassroom.github.io/games/polybranch/",
       "category": "action-games",
       "tags": [
         "action",
@@ -170,8 +170,8 @@
       ],
       "controls": "Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop",
       "added": "2026-12-15",
-      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/hollow-knight.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/hollow-knight/index.html"
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/polybranch.webp",
+      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/polybranch/index.html"
     },
     {
       "slug": "chrome-dino",

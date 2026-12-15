@@ -48,3 +48,7 @@
 Last updated: 2026-12-15
 
 Spanish version: https://unblockedgamesclassroom.github.io/es/ (juegos desbloqueados gratis para la escuela, sin descargar).
+
+UK English version: https://unblockedgamesclassroom.github.io/en-gb/ (free unblocked games for UK school Chromebooks, break-time picks).
+
+Australian English version: https://unblockedgamesclassroom.github.io/en-au/ (free unblocked games for Aussie school Chromebooks, recess picks).

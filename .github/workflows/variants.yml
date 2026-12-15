@@ -1,0 +1,29 @@
+name: Generate 320w thumbnail variants
+on:
+  push:
+    paths: [".github/workflows/variants.yml"]
+permissions:
+  contents: write
+jobs:
+  variants:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ImageMagick webp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick webp
+      - name: Generate variants
+        run: |
+          cd assets/img/games
+          for f in *.webp; do
+            case "$f" in *-320.webp) continue;; esac
+            w=$(identify -format "%w" "$f")
+            if [ "$w" -gt 320 ]; then convert "$f" -resize 320x -quality 80 "${f%.webp}-320.webp"; fi
+          done
+          ls *-320.webp | wc -l
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/img/games/*-320.webp
+          git commit -m "320w thumbnail variants" || echo "nothing"
+          git push

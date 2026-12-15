@@ -34,7 +34,7 @@
 - [Parking Fury 2](https://unblockedgamesclassroom.github.io/games/parking-fury-2/): Racing Games
 - [Tunnel Rush](https://unblockedgamesclassroom.github.io/games/tunnel-rush/): Action Games
 - [Soccer Bros 2](https://unblockedgamesclassroom.github.io/games/soccer-bros-2/): Sports Games
-- [Hollow Knight](https://unblockedgamesclassroom.github.io/games/hollow-knight/): Action Games
+- [PolyBranch](https://unblockedgamesclassroom.github.io/games/polybranch/): Action Games
 - [Chrome Dino](https://unblockedgamesclassroom.github.io/games/chrome-dino/): Action Games
 - [Fishing Frenzy](https://unblockedgamesclassroom.github.io/games/fishing-frenzy/): Puzzle Games
 - [Drift Boss](https://unblockedgamesclassroom.github.io/games/drift-boss/): Racing Games

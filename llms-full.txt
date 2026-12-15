@@ -28,7 +28,7 @@
 - [Defend the Tank](https://unblockedgamesclassroom.github.io/games/defend-the-tank/) — tags: action, strategy; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Deltarune](https://unblockedgamesclassroom.github.io/games/deltarune/) — tags: action, rpg; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Fancy Pants Adventure](https://unblockedgamesclassroom.github.io/games/fancy-pants-adventure/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
-- [Hollow Knight](https://unblockedgamesclassroom.github.io/games/hollow-knight/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
+- [PolyBranch](https://unblockedgamesclassroom.github.io/games/polybranch/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
 - [Knights Arena](https://unblockedgamesclassroom.github.io/games/knights-arena/) — tags: action, arena; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Learn to Fly](https://unblockedgamesclassroom.github.io/games/learn-to-fly/) — tags: action, physics; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Recoil](https://unblockedgamesclassroom.github.io/games/recoil/) — tags: action, shooter; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed

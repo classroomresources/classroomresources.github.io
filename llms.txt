@@ -46,3 +46,5 @@
 - [Sitemap](https://unblockedgamesclassroom.github.io/sitemap.xml) · [New-games feed](https://unblockedgamesclassroom.github.io/feed.xml)
 
 Last updated: 2026-12-15
+
+Spanish version: https://unblockedgamesclassroom.github.io/es/ (juegos desbloqueados gratis para la escuela, sin descargar).

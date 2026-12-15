@@ -44,3 +44,11 @@ Supercar Battle cover was a wrong logo image; replaced 2026-12-15 with real Supe
 Header/footer (2026-12-15): sticky header with 3D gradient SVG icon tiles (logo + 9 category
 pills, no emoji/external icons), search kept; multi-column footer (brand+trust points,
 Categories, Popular Games top 8, Company/legal, disclaimer, copyright bar) on all 115 pages.
+
+Daily add 2026-12-15: Aground (action, req_7d 4187) + 1v1.LOL
+(multiplayer, req_7d 2450) — highest-demand classroom-safe games not in
+the catalog (skipped horror/obscure wrappers above them). Game files in
+classroom-games repo, iframes /classroom-games/<slug>/. Covers are the
+real catalog covers from the R2 mirror, re-encoded WebP q80 480x300.
+Catalog now 102 games. EN + ES + en-GB + en-AU pages/hubs/home/sitemap
+updated together; agent files regenerated.

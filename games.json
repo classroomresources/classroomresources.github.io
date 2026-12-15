@@ -14,7 +14,7 @@
       "size_mb": 18.1,
       "req_7d": 4107,
       "page": "/games/subway-surfers/",
-      "iframe_src": "https://assets.unblockedgamesclassroom.com/games/subway-surfers/index.html",
+      "iframe_src": "/classroom-games/subway-surfers/",
       "thumbnail": "/assets/img/games/subway-surfers.webp",
       "future_repo_path": "/<games-repo>/subway-surfers/",
       "added": "2026-12-15",

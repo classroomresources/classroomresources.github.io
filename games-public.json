@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
   "updated": "2026-12-15",
-  "count": 100,
+  "count": 102,
   "games": [
     {
       "slug": "subway-surfers",
@@ -166,9 +166,9 @@
       "category": "action-games",
       "tags": [
         "action",
-        "platformer"
+        "timing"
       ],
-      "controls": "Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop",
+      "controls": "Click / Tap: Send the dot through the gap; Space: Send the dot through the gap",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/polybranch.webp",
       "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/polybranch/index.html"
@@ -1409,6 +1409,36 @@
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/minesweeper.webp",
       "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/index.html"
+    },
+    {
+      "slug": "aground",
+      "title": "Aground",
+      "url": "https://unblockedgamesclassroom.github.io/games/aground/",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "survival",
+        "crafting"
+      ],
+      "controls": "A / D or Left / Right arrow: Move; W or Up arrow: Jump / climb; Mouse click: Mine, chop and use items; E: Interact / pick up; Tab or I: Open inventory and crafting",
+      "added": "2026-12-15",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/aground.webp",
+      "player_url": "/classroom-games/aground/"
+    },
+    {
+      "slug": "1v1-lol",
+      "title": "1v1.LOL",
+      "url": "https://unblockedgamesclassroom.github.io/games/1v1-lol/",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "shooter",
+        "building"
+      ],
+      "controls": "W A S D: Move; Mouse: Aim; Left click: Shoot / place building piece; Space: Jump; Q / E / F / V: Build wall, floor, ramp and roof; Shift: Sprint; R: Reload",
+      "added": "2026-12-15",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/1v1-lol.webp",
+      "player_url": "/classroom-games/1v1-lol/"
     }
   ]
 }

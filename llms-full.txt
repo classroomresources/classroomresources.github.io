@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 100 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-15.
+> All 102 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-15.
 
 ## Racing Games (13)
 
@@ -18,8 +18,9 @@
 - [Snow Rush 3D](https://unblockedgamesclassroom.github.io/games/snow-rush-3d/) — tags: racing, winter; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Supercar Battle](https://unblockedgamesclassroom.github.io/games/supercar-battle/) — tags: racing, cars; added 2026-12-15; controls: Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown
 
-## Action Games (22)
+## Action Games (23)
 
+- [Aground](https://unblockedgamesclassroom.github.io/games/aground/) — tags: action, survival, crafting; added 2026-12-15; controls: A / D or Left / Right arrow: Move; W or Up arrow: Jump / climb; Mouse click: Mine, chop and use items; E: Interact / pick up; Tab or I: Open inventory and crafting
 - [Archers](https://unblockedgamesclassroom.github.io/games/archers/) — tags: action, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
 - [Blob Eater](https://unblockedgamesclassroom.github.io/games/blob-eater/) — tags: action, arcade; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Chrome Dino](https://unblockedgamesclassroom.github.io/games/chrome-dino/) — tags: action, runner; added 2026-12-15; controls: Space or Up arrow: Jump; Down arrow: Duck; Tap: Jump on touch screens
@@ -28,9 +29,9 @@
 - [Defend the Tank](https://unblockedgamesclassroom.github.io/games/defend-the-tank/) — tags: action, strategy; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Deltarune](https://unblockedgamesclassroom.github.io/games/deltarune/) — tags: action, rpg; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Fancy Pants Adventure](https://unblockedgamesclassroom.github.io/games/fancy-pants-adventure/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
-- [PolyBranch](https://unblockedgamesclassroom.github.io/games/polybranch/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
 - [Knights Arena](https://unblockedgamesclassroom.github.io/games/knights-arena/) — tags: action, arena; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Learn to Fly](https://unblockedgamesclassroom.github.io/games/learn-to-fly/) — tags: action, physics; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
+- [PolyBranch](https://unblockedgamesclassroom.github.io/games/polybranch/) — tags: action, timing; added 2026-12-15; controls: Click / Tap: Send the dot through the gap; Space: Send the dot through the gap
 - [Recoil](https://unblockedgamesclassroom.github.io/games/recoil/) — tags: action, shooter; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Rooftop Snipers](https://unblockedgamesclassroom.github.io/games/rooftop-snipers/) — tags: action, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
 - [Run 3](https://unblockedgamesclassroom.github.io/games/run-3/) — tags: action, runner; added 2026-12-15; controls: Left / Right arrow or A / D: Steer; Up arrow, W or Space: Jump; Mouse / touch: Menus and character select
@@ -105,8 +106,9 @@
 - [Soccer Random](https://unblockedgamesclassroom.github.io/games/soccer-random/) — tags: sports, 2-player, multiplayer; added 2026-12-15; controls: Player 1: W: Jump / kick; Player 2: Up arrow: Jump / kick; Mouse click: Solo play jump / kick
 - [Table Tennis Tour](https://unblockedgamesclassroom.github.io/games/table-tennis-tour/) — tags: sports, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 
-## Multiplayer Games (8)
+## Multiplayer Games (9)
 
+- [1v1.LOL](https://unblockedgamesclassroom.github.io/games/1v1-lol/) — tags: multiplayer, shooter, building; added 2026-12-15; controls: W A S D: Move; Mouse: Aim; Left click: Shoot / place building piece; Space: Jump; Q / E / F / V: Build wall, floor, ramp and roof; Shift: Sprint; R: Reload
 - [Among Us](https://unblockedgamesclassroom.github.io/games/among-us/) — tags: multiplayer, social, 2-player; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Bomb Pass](https://unblockedgamesclassroom.github.io/games/bomb-pass/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
 - [House of Hazards](https://unblockedgamesclassroom.github.io/games/house-of-hazards/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown

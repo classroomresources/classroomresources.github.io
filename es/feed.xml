@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-<title>Unblocked Games Classroom — new games</title>
+<title>Unblocked Games Classroom — Juegos nuevos</title>
 <link href="https://unblockedgamesclassroom.github.io/es/feed.xml" rel="self"/><link href="https://unblockedgamesclassroom.github.io/es/"/>
-<id>https://unblockedgamesclassroom.github.io/es/feed.xml</id><updated>2026-12-15T00:00:00Z</updated>
+<id>https://unblockedgamesclassroom.github.io/es/feed.xml</id><updated>2026-12-16T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Brotato</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/brotato/"/><id>https://unblockedgamesclassroom.github.io/es/games/brotato/</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: WASD or arrow keys: Move; Weapons: Fire on their own; Mouse click: Shop and menus; Space / Enter: Confirm choices</summary>
+</entry>
+<entry>
+<title>Wacky Flip</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/wacky-flip/"/><id>https://unblockedgamesclassroom.github.io/es/games/wacky-flip/</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus</summary>
+</entry>
+<entry>
+<title>Aground</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/aground/"/><id>https://unblockedgamesclassroom.github.io/es/games/aground/</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: A / D or Left / Right arrow: Move; W or Up arrow: Jump / climb; Mouse click: Mine, chop and use items; E: Interact / pick up; Tab or I: Open inventory and crafting</summary>
+</entry>
 <entry>
 <title>Subway Surfers</title>
 <link href="https://unblockedgamesclassroom.github.io/es/games/subway-surfers/"/><id>https://unblockedgamesclassroom.github.io/es/games/subway-surfers/</id>
@@ -15,6 +33,12 @@
 <link href="https://unblockedgamesclassroom.github.io/es/games/run-3/"/><id>https://unblockedgamesclassroom.github.io/es/games/run-3/</id>
 <updated>2026-12-15T00:00:00Z</updated>
 <summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Left / Right arrow or A / D: Steer; Up arrow, W or Space: Jump; Mouse / touch: Menus and character select</summary>
+</entry>
+<entry>
+<title>1v1.LOL</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/1v1-lol/"/><id>https://unblockedgamesclassroom.github.io/es/games/1v1-lol/</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<summary>Multiplayer Games game for school Chromebooks. Free in the browser, no download. Controls: W A S D: Move; Mouse: Aim; Left click: Shoot / place building piece; Space: Jump; Q / E / F / V: Build wall, floor, ramp and roof; Shift: Sprint; R: Reload</summary>
 </entry>
 <entry>
 <title>Basketball Stars</title>
@@ -69,12 +93,6 @@
 <link href="https://unblockedgamesclassroom.github.io/es/games/soccer-bros-2/"/><id>https://unblockedgamesclassroom.github.io/es/games/soccer-bros-2/</id>
 <updated>2026-12-15T00:00:00Z</updated>
 <summary>Sports Games game for school Chromebooks. Free in the browser, no download. Controls: Player 1: W A S D: Move and jump; Player 1: G / H: Shoot / tackle; Player 2: Arrow keys: Move and jump; Player 2: L / K: Shoot / tackle</summary>
-</entry>
-<entry>
-<title>PolyBranch</title>
-<link href="https://unblockedgamesclassroom.github.io/es/games/polybranch/"/><id>https://unblockedgamesclassroom.github.io/es/games/polybranch/</id>
-<updated>2026-12-15T00:00:00Z</updated>
-<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop</summary>
 </entry>
 <entry>
 <title>Chrome Dino</title>
@@ -267,6 +285,12 @@
 <link href="https://unblockedgamesclassroom.github.io/es/games/doodle-baseball/"/><id>https://unblockedgamesclassroom.github.io/es/games/doodle-baseball/</id>
 <updated>2026-12-15T00:00:00Z</updated>
 <summary>Sports Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed</summary>
+</entry>
+<entry>
+<title>PolyBranch</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/polybranch/"/><id>https://unblockedgamesclassroom.github.io/es/games/polybranch/</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Click / Tap: Send the dot through the gap; Space: Send the dot through the gap</summary>
 </entry>
 <entry>
 <title>Hill Climb Racing Lite</title>

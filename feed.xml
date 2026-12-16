@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — new games</title>
 <link href="https://unblockedgamesclassroom.github.io/feed.xml" rel="self"/><link href="https://unblockedgamesclassroom.github.io/"/>
-<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-15T00:00:00Z</updated>
+<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-16T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Brotato</title>
+<link href="https://unblockedgamesclassroom.github.io/games/brotato/"/><id>https://unblockedgamesclassroom.github.io/games/brotato/</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: WASD or arrow keys: Move; Weapons: Fire on their own; Mouse click: Shop and menus; Space / Enter: Confirm choices</summary>
+</entry>
+<entry>
+<title>Wacky Flip</title>
+<link href="https://unblockedgamesclassroom.github.io/games/wacky-flip/"/><id>https://unblockedgamesclassroom.github.io/games/wacky-flip/</id>
+<updated>2026-12-16T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus</summary>
+</entry>
 <entry>
 <title>Aground</title>
 <link href="https://unblockedgamesclassroom.github.io/games/aground/"/><id>https://unblockedgamesclassroom.github.io/games/aground/</id>

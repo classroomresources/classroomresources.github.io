@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2042,6 +2042,46 @@
    "thumbnail": "/assets/img/games/1v1-lol.webp",
    "added": "2026-12-15",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/1v1-lol/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "brotato",
+   "title": "Brotato",
+   "category": "action-games",
+   "tags": [
+    "action",
+    "arena",
+    "survival"
+   ],
+   "size_mb": 154.4,
+   "req_7d": 523,
+   "page": "/games/brotato/",
+   "iframe_src": "/classroom-games/brotato/",
+   "repo": "classroom-games",
+   "thumbnail": "/assets/img/games/brotato.webp",
+   "added": "2026-12-16",
+   "thumbnail_source": "https://images.igdb.com/igdb/image/upload/t_1080p/scgrj1.jpg (source page https://finalboss.io/game/brotato; catalog cover was a menu screen, replaced with real gameplay)",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "wacky-flip",
+   "title": "Wacky Flip",
+   "category": "action-games",
+   "tags": [
+    "action",
+    "flip",
+    "parkour"
+   ],
+   "size_mb": 59.4,
+   "req_7d": 373,
+   "page": "/games/wacky-flip/",
+   "iframe_src": "/classroom-games/wacky-flip/",
+   "repo": "classroom-games",
+   "thumbnail": "/assets/img/games/wacky-flip.webp",
+   "added": "2026-12-16",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/wacky-flip/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
-  "updated": "2026-12-15",
-  "count": 102,
+  "updated": "2026-12-16",
+  "count": 104,
   "games": [
     {
       "slug": "subway-surfers",
@@ -15,7 +15,7 @@
       "controls": "Left / Right arrow or A / D: Switch lane; Up arrow or W: Jump; Down arrow or S: Roll / slide; Space: Activate hoverboard; Swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/subway-surfers.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/subway-surfers/index.html"
+      "player_url": "/classroom-games/subway-surfers/"
     },
     {
       "slug": "run-3",
@@ -29,7 +29,7 @@
       "controls": "Left / Right arrow or A / D: Steer; Up arrow, W or Space: Jump; Mouse / touch: Menus and character select",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/run-3.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/run-3/index.html"
+      "player_url": "/classroom-games/run-3/"
     },
     {
       "slug": "basketball-stars",
@@ -57,7 +57,7 @@
       "controls": "Mouse click: Bake cookies / buy upgrades; Touch tap: Same as clicking",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/cookie-clicker.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/cookie-clicker/index.html"
+      "player_url": "/classroom-games/cookie-clicker/"
     },
     {
       "slug": "magic-tiles-3",
@@ -71,7 +71,7 @@
       "controls": "Mouse click / touch tap: Hit tiles; D F J K keys: Hit the four lanes (where supported)",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/magic-tiles-3.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/magic-tiles-3/index.html"
+      "player_url": "/classroom-games/magic-tiles-3/"
     },
     {
       "slug": "retro-bowl",
@@ -85,7 +85,7 @@
       "controls": "Mouse / touch: Aim and throw passes, menus; Arrow keys or A / D: Move the ball carrier; Drag and release: Set pass power and direction",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/retro-bowl.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/retro-bowl/index.html"
+      "player_url": "/classroom-games/retro-bowl/"
     },
     {
       "slug": "tower-square",
@@ -128,7 +128,7 @@
       "controls": "Arrow keys or W A S D: Drive and steer; Space: Handbrake; C: Change camera view",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/parking-fury-2.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-fury-2/index.html"
+      "player_url": "/classroom-games/parking-fury-2/"
     },
     {
       "slug": "tunnel-rush",
@@ -157,7 +157,7 @@
       "controls": "Player 1: W A S D: Move and jump; Player 1: G / H: Shoot / tackle; Player 2: Arrow keys: Move and jump; Player 2: L / K: Shoot / tackle",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/soccer-bros-2.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-bros-2/index.html"
+      "player_url": "/classroom-games/soccer-bros-2/"
     },
     {
       "slug": "polybranch",
@@ -171,7 +171,7 @@
       "controls": "Click / Tap: Send the dot through the gap; Space: Send the dot through the gap",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/polybranch.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/polybranch/index.html"
+      "player_url": "/classroom-games/polybranch/"
     },
     {
       "slug": "chrome-dino",
@@ -199,7 +199,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/fishing-frenzy.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/fishing-frenzy/index.html"
+      "player_url": "/classroom-games/fishing-frenzy/"
     },
     {
       "slug": "drift-boss",
@@ -213,7 +213,7 @@
       "controls": "Space or mouse hold: Drift / turn; Release: Straighten up; Touch hold: Drift on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/drift-boss.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/drift-boss/index.html"
+      "player_url": "/classroom-games/drift-boss/"
     },
     {
       "slug": "a-small-world-cup",
@@ -227,7 +227,7 @@
       "controls": "Mouse drag and release: Flick your player; Touch drag: Same on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/a-small-world-cup.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/a-small-world-cup/index.html"
+      "player_url": "/classroom-games/a-small-world-cup/"
     },
     {
       "slug": "soccer-random",
@@ -242,7 +242,7 @@
       "controls": "Player 1: W: Jump / kick; Player 2: Up arrow: Jump / kick; Mouse click: Solo play jump / kick",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/soccer-random.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/soccer-random/index.html"
+      "player_url": "/classroom-games/soccer-random/"
     },
     {
       "slug": "little-alchemy-2",
@@ -256,7 +256,7 @@
       "controls": "Mouse drag: Combine elements; Click: Select and place elements; Touch drag: Combine on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/little-alchemy-2.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/little-alchemy-2/index.html"
+      "player_url": "/classroom-games/little-alchemy-2/"
     },
     {
       "slug": "defend-the-tank",
@@ -270,7 +270,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/defend-the-tank.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/defend-the-tank/index.html"
+      "player_url": "/classroom-games/defend-the-tank/"
     },
     {
       "slug": "motox3m-3",
@@ -341,7 +341,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/happy-fishing.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/happy-fishing/index.html"
+      "player_url": "/classroom-games/happy-fishing/"
     },
     {
       "slug": "fireboy-and-watergirl-4",
@@ -398,7 +398,7 @@
       "controls": "Arrow keys or W A S D: Move the red square",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/world-s-hardest-game.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game/index.html"
+      "player_url": "/classroom-games/world-s-hardest-game/"
     },
     {
       "slug": "table-tennis-tour",
@@ -426,7 +426,7 @@
       "controls": "Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/parking-rush.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/parking-rush/index.html"
+      "player_url": "/classroom-games/parking-rush/"
     },
     {
       "slug": "cannon-basketball-4",
@@ -454,7 +454,7 @@
       "controls": "Up arrow or W: Accelerate; Down arrow or S: Brake / reverse; Left / Right arrow: Tilt in the air",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/drive-mad.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/drive-mad/index.html"
+      "player_url": "/classroom-games/drive-mad/"
     },
     {
       "slug": "snow-rider",
@@ -468,7 +468,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/snow-rider.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rider/index.html"
+      "player_url": "/classroom-games/snow-rider/"
     },
     {
       "slug": "deltarune",
@@ -482,7 +482,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/deltarune.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/deltarune/index.html"
+      "player_url": "/classroom-games/deltarune/"
     },
     {
       "slug": "jelly-drift",
@@ -510,7 +510,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/a-game-about-feeding-a-black-hole.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/a-game-about-feeding-a-black-hole/index.html"
+      "player_url": "/classroom-games/a-game-about-feeding-a-black-hole/"
     },
     {
       "slug": "crossy-road",
@@ -524,7 +524,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/crossy-road.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/crossy-road/index.html"
+      "player_url": "/classroom-games/crossy-road/"
     },
     {
       "slug": "hover-racer-drive",
@@ -538,7 +538,7 @@
       "controls": "Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/hover-racer-drive.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/hover-racer-drive/index.html"
+      "player_url": "/classroom-games/hover-racer-drive/"
     },
     {
       "slug": "rocket-league-2d",
@@ -553,7 +553,7 @@
       "controls": "Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/rocket-league-2d.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-league-2d/index.html"
+      "player_url": "/classroom-games/rocket-league-2d/"
     },
     {
       "slug": "recoil",
@@ -581,7 +581,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/guess-the-flag.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/guess-the-flag/index.html"
+      "player_url": "/classroom-games/guess-the-flag/"
     },
     {
       "slug": "football-aim",
@@ -595,7 +595,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/football-aim.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/football-aim/index.html"
+      "player_url": "/classroom-games/football-aim/"
     },
     {
       "slug": "spiral-roll",
@@ -665,7 +665,7 @@
       "controls": "Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/spend-jeff-bezos-money.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/spend-jeff-bezos-money/index.html"
+      "player_url": "/classroom-games/spend-jeff-bezos-money/"
     },
     {
       "slug": "sandspiel",
@@ -693,7 +693,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/world-s-hardest-game-2.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/world-s-hardest-game-2/index.html"
+      "player_url": "/classroom-games/world-s-hardest-game-2/"
     },
     {
       "slug": "bomb-pass",
@@ -707,7 +707,7 @@
       "controls": "Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/bomb-pass.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bomb-pass/index.html"
+      "player_url": "/classroom-games/bomb-pass/"
     },
     {
       "slug": "rooftop-snipers",
@@ -721,7 +721,7 @@
       "controls": "Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/rooftop-snipers.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/rooftop-snipers/index.html"
+      "player_url": "/classroom-games/rooftop-snipers/"
     },
     {
       "slug": "candy-jump",
@@ -735,7 +735,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/candy-jump.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/candy-jump/index.html"
+      "player_url": "/classroom-games/candy-jump/"
     },
     {
       "slug": "block-blast",
@@ -749,7 +749,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/block-blast.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/block-blast/index.html"
+      "player_url": "/classroom-games/block-blast/"
     },
     {
       "slug": "idle-lumber-inc",
@@ -805,7 +805,7 @@
       "controls": "Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/sonic-revert.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/sonic-revert/index.html"
+      "player_url": "/classroom-games/sonic-revert/"
     },
     {
       "slug": "ages-of-conflict",
@@ -833,7 +833,7 @@
       "controls": "Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/fancy-pants-adventure.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/fancy-pants-adventure/index.html"
+      "player_url": "/classroom-games/fancy-pants-adventure/"
     },
     {
       "slug": "doodle-cricket",
@@ -847,7 +847,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/doodle-cricket.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/doodle-cricket/index.html"
+      "player_url": "/classroom-games/doodle-cricket/"
     },
     {
       "slug": "planet-clicker",
@@ -861,7 +861,7 @@
       "controls": "Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/planet-clicker.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/planet-clicker/index.html"
+      "player_url": "/classroom-games/planet-clicker/"
     },
     {
       "slug": "basket-random",
@@ -875,7 +875,7 @@
       "controls": "Player 1: W: Jump / shoot; Player 2: Up arrow: Jump / shoot; Mouse click: Solo jump / shoot",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/basket-random.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-random/index.html"
+      "player_url": "/classroom-games/basket-random/"
     },
     {
       "slug": "archers",
@@ -889,7 +889,7 @@
       "controls": "Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/archers.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/archers/index.html"
+      "player_url": "/classroom-games/archers/"
     },
     {
       "slug": "death-run-3d",
@@ -903,7 +903,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/death-run-3d.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/death-run-3d/index.html"
+      "player_url": "/classroom-games/death-run-3d/"
     },
     {
       "slug": "house-of-hazards",
@@ -917,7 +917,7 @@
       "controls": "Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/house-of-hazards.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/house-of-hazards/index.html"
+      "player_url": "/classroom-games/house-of-hazards/"
     },
     {
       "slug": "sandboxels",
@@ -931,7 +931,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/sandboxels.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/sandboxels/index.html"
+      "player_url": "/classroom-games/sandboxels/"
     },
     {
       "slug": "plinko",
@@ -945,7 +945,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/plinko.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/plinko/index.html"
+      "player_url": "/classroom-games/plinko/"
     },
     {
       "slug": "2048-cupcakes",
@@ -959,7 +959,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/2048-cupcakes.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/2048-cupcakes/index.html"
+      "player_url": "/classroom-games/2048-cupcakes/"
     },
     {
       "slug": "connect-3",
@@ -987,7 +987,7 @@
       "controls": "WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/blob-eater.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/blob-eater/index.html"
+      "player_url": "/classroom-games/blob-eater/"
     },
     {
       "slug": "big-shot-boxing",
@@ -1001,7 +1001,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/big-shot-boxing.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/big-shot-boxing/index.html"
+      "player_url": "/classroom-games/big-shot-boxing/"
     },
     {
       "slug": "bloxors",
@@ -1015,7 +1015,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/bloxors.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxors/index.html"
+      "player_url": "/classroom-games/bloxors/"
     },
     {
       "slug": "apes-vs-helium",
@@ -1043,7 +1043,7 @@
       "controls": "Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/flip-rush.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/flip-rush/index.html"
+      "player_url": "/classroom-games/flip-rush/"
     },
     {
       "slug": "snowball-io",
@@ -1057,7 +1057,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/snowball-io.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/snowball-io/index.html"
+      "player_url": "/classroom-games/snowball-io/"
     },
     {
       "slug": "knights-arena",
@@ -1071,7 +1071,7 @@
       "controls": "WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/knights-arena.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/knights-arena/index.html"
+      "player_url": "/classroom-games/knights-arena/"
     },
     {
       "slug": "solitare",
@@ -1099,7 +1099,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/papa-s-pizzaria.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/papa-s-pizzaria/index.html"
+      "player_url": "/classroom-games/papa-s-pizzaria/"
     },
     {
       "slug": "axis-football-league",
@@ -1113,7 +1113,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/axis-football-league.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/axis-football-league/index.html"
+      "player_url": "/classroom-games/axis-football-league/"
     },
     {
       "slug": "tunnel-rush-2",
@@ -1141,7 +1141,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/pac-man-2027.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/pac-man-2027/index.html"
+      "player_url": "/classroom-games/pac-man-2027/"
     },
     {
       "slug": "snow-rush-3d",
@@ -1155,7 +1155,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/snow-rush-3d.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/snow-rush-3d/index.html"
+      "player_url": "/classroom-games/snow-rush-3d/"
     },
     {
       "slug": "elastic-man",
@@ -1169,7 +1169,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/elastic-man.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-man/index.html"
+      "player_url": "/classroom-games/elastic-man/"
     },
     {
       "slug": "stickman-arena",
@@ -1183,7 +1183,7 @@
       "controls": "WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/stickman-arena.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/stickman-arena/index.html"
+      "player_url": "/classroom-games/stickman-arena/"
     },
     {
       "slug": "minecraft-pocket-edition",
@@ -1211,7 +1211,7 @@
       "controls": "WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/bee-swarm-simulator-unblocked.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/bee-swarm-simulator-unblocked/index.html"
+      "player_url": "/classroom-games/bee-swarm-simulator-unblocked/"
     },
     {
       "slug": "monkey-clicker",
@@ -1225,7 +1225,7 @@
       "controls": "Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/monkey-clicker.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/monkey-clicker/index.html"
+      "player_url": "/classroom-games/monkey-clicker/"
     },
     {
       "slug": "burger-clicker",
@@ -1239,7 +1239,7 @@
       "controls": "Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/burger-clicker.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/burger-clicker/index.html"
+      "player_url": "/classroom-games/burger-clicker/"
     },
     {
       "slug": "google-snake",
@@ -1253,7 +1253,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/google-snake.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/google-snake/index.html"
+      "player_url": "/classroom-games/google-snake/"
     },
     {
       "slug": "mini-putt",
@@ -1267,7 +1267,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/mini-putt.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/mini-putt/index.html"
+      "player_url": "/classroom-games/mini-putt/"
     },
     {
       "slug": "space-invaders",
@@ -1310,7 +1310,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/territorial-io.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/territorial-io/index.html"
+      "player_url": "/classroom-games/territorial-io/"
     },
     {
       "slug": "tug-of-war",
@@ -1324,7 +1324,7 @@
       "controls": "Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/tug-of-war.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/tug-of-war/index.html"
+      "player_url": "/classroom-games/tug-of-war/"
     },
     {
       "slug": "zombs-royale",
@@ -1338,7 +1338,7 @@
       "controls": "WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/zombs-royale.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/zombs-royale/index.html"
+      "player_url": "/classroom-games/zombs-royale/"
     },
     {
       "slug": "wordle",
@@ -1352,7 +1352,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/wordle.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/wordle/index.html"
+      "player_url": "/classroom-games/wordle/"
     },
     {
       "slug": "slope-2",
@@ -1380,7 +1380,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/learn-to-fly.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/learn-to-fly/index.html"
+      "player_url": "/classroom-games/learn-to-fly/"
     },
     {
       "slug": "impossible-quiz",
@@ -1394,7 +1394,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/impossible-quiz.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/impossible-quiz/index.html"
+      "player_url": "/classroom-games/impossible-quiz/"
     },
     {
       "slug": "minesweeper",
@@ -1408,7 +1408,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/minesweeper.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/minesweeper/index.html"
+      "player_url": "/classroom-games/minesweeper/"
     },
     {
       "slug": "aground",
@@ -1439,6 +1439,36 @@
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/1v1-lol.webp",
       "player_url": "/classroom-games/1v1-lol/"
+    },
+    {
+      "slug": "brotato",
+      "title": "Brotato",
+      "url": "https://unblockedgamesclassroom.github.io/games/brotato/",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "arena",
+        "survival"
+      ],
+      "controls": "WASD or arrow keys: Move; Weapons: Fire on their own; Mouse click: Shop and menus; Space / Enter: Confirm choices",
+      "added": "2026-12-16",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/brotato.webp",
+      "player_url": "/classroom-games/brotato/"
+    },
+    {
+      "slug": "wacky-flip",
+      "title": "Wacky Flip",
+      "url": "https://unblockedgamesclassroom.github.io/games/wacky-flip/",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "flip",
+        "parkour"
+      ],
+      "controls": "Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus",
+      "added": "2026-12-16",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/wacky-flip.webp",
+      "player_url": "/classroom-games/wacky-flip/"
     }
   ]
 }

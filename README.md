@@ -52,3 +52,17 @@ classroom-games repo, iframes /classroom-games/<slug>/. Covers are the
 real catalog covers from the R2 mirror, re-encoded WebP q80 480x300.
 Catalog now 102 games. EN + ES + en-GB + en-AU pages/hubs/home/sitemap
 updated together; agent files regenerated.
+
+Daily add 2026-12-16: Temple Run 2/Spelunky (req_7d 1444/852) and then
+Real Car Driving (457) all stalled on their GitHub copies in browser
+play-tests, so none were published. Final pair: Brotato (action, req_7d
+523, play-verified arena gameplay on GitHub) + Wacky Flip (action,
+req_7d 373), game files in classroom-games. Brotato catalog cover was a
+menu screen, replaced with real gameplay screenshot, source
+https://finalboss.io/game/brotato (image
+https://images.igdb.com/igdb/image/upload/t_1080p/scgrj1.jpg); Wacky
+Flip cover is the real catalog gameplay cover. Covers WebP 480x300 +
+320w. Catalog now 104 games. EN + ES + en-GB + en-AU pages/hubs/home/
+sitemap/agent files updated together; footer count fixed to 104
+everywhere; copy entries in games-5.json (incl. polybranch/aground/
+1v1-lol, hollow-knight removed from copy).

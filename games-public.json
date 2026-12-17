@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
-  "updated": "2026-12-16",
-  "count": 104,
+  "updated": "2026-12-17",
+  "count": 106,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1469,6 +1469,36 @@
       "added": "2026-12-16",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/wacky-flip.webp",
       "player_url": "/classroom-games/wacky-flip/"
+    },
+    {
+      "slug": "basket-bros-27",
+      "title": "Basket Bros",
+      "url": "https://unblockedgamesclassroom.github.io/games/basket-bros-27/",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "2-player",
+        "basketball"
+      ],
+      "controls": "Arrow keys: Move; Space: Jump / shoot / steal; Mouse click: Menus; 2 Players Same PC (menu): A second player joins on the same keyboard; the game shows the keys for that mode",
+      "added": "2026-12-17",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/basket-bros-27.webp",
+      "player_url": "/classroom-games/basket-bros-27/"
+    },
+    {
+      "slug": "geometry-dash-lite",
+      "title": "Geometry Dash Lite",
+      "url": "https://unblockedgamesclassroom.github.io/games/geometry-dash-lite/",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "rhythm",
+        "platformer"
+      ],
+      "controls": "Space: Jump; Up arrow: Jump; Mouse click / tap: Jump; Hold: Keep jumping in a row",
+      "added": "2026-12-17",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/geometry-dash-lite.webp",
+      "player_url": "/classroom-games/geometry-dash-lite/"
     }
   ]
 }

@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — new games</title>
 <link href="https://unblockedgamesclassroom.github.io/feed.xml" rel="self"/><link href="https://unblockedgamesclassroom.github.io/"/>
-<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-16T00:00:00Z</updated>
+<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-17T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Basket Bros</title>
+<link href="https://unblockedgamesclassroom.github.io/games/basket-bros-27/"/><id>https://unblockedgamesclassroom.github.io/games/basket-bros-27/</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<summary>Sports Games game for school Chromebooks. Free in the browser, no download. Controls: Arrow keys: Move; Space: Jump / shoot / steal; Mouse click: Menus; 2 Players Same PC (menu): A second player joins on the same keyboard; the game shows the keys for that mode</summary>
+</entry>
+<entry>
+<title>Geometry Dash Lite</title>
+<link href="https://unblockedgamesclassroom.github.io/games/geometry-dash-lite/"/><id>https://unblockedgamesclassroom.github.io/games/geometry-dash-lite/</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Space: Jump; Up arrow: Jump; Mouse click / tap: Jump; Hold: Keep jumping in a row</summary>
+</entry>
 <entry>
 <title>Brotato</title>
 <link href="https://unblockedgamesclassroom.github.io/games/brotato/"/><id>https://unblockedgamesclassroom.github.io/games/brotato/</id>

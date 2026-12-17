@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 104 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-16.
+> All 106 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-17.
 
 ## Racing Games (13)
 
@@ -18,7 +18,7 @@
 - [Snow Rush 3D](https://unblockedgamesclassroom.github.io/games/snow-rush-3d/) — tags: racing, winter; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Supercar Battle](https://unblockedgamesclassroom.github.io/games/supercar-battle/) — tags: racing, cars; added 2026-12-15; controls: Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown
 
-## Action Games (25)
+## Action Games (26)
 
 - [Aground](https://unblockedgamesclassroom.github.io/games/aground/) — tags: action, survival, crafting; added 2026-12-15; controls: A / D or Left / Right arrow: Move; W or Up arrow: Jump / climb; Mouse click: Mine, chop and use items; E: Interact / pick up; Tab or I: Open inventory and crafting
 - [Archers](https://unblockedgamesclassroom.github.io/games/archers/) — tags: action, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
@@ -30,6 +30,7 @@
 - [Defend the Tank](https://unblockedgamesclassroom.github.io/games/defend-the-tank/) — tags: action, strategy; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Deltarune](https://unblockedgamesclassroom.github.io/games/deltarune/) — tags: action, rpg; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Fancy Pants Adventure](https://unblockedgamesclassroom.github.io/games/fancy-pants-adventure/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
+- [Geometry Dash Lite](https://unblockedgamesclassroom.github.io/games/geometry-dash-lite/) — tags: action, rhythm, platformer; added 2026-12-17; controls: Space: Jump; Up arrow: Jump; Mouse click / tap: Jump; Hold: Keep jumping in a row
 - [Knights Arena](https://unblockedgamesclassroom.github.io/games/knights-arena/) — tags: action, arena; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Learn to Fly](https://unblockedgamesclassroom.github.io/games/learn-to-fly/) — tags: action, physics; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [PolyBranch](https://unblockedgamesclassroom.github.io/games/polybranch/) — tags: action, timing; added 2026-12-15; controls: Click / Tap: Send the dot through the gap; Space: Send the dot through the gap
@@ -90,10 +91,11 @@
 - [World's Hardest Game](https://unblockedgamesclassroom.github.io/games/world-s-hardest-game/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or W A S D: Move the red square
 - [World's Hardest Game 2](https://unblockedgamesclassroom.github.io/games/world-s-hardest-game-2/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 
-## Sports Games (15)
+## Sports Games (16)
 
 - [A Small World Cup](https://unblockedgamesclassroom.github.io/games/a-small-world-cup/) — tags: sports, 2-player; added 2026-12-15; controls: Mouse drag and release: Flick your player; Touch drag: Same on touch screens
 - [Axis Football League](https://unblockedgamesclassroom.github.io/games/axis-football-league/) — tags: sports, football; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
+- [Basket Bros](https://unblockedgamesclassroom.github.io/games/basket-bros-27/) — tags: sports, 2-player, basketball; added 2026-12-17; controls: Player 1: WASD: Move and jump; Player 1: G: Shoot; Player 1: H: Pump fake / block; Player 2: Arrow keys: Move and jump; Player 2: K: Shoot; Player 2: L: Pump fake / block; Mouse click: Menus
 - [Basket Random](https://unblockedgamesclassroom.github.io/games/basket-random/) — tags: sports, 2-player; added 2026-12-15; controls: Player 1: W: Jump / shoot; Player 2: Up arrow: Jump / shoot; Mouse click: Solo jump / shoot
 - [Basketball Stars](https://unblockedgamesclassroom.github.io/games/basketball-stars/) — tags: sports, 2-player; added 2026-12-15; controls: Player 1: A / D: Move; Player 1: W / S: Jump / pump fake; Player 1: B / V: Shoot / steal; Player 2: Arrow keys: Move and jump; Player 2: L / K: Shoot / steal
 - [Big Shot Boxing](https://unblockedgamesclassroom.github.io/games/big-shot-boxing/) — tags: sports, boxing; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens

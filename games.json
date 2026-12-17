@@ -857,7 +857,7 @@
    "size_mb": 7.8,
    "req_7d": 278,
    "page": "/games/spiral-roll/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/spiral-roll/index.html",
+   "iframe_src": "/classroom-games/spiral-roll/",
    "thumbnail": "/assets/img/games/spiral-roll.webp",
    "future_repo_path": "/<games-repo>/spiral-roll/",
    "added": "2026-12-15",

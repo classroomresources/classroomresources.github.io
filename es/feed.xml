@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — Juegos nuevos</title>
 <link href="https://unblockedgamesclassroom.github.io/es/feed.xml" rel="self"/><link href="https://unblockedgamesclassroom.github.io/es/"/>
-<id>https://unblockedgamesclassroom.github.io/es/feed.xml</id><updated>2026-12-16T00:00:00Z</updated>
+<id>https://unblockedgamesclassroom.github.io/es/feed.xml</id><updated>2026-12-17T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Basket Bros</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/basket-bros-27/"/><id>https://unblockedgamesclassroom.github.io/es/games/basket-bros-27/</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<summary>Sports Games game for school Chromebooks. Free in the browser, no download. Controls: Flechas: Moverse; Espacio: Saltar / tirar / robar; Clic del ratón: Menús; 2 Players Same PC (menú): El segundo jugador entra en el mismo teclado; el juego muestra las teclas de ese modo</summary>
+</entry>
+<entry>
+<title>Geometry Dash Lite</title>
+<link href="https://unblockedgamesclassroom.github.io/es/games/geometry-dash-lite/"/><id>https://unblockedgamesclassroom.github.io/es/games/geometry-dash-lite/</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Espacio: Saltar; Flecha hacia arriba: Saltar; Clic del ratón / toque: Saltar; Mantener apretado: Saltar varias veces seguidas</summary>
+</entry>
 <entry>
 <title>Brotato</title>
 <link href="https://unblockedgamesclassroom.github.io/es/games/brotato/"/><id>https://unblockedgamesclassroom.github.io/es/games/brotato/</id>

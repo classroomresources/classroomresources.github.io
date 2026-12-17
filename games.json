@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -497,7 +497,7 @@
    "size_mb": 10.7,
    "req_7d": 510,
    "page": "/games/fireboy-and-watergirl-4/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/fireboy-and-watergirl-4/index.html",
+   "iframe_src": "/classroom-games/fireboy-and-watergirl-4/",
    "thumbnail": "/assets/img/games/fireboy-and-watergirl-4.webp",
    "future_repo_path": "/<games-repo>/fireboy-and-watergirl-4/",
    "added": "2026-12-15",
@@ -2082,6 +2082,48 @@
    "thumbnail": "/assets/img/games/wacky-flip.webp",
    "added": "2026-12-16",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/wacky-flip/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "basket-bros-27",
+   "title": "Basket Bros",
+   "category": "sports-games",
+   "tags": [
+    "sports",
+    "2-player",
+    "basketball"
+   ],
+   "size_mb": 21.8,
+   "req_7d": 4116,
+   "page": "/games/basket-bros-27/",
+   "iframe_src": "/classroom-games/basket-bros-27/",
+   "repo": "classroom-games",
+   "games_repo": "classroom-games",
+   "thumbnail": "/assets/img/games/basket-bros-27.webp",
+   "added": "2026-12-17",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/basket-bros-27/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "geometry-dash-lite",
+   "title": "Geometry Dash Lite",
+   "category": "action-games",
+   "tags": [
+    "action",
+    "rhythm",
+    "platformer"
+   ],
+   "size_mb": 54.9,
+   "req_7d": 423,
+   "page": "/games/geometry-dash-lite/",
+   "iframe_src": "/classroom-games/geometry-dash-lite/",
+   "repo": "classroom-games",
+   "games_repo": "classroom-games",
+   "thumbnail": "/assets/img/games/geometry-dash-lite.webp",
+   "added": "2026-12-17",
+   "thumbnail_source": "https://iogames.onl/geometry-dash-lite (real gameplay screenshot; catalog cover was a logo, replaced)",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

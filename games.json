@@ -897,7 +897,7 @@
    "size_mb": 9.3,
    "req_7d": 263,
    "page": "/games/hill-climb-racing-lite/",
-   "iframe_src": "https://assets.unblockedgamesclassroom.com/games/mirror/hill-climb-racing-lite/index.html",
+   "iframe_src": "/classroom-games/hill-climb-racing-lite/",
    "thumbnail": "/assets/img/games/hill-climb-racing-lite.webp",
    "future_repo_path": "/<games-repo>/hill-climb-racing-lite/",
    "added": "2026-12-15",

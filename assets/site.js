@@ -1,6 +1,11 @@
 (()=>{const s=document.getElementById('search'),cards=[...document.querySelectorAll('.card')];let raf=0;
-const run=()=>{const q=s.value.trim().toLowerCase();for(const c of cards)c.style.display=c.dataset.name.includes(q)?'':'none'};
+const norm=v=>(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const syn={carreras:'racing',accion:'action',deportes:'sports',rompecabezas:'puzzle',puzles:'puzzle',multijugador:'multiplayer',jugadores:'player',futbol:'football soccer',basquetbol:'basketball',baloncesto:'basketball',two:'2',games:'',game:'',juegos:'',juego:''};
+const run=()=>{let q=norm(s.value).split(' ').filter(Boolean).map(w=>syn[w]!==undefined?syn[w]:w).join(' ');let n=0;for(const c of cards){const hay=norm(c.dataset.name+' '+(c.textContent||''));const ok=!q||q.split(' ').every(w=>hay.includes(w));c.style.display=ok?'':'none';if(ok)n++}
+let m=document.getElementById('search-empty');if(!m&&cards.length){m=document.createElement('p');m.id='search-empty';m.setAttribute('role','status');cards[0].parentNode.before(m)}
+if(m){m.textContent=q&&!n?'No games found — try another name.':'';m.style.display=q&&!n?'':'none'}};
 if(s){s.addEventListener('input',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(run)},{passive:true});
+s.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const q=s.value.trim();if(!q)return;const loc=location.pathname.match(/^\/(es-mx|es|en-gb|en-au)\//);const base=loc?'/'+loc[1]:'';if(cards.length<20||!location.pathname.endsWith(base+'/')&&!location.pathname.endsWith('/games/'))location.href=base+'/games/?q='+encodeURIComponent(q);else run()}});
 const q=new URLSearchParams(location.search).get('q');if(q){s.value=q;run()}}
 const b=document.querySelector('.menu-btn'),n=document.getElementById('main-nav');
 if(b&&n){const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};

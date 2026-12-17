@@ -313,7 +313,7 @@
       "controls": "Mouse click / tap: Play a card or draw; UNO button: Call UNO with one card left",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/uno.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/uno/index.html"
+      "player_url": "/classroom-games/uno/"
     },
     {
       "slug": "nut-simulator",
@@ -327,7 +327,7 @@
       "controls": "Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/nut-simulator.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/nut-simulator/index.html"
+      "player_url": "/classroom-games/nut-simulator/"
     },
     {
       "slug": "happy-fishing",
@@ -384,7 +384,7 @@
       "controls": "Up arrow or W: Accelerate; Space or E: Shift gear; Mouse: Menus, tuning and bets",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/drag-racing-club.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/drag-racing-club/index.html"
+      "player_url": "/classroom-games/drag-racing-club/"
     },
     {
       "slug": "world-s-hardest-game",
@@ -567,7 +567,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/recoil.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/recoil/index.html"
+      "player_url": "/classroom-games/recoil/"
     },
     {
       "slug": "guess-the-flag",
@@ -679,7 +679,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/sandspiel.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/sandspiel/index.html"
+      "player_url": "/classroom-games/sandspiel/"
     },
     {
       "slug": "world-s-hardest-game-2",
@@ -973,7 +973,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/connect-3.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/connect-3/index.html"
+      "player_url": "/classroom-games/connect-3/"
     },
     {
       "slug": "blob-eater",
@@ -1085,7 +1085,7 @@
       "controls": "Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/solitare.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/solitare/index.html"
+      "player_url": "/classroom-games/solitare/"
     },
     {
       "slug": "papa-s-pizzaria",
@@ -1281,7 +1281,7 @@
       "controls": "Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens",
       "added": "2026-12-15",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/space-invaders.webp",
-      "player_url": "https://assets.unblockedgamesclassroom.com/games/mirror/space-invaders/index.html"
+      "player_url": "/classroom-games/space-invaders/"
     },
     {
       "slug": "melon-sandbox",

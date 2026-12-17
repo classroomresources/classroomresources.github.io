@@ -66,3 +66,12 @@ Flip cover is the real catalog gameplay cover. Covers WebP 480x300 +
 sitemap/agent files updated together; footer count fixed to 104
 everywhere; copy entries in games-5.json (incl. polybranch/aground/
 1v1-lol, hollow-knight removed from copy).
+
+Daily add 2026-12-17: Basket Bros (sports, req_7d 4116) + Geometry Dash Lite
+(action, req_7d 423), game files in classroom-games, iframes
+/classroom-games/<slug>/. Jumbo Mario skipped (stub cch). Basket Bros cover is
+the real catalog gameplay cover; Geometry Dash Lite catalog cover was a logo,
+replaced with real gameplay screenshot, source https://iogames.onl/geometry-dash-lite.
+Covers WebP 480x300 + 320w. Catalog now 106 games. EN + ES + es-MX + en-GB +
+en-AU pages/hubs/home/sitemap/agent files updated together; footer count 106
+everywhere; copy entries in games-5.json files.

@@ -75,3 +75,13 @@ replaced with real gameplay screenshot, source https://iogames.onl/geometry-dash
 Covers WebP 480x300 + 320w. Catalog now 106 games. EN + ES + es-MX + en-GB +
 en-AU pages/hubs/home/sitemap/agent files updated together; footer count 106
 everywhere; copy entries in games-5.json files.
+
+Daily add 2026-12-18: Wave Rider (action, req_7d 340) + Bouncy
+Basketball (sports, req_7d 339), game files in new classroom-games-2 repo
+(classroom-games near ~800MB target), iframes /classroom-games-2/<slug>/.
+Highway Traffic (339) domain-locked on github.io, not published. Superbike
+(373) skipped: player input unverified. Car vs Police / Brawl Stars /
+Spaceflight skipped: crawler captures almost no files. Covers are the real
+catalog gameplay covers, WebP 480x300 + 320w. Catalog now 108 games.
+EN + ES + es-MX + en-GB + en-AU pages/hubs/home/sitemap/agent files updated
+together; footer count 108 everywhere; copy in games-5.json files.

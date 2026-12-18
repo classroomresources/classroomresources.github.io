@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — new games</title>
 <link href="https://unblockedgamesclassroom.github.io/feed.xml" rel="self"/><link href="https://unblockedgamesclassroom.github.io/"/>
-<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-17T00:00:00Z</updated>
+<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-18T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Wave Rider</title>
+<link href="https://unblockedgamesclassroom.github.io/games/wave-rider/"/><id>https://unblockedgamesclassroom.github.io/games/wave-rider/</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens</summary>
+</entry>
+<entry>
+<title>Bouncy Basketball</title>
+<link href="https://unblockedgamesclassroom.github.io/games/bouncy-basketball/"/><id>https://unblockedgamesclassroom.github.io/games/bouncy-basketball/</id>
+<updated>2026-12-18T00:00:00Z</updated>
+<summary>Sports Games game for school Chromebooks. Free in the browser, no download. Controls: Enter / mouse click: Start and menus; D: Player 1 — jump, lean and shoot; J: Player 2 — jump, lean and shoot (2-player game)</summary>
+</entry>
 <entry>
 <title>Basket Bros</title>
 <link href="https://unblockedgamesclassroom.github.io/games/basket-bros-27/"/><id>https://unblockedgamesclassroom.github.io/games/basket-bros-27/</id>

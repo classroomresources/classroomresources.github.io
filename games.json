@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2124,6 +2124,48 @@
    "thumbnail": "/assets/img/games/geometry-dash-lite.webp",
    "added": "2026-12-17",
    "thumbnail_source": "https://iogames.onl/geometry-dash-lite (real gameplay screenshot; catalog cover was a logo, replaced)",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "wave-rider",
+   "title": "Wave Rider",
+   "category": "action-games",
+   "tags": [
+    "action",
+    "surfing",
+    "runner"
+   ],
+   "size_mb": 71.1,
+   "req_7d": 340,
+   "page": "/games/wave-rider/",
+   "iframe_src": "/classroom-games-2/wave-rider/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/wave-rider.webp",
+   "added": "2026-12-18",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/wave-rider/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "bouncy-basketball",
+   "title": "Bouncy Basketball",
+   "category": "sports-games",
+   "tags": [
+    "sports",
+    "2-player",
+    "basketball"
+   ],
+   "size_mb": 25.7,
+   "req_7d": 339,
+   "page": "/games/bouncy-basketball/",
+   "iframe_src": "/classroom-games-2/bouncy-basketball/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/bouncy-basketball.webp",
+   "added": "2026-12-18",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bouncy-basketball/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

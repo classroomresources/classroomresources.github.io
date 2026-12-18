@@ -1,6 +1,6 @@
 # Unblocked Games Classroom
 
-> Free browser games picked for school Chromebooks. 106 games, no downloads, no sign-up. A lite classroom edition; the full catalog is at https://unblockedgamesclassroom.com/.
+> Free browser games picked for school Chromebooks. 108 games, no downloads, no sign-up. A lite classroom edition; the full catalog is at https://unblockedgamesclassroom.com/.
 
 ## Key pages
 
@@ -15,9 +15,9 @@
 ## Categories
 
 - [Racing Games](https://unblockedgamesclassroom.github.io/racing-games/): 13 games
-- [Action Games](https://unblockedgamesclassroom.github.io/action-games/): 26 games
+- [Action Games](https://unblockedgamesclassroom.github.io/action-games/): 27 games
 - [Puzzle Games](https://unblockedgamesclassroom.github.io/puzzle-games/): 41 games
-- [Sports Games](https://unblockedgamesclassroom.github.io/sports-games/): 16 games
+- [Sports Games](https://unblockedgamesclassroom.github.io/sports-games/): 17 games
 - [Multiplayer Games](https://unblockedgamesclassroom.github.io/multiplayer-games/): 9 games
 - [2 Player Games](https://unblockedgamesclassroom.github.io/2-player-games/): 1 games
 
@@ -41,18 +41,8 @@
 
 ## Machine-readable
 
-- [Full game index](https://unblockedgamesclassroom.github.io/llms-full.txt): all 106 games with controls
+- [Full game index](https://unblockedgamesclassroom.github.io/llms-full.txt): all 108 games with controls
 - [games-public.json](https://unblockedgamesclassroom.github.io/games-public.json): structured game data
 - [Sitemap](https://unblockedgamesclassroom.github.io/sitemap.xml) · [New-games feed](https://unblockedgamesclassroom.github.io/feed.xml)
 
-Last updated: 2026-12-17
-
-Spanish version: https://unblockedgamesclassroom.github.io/es/ (juegos desbloqueados gratis para la escuela, sin descargar).
-
-UK English version: https://unblockedgamesclassroom.github.io/en-gb/ (free unblocked games for UK school Chromebooks, break-time picks).
-
-Australian English version: https://unblockedgamesclassroom.github.io/en-au/ (free unblocked games for Aussie school Chromebooks, recess picks).
-
-## Mexican Spanish (es-MX)
-- [Inicio México](https://unblockedgamesclassroom.github.io/es-mx/): juegos desbloqueados gratis para la escuela en México, en Chromebook, sin descargar nada
-- [Todos los juegos](https://unblockedgamesclassroom.github.io/es-mx/games/)
+Last updated: 2026-12-18

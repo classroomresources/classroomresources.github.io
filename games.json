@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2166,6 +2166,49 @@
    "thumbnail": "/assets/img/games/bouncy-basketball.webp",
    "added": "2026-12-18",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bouncy-basketball/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "traffic-jam-3d",
+   "title": "Traffic Jam 3D",
+   "category": "racing-games",
+   "tags": [
+    "racing",
+    "driving",
+    "traffic",
+    "3d"
+   ],
+   "size_mb": 43.8,
+   "req_7d": 316,
+   "page": "/games/traffic-jam-3d/",
+   "iframe_src": "/classroom-games-2/traffic-jam-3d/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/traffic-jam-3d.webp",
+   "added": "2026-12-19",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/traffic-jam-3d/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "bloxorz",
+   "title": "Bloxorz",
+   "category": "puzzle-games",
+   "tags": [
+    "puzzle",
+    "block",
+    "logic"
+   ],
+   "size_mb": 38.0,
+   "req_7d": 270,
+   "page": "/games/bloxorz/",
+   "iframe_src": "/classroom-games-2/bloxorz/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/bloxorz.webp",
+   "added": "2026-12-19",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxorz/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

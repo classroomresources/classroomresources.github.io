@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
-  "updated": "2026-12-18",
-  "count": 108,
+  "updated": "2026-12-19",
+  "count": 110,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1529,6 +1529,37 @@
       "added": "2026-12-18",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/bouncy-basketball.webp",
       "player_url": "/classroom-games-2/bouncy-basketball/"
+    },
+    {
+      "slug": "traffic-jam-3d",
+      "title": "Traffic Jam 3D",
+      "url": "https://unblockedgamesclassroom.github.io/games/traffic-jam-3d/",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving",
+        "traffic",
+        "3d"
+      ],
+      "controls": "Mouse: Menus — NEXT, mode and level select; A / left arrow: Steer left; D / right arrow: Steer right",
+      "added": "2026-12-19",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/traffic-jam-3d.webp",
+      "player_url": "/classroom-games-2/traffic-jam-3d/"
+    },
+    {
+      "slug": "bloxorz",
+      "title": "Bloxorz",
+      "url": "https://unblockedgamesclassroom.github.io/games/bloxorz/",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "block",
+        "logic"
+      ],
+      "controls": "Arrow keys: Roll the block; Mouse: Menus — Start New Game, Load Stage, Skip Instructions",
+      "added": "2026-12-19",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/bloxorz.webp",
+      "player_url": "/classroom-games-2/bloxorz/"
     }
   ]
 }

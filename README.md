@@ -85,3 +85,14 @@ Spaceflight skipped: crawler captures almost no files. Covers are the real
 catalog gameplay covers, WebP 480x300 + 320w. Catalog now 108 games.
 EN + ES + es-MX + en-GB + en-AU pages/hubs/home/sitemap/agent files updated
 together; footer count 108 everywhere; copy in games-5.json files.
+
+Daily add 2026-12-19: Traffic Jam 3D (racing, req_7d 316) + Bloxorz
+(puzzle, req_7d 270), game files in classroom-games-2, iframes
+/classroom-games-2/<slug>/. Sandbox stalled at full loading bar, Oops No
+Brakes black screen, 8 Ball Pool Ruffle wasm chunk missing, Boat Racing
+stuck at 97%, Chicken Royale missing Unity data part0, Madalin Stunt Cars 2
+stalled near-full bar — none published. Escape Road 3/Bus Simulator/Search
+for the Needle skipped: 100MB+ total. Covers are the real catalog covers,
+WebP 480x300 + 320w. Catalog now 110 games. EN + ES + es-MX + en-GB + en-AU
+pages/hubs/home/sitemap/agent files updated together; footer count 110
+everywhere; copy in games-5.json files.

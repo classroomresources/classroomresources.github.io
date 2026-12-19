@@ -1,8 +1,8 @@
 # Unblocked Games Classroom — full game index
 
-> All 108 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-18.
+> All 110 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-19.
 
-## Racing Games (13)
+## Racing Games (14)
 
 - [Drag Racing Club](https://unblockedgamesclassroom.github.io/games/drag-racing-club/) — tags: racing, cars; added 2026-12-15; controls: Up arrow or W: Accelerate; Space or E: Shift gear; Mouse: Menus, tuning and bets
 - [Drift Boss](https://unblockedgamesclassroom.github.io/games/drift-boss/) — tags: racing, driving; added 2026-12-15; controls: Space or mouse hold: Drift / turn; Release: Straighten up; Touch hold: Drift on touch screens
@@ -17,6 +17,7 @@
 - [Snow Rider](https://unblockedgamesclassroom.github.io/games/snow-rider/) — tags: racing, winter; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Snow Rush 3D](https://unblockedgamesclassroom.github.io/games/snow-rush-3d/) — tags: racing, winter; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Supercar Battle](https://unblockedgamesclassroom.github.io/games/supercar-battle/) — tags: racing, cars; added 2026-12-15; controls: Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown
+- [Traffic Jam 3D](https://unblockedgamesclassroom.github.io/games/traffic-jam-3d/) — tags: racing, driving, traffic, 3d; added 2026-12-19; controls: Mouse: Menus — NEXT, mode and level select; A / left arrow: Steer left; D / right arrow: Steer right
 
 ## Action Games (27)
 
@@ -48,7 +49,7 @@
 - [Wacky Flip](https://unblockedgamesclassroom.github.io/games/wacky-flip/) — tags: action, flip, parkour; added 2026-12-16; controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus
 - [Wave Rider](https://unblockedgamesclassroom.github.io/games/wave-rider/) — tags: action, surfing, runner; added 2026-12-18; controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens
 
-## Puzzle Games (41)
+## Puzzle Games (42)
 
 - [2048 Cupcakes](https://unblockedgamesclassroom.github.io/games/2048-cupcakes/) — tags: puzzle, numbers; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [A Game About Feeding a Black Hole](https://unblockedgamesclassroom.github.io/games/a-game-about-feeding-a-black-hole/) — tags: puzzle, physics; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
@@ -57,6 +58,7 @@
 - [Bee Swarm Simulator](https://unblockedgamesclassroom.github.io/games/bee-swarm-simulator-unblocked/) — tags: puzzle, idle; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Block Blast](https://unblockedgamesclassroom.github.io/games/block-blast/) — tags: puzzle, blocks; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Bloxors](https://unblockedgamesclassroom.github.io/games/bloxors/) — tags: puzzle, blocks; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
+- [Bloxorz](https://unblockedgamesclassroom.github.io/games/bloxorz/) — tags: puzzle, block, logic; added 2026-12-19; controls: Arrow keys: Roll the block; Mouse: Menus — Start New Game, Load Stage, Skip Instructions
 - [Burger Clicker](https://unblockedgamesclassroom.github.io/games/burger-clicker/) — tags: puzzle, idle; added 2026-12-15; controls: Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown
 - [Candy Jump](https://unblockedgamesclassroom.github.io/games/candy-jump/) — tags: puzzle, platformer; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Connect 3](https://unblockedgamesclassroom.github.io/games/connect-3/) — tags: puzzle, match; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed

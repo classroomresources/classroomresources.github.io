@@ -96,3 +96,13 @@ for the Needle skipped: 100MB+ total. Covers are the real catalog covers,
 WebP 480x300 + 320w. Catalog now 110 games. EN + ES + es-MX + en-GB + en-AU
 pages/hubs/home/sitemap/agent files updated together; footer count 110
 everywhere; copy in games-5.json files.
+
+Daily add 2026-12-20: Top Speed 3D (racing, req_7d 351) + Rocket
+Soccer Derby (sports, req_7d 257), game files in classroom-games-2,
+iframes /classroom-games-2/<slug>/. Super Star Car blank white page,
+2 Minute Football stalled at 0%, Burrito Bison 3 belt-splash stall,
+Raccoon Racing Ruffle wasm missing - none published. Covers are the
+real catalog covers, WebP 480x300 + 320w. Catalog now 112 games.
+EN + ES + es-MX + en-GB + en-AU pages/hubs/home/sitemap/agent files
+updated together; footer count 112 everywhere; copy in games-5.json
+files.

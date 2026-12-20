@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
-  "updated": "2026-12-19",
-  "count": 110,
+  "updated": "2026-12-20",
+  "count": 112,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1560,6 +1560,38 @@
       "added": "2026-12-19",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/bloxorz.webp",
       "player_url": "/classroom-games-2/bloxorz/"
+    },
+    {
+      "slug": "top-speed-3d",
+      "title": "Top Speed 3D",
+      "url": "https://unblockedgamesclassroom.github.io/games/top-speed-3d/",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving",
+        "car",
+        "3d"
+      ],
+      "controls": "Mouse: Click PLAY and the on-screen buttons; W / up arrow: Accelerate; G / H: Change car; M / N: Change map",
+      "added": "2026-12-20",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/top-speed-3d.webp",
+      "player_url": "/classroom-games-2/top-speed-3d/"
+    },
+    {
+      "slug": "rocket-soccer-derby",
+      "title": "Rocket Soccer Derby",
+      "url": "https://unblockedgamesclassroom.github.io/games/rocket-soccer-derby/",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "soccer",
+        "cars",
+        "multiplayer"
+      ],
+      "controls": "W: Accelerate; S: Reverse; A / D: Steer; Shift: Nitro boost; Space: Jump; Esc: Pause; Mouse: Menus — QUICK PLAY and START",
+      "added": "2026-12-20",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/rocket-soccer-derby.webp",
+      "player_url": "/classroom-games-2/rocket-soccer-derby/"
     }
   ]
 }

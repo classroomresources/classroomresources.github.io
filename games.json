@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2209,6 +2209,50 @@
    "thumbnail": "/assets/img/games/bloxorz.webp",
    "added": "2026-12-19",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bloxorz/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "top-speed-3d",
+   "title": "Top Speed 3D",
+   "category": "racing-games",
+   "tags": [
+    "racing",
+    "driving",
+    "car",
+    "3d"
+   ],
+   "size_mb": 67.6,
+   "req_7d": 351,
+   "page": "/games/top-speed-3d/",
+   "iframe_src": "/classroom-games-2/top-speed-3d/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/top-speed-3d.webp",
+   "added": "2026-12-20",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/top-speed-3d/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "rocket-soccer-derby",
+   "title": "Rocket Soccer Derby",
+   "category": "sports-games",
+   "tags": [
+    "sports",
+    "soccer",
+    "cars",
+    "multiplayer"
+   ],
+   "size_mb": 58.0,
+   "req_7d": 257,
+   "page": "/games/rocket-soccer-derby/",
+   "iframe_src": "/classroom-games-2/rocket-soccer-derby/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/rocket-soccer-derby.webp",
+   "added": "2026-12-20",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-soccer-derby/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

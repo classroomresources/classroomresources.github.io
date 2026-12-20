@@ -1,8 +1,8 @@
 # Unblocked Games Classroom — full game index
 
-> All 110 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-19.
+> All 112 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-20.
 
-## Racing Games (14)
+## Racing Games (15)
 
 - [Drag Racing Club](https://unblockedgamesclassroom.github.io/games/drag-racing-club/) — tags: racing, cars; added 2026-12-15; controls: Up arrow or W: Accelerate; Space or E: Shift gear; Mouse: Menus, tuning and bets
 - [Drift Boss](https://unblockedgamesclassroom.github.io/games/drift-boss/) — tags: racing, driving; added 2026-12-15; controls: Space or mouse hold: Drift / turn; Release: Straighten up; Touch hold: Drift on touch screens
@@ -17,6 +17,7 @@
 - [Snow Rider](https://unblockedgamesclassroom.github.io/games/snow-rider/) — tags: racing, winter; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Snow Rush 3D](https://unblockedgamesclassroom.github.io/games/snow-rush-3d/) — tags: racing, winter; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Supercar Battle](https://unblockedgamesclassroom.github.io/games/supercar-battle/) — tags: racing, cars; added 2026-12-15; controls: Arrow keys or WASD: Drive and steer; Space: Brake, boost or handbrake; Touch: On-screen pedals where shown
+- [Top Speed 3D](https://unblockedgamesclassroom.github.io/games/top-speed-3d/) — tags: racing, driving, car, 3d; added 2026-12-20; controls: Mouse: Click PLAY and the on-screen buttons; W / up arrow: Accelerate; G / H: Change car; M / N: Change map
 - [Traffic Jam 3D](https://unblockedgamesclassroom.github.io/games/traffic-jam-3d/) — tags: racing, driving, traffic, 3d; added 2026-12-19; controls: Mouse: Menus — NEXT, mode and level select; A / left arrow: Steer left; D / right arrow: Steer right
 
 ## Action Games (27)
@@ -94,7 +95,7 @@
 - [World's Hardest Game](https://unblockedgamesclassroom.github.io/games/world-s-hardest-game/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or W A S D: Move the red square
 - [World's Hardest Game 2](https://unblockedgamesclassroom.github.io/games/world-s-hardest-game-2/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 
-## Sports Games (17)
+## Sports Games (18)
 
 - [A Small World Cup](https://unblockedgamesclassroom.github.io/games/a-small-world-cup/) — tags: sports, 2-player; added 2026-12-15; controls: Mouse drag and release: Flick your player; Touch drag: Same on touch screens
 - [Axis Football League](https://unblockedgamesclassroom.github.io/games/axis-football-league/) — tags: sports, football; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
@@ -110,6 +111,7 @@
 - [Mini Putt](https://unblockedgamesclassroom.github.io/games/mini-putt/) — tags: sports, golf; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Retro Bowl](https://unblockedgamesclassroom.github.io/games/retro-bowl/) — tags: sports, management; added 2026-12-15; controls: Mouse / touch: Aim and throw passes, menus; Arrow keys or A / D: Move the ball carrier; Drag and release: Set pass power and direction
 - [Rocket League 2D](https://unblockedgamesclassroom.github.io/games/rocket-league-2d/) — tags: sports, cars, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
+- [Rocket Soccer Derby](https://unblockedgamesclassroom.github.io/games/rocket-soccer-derby/) — tags: sports, soccer, cars, multiplayer; added 2026-12-20; controls: W: Accelerate; S: Reverse; A / D: Steer; Shift: Nitro boost; Space: Jump; Esc: Pause; Mouse: Menus — QUICK PLAY and START
 - [Soccer Bros 2](https://unblockedgamesclassroom.github.io/games/soccer-bros-2/) — tags: sports, multiplayer, 2-player; added 2026-12-15; controls: Player 1: W A S D: Move and jump; Player 1: G / H: Shoot / tackle; Player 2: Arrow keys: Move and jump; Player 2: L / K: Shoot / tackle
 - [Soccer Random](https://unblockedgamesclassroom.github.io/games/soccer-random/) — tags: sports, 2-player, multiplayer; added 2026-12-15; controls: Player 1: W: Jump / kick; Player 2: Up arrow: Jump / kick; Mouse click: Solo play jump / kick
 - [Table Tennis Tour](https://unblockedgamesclassroom.github.io/games/table-tennis-tour/) — tags: sports, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed

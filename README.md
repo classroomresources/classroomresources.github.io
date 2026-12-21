@@ -106,3 +106,14 @@ real catalog covers, WebP 480x300 + 320w. Catalog now 112 games.
 EN + ES + es-MX + en-GB + en-AU pages/hubs/home/sitemap/agent files
 updated together; footer count 112 everywhere; copy in games-5.json
 files.
+
+Daily add 2026-12-21: Super Liquid Soccer (sports, req_7d 223) +
+Scrap Metal 3 (racing, req_7d 204), game files in classroom-games-2,
+iframes /classroom-games-2/<slug>/. Funny Puzzles + Golf Orbit Unity
+gzip parse errors, Real Pool 3D + Car Ball 3D + MX Offroad splash/
+loading stalls, Basketball Legends + Stunt Dirt Bike + Bloons TD 5 +
+Red Ball Ruffle wasm missing, Escape Road input unresponsive - none
+published. Covers are the real catalog gameplay covers, WebP 480x300
++ 320w. Catalog now 114 games. EN + ES + es-MX + en-GB + en-AU pages/
+hubs/home/sitemap/agent files updated together; footer count 114
+everywhere; copy in games-5.json files.

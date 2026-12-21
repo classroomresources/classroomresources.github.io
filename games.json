@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2253,6 +2253,51 @@
    "thumbnail": "/assets/img/games/rocket-soccer-derby.webp",
    "added": "2026-12-20",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/rocket-soccer-derby/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "super-liquid-soccer",
+   "title": "Super Liquid Soccer",
+   "category": "sports-games",
+   "tags": [
+    "sports",
+    "soccer",
+    "football",
+    "3d"
+   ],
+   "size_mb": 28.4,
+   "req_7d": 223,
+   "page": "/games/super-liquid-soccer/",
+   "iframe_src": "/classroom-games-2/super-liquid-soccer/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/super-liquid-soccer.webp",
+   "added": "2026-12-21",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/super-liquid-soccer/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "scrap-metal-3",
+   "title": "Scrap Metal 3",
+   "category": "racing-games",
+   "tags": [
+    "racing",
+    "driving",
+    "car",
+    "3d",
+    "sandbox"
+   ],
+   "size_mb": 51.7,
+   "req_7d": 204,
+   "page": "/games/scrap-metal-3/",
+   "iframe_src": "/classroom-games-2/scrap-metal-3/",
+   "repo": "classroom-games-2",
+   "games_repo": "classroom-games-2",
+   "thumbnail": "/assets/img/games/scrap-metal-3.webp",
+   "added": "2026-12-21",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/scrap-metal-3/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

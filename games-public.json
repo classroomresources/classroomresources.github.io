@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
-  "updated": "2026-12-20",
-  "count": 112,
+  "updated": "2026-12-21",
+  "count": 114,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1592,6 +1592,39 @@
       "added": "2026-12-20",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/rocket-soccer-derby.webp",
       "player_url": "/classroom-games-2/rocket-soccer-derby/"
+    },
+    {
+      "slug": "super-liquid-soccer",
+      "title": "Super Liquid Soccer",
+      "url": "https://unblockedgamesclassroom.github.io/games/super-liquid-soccer/",
+      "category": "sports-games",
+      "tags": [
+        "sports",
+        "soccer",
+        "football",
+        "3d"
+      ],
+      "controls": "W / A / S / D: Move your player; Arrow keys: Move your player; Esc: Pause / exit",
+      "added": "2026-12-21",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/super-liquid-soccer.webp",
+      "player_url": "/classroom-games-2/super-liquid-soccer/"
+    },
+    {
+      "slug": "scrap-metal-3",
+      "title": "Scrap Metal 3",
+      "url": "https://unblockedgamesclassroom.github.io/games/scrap-metal-3/",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving",
+        "car",
+        "3d",
+        "sandbox"
+      ],
+      "controls": "Mouse: Menus — Play Game, Prev and Next car; W: Accelerate / drive forward",
+      "added": "2026-12-21",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/scrap-metal-3.webp",
+      "player_url": "/classroom-games-2/scrap-metal-3/"
     }
   ]
 }

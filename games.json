@@ -1,5 +1,5 @@
 {
- "site": "https://unblockedgamesclassroom.github.io",
+ "site": "https://classroomresources.github.io",
  "updated": "2026-12-22",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [

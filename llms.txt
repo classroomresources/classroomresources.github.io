@@ -4,45 +4,45 @@
 
 ## Key pages
 
-- [Home](https://unblockedgamesclassroom.github.io/): search, popular and new games, all categories
-- [All games A-Z](https://unblockedgamesclassroom.github.io/games/): every game on one page
-- [New games](https://unblockedgamesclassroom.github.io/new-games/): latest additions (2 added daily)
-- [Popular games](https://unblockedgamesclassroom.github.io/popular-games/): most played
-- [About](https://unblockedgamesclassroom.github.io/about/): what this site is and how games are chosen
-- [Contact](https://unblockedgamesclassroom.github.io/contact/): report a broken game or request one (avnilotechnologies@gmail.com)
-- [Privacy](https://unblockedgamesclassroom.github.io/privacy/) · [Terms](https://unblockedgamesclassroom.github.io/terms/) · [DMCA](https://unblockedgamesclassroom.github.io/dmca/)
+- [Home](https://classroomresources.github.io/): search, popular and new games, all categories
+- [All games A-Z](https://classroomresources.github.io/games/): every game on one page
+- [New games](https://classroomresources.github.io/new-games/): latest additions (2 added daily)
+- [Popular games](https://classroomresources.github.io/popular-games/): most played
+- [About](https://classroomresources.github.io/about/): what this site is and how games are chosen
+- [Contact](https://classroomresources.github.io/contact/): report a broken game or request one (avnilotechnologies@gmail.com)
+- [Privacy](https://classroomresources.github.io/privacy/) · [Terms](https://classroomresources.github.io/terms/) · [DMCA](https://classroomresources.github.io/dmca/)
 
 ## Categories
 
-- [Racing Games](https://unblockedgamesclassroom.github.io/racing-games/): 17 games
-- [Action Games](https://unblockedgamesclassroom.github.io/action-games/): 28 games
-- [Puzzle Games](https://unblockedgamesclassroom.github.io/puzzle-games/): 42 games
-- [Sports Games](https://unblockedgamesclassroom.github.io/sports-games/): 19 games
-- [Multiplayer Games](https://unblockedgamesclassroom.github.io/multiplayer-games/): 9 games
-- [2 Player Games](https://unblockedgamesclassroom.github.io/2-player-games/): 1 games
+- [Racing Games](https://classroomresources.github.io/racing-games/): 17 games
+- [Action Games](https://classroomresources.github.io/action-games/): 28 games
+- [Puzzle Games](https://classroomresources.github.io/puzzle-games/): 42 games
+- [Sports Games](https://classroomresources.github.io/sports-games/): 19 games
+- [Multiplayer Games](https://classroomresources.github.io/multiplayer-games/): 9 games
+- [2 Player Games](https://classroomresources.github.io/2-player-games/): 1 games
 
 ## Most played games
 
-- [Aground](https://unblockedgamesclassroom.github.io/games/aground/): Action Games
-- [Basket Bros](https://unblockedgamesclassroom.github.io/games/basket-bros-27/): Sports Games
-- [Subway Surfers](https://unblockedgamesclassroom.github.io/games/subway-surfers/): Action Games
-- [Run 3](https://unblockedgamesclassroom.github.io/games/run-3/): Action Games
-- [1v1.LOL](https://unblockedgamesclassroom.github.io/games/1v1-lol/): Multiplayer Games
-- [Basketball Stars](https://unblockedgamesclassroom.github.io/games/basketball-stars/): Sports Games
-- [Cookie Clicker](https://unblockedgamesclassroom.github.io/games/cookie-clicker/): Puzzle Games
-- [Magic Tiles 3](https://unblockedgamesclassroom.github.io/games/magic-tiles-3/): Puzzle Games
-- [Retro Bowl](https://unblockedgamesclassroom.github.io/games/retro-bowl/): Sports Games
-- [Tower Square](https://unblockedgamesclassroom.github.io/games/tower-square/): Puzzle Games
-- [Among Us](https://unblockedgamesclassroom.github.io/games/among-us/): Multiplayer Games
-- [Parking Fury 2](https://unblockedgamesclassroom.github.io/games/parking-fury-2/): Racing Games
-- [Tunnel Rush](https://unblockedgamesclassroom.github.io/games/tunnel-rush/): Action Games
-- [Soccer Bros 2](https://unblockedgamesclassroom.github.io/games/soccer-bros-2/): Sports Games
-- [Chrome Dino](https://unblockedgamesclassroom.github.io/games/chrome-dino/): Action Games
+- [Aground](https://classroomresources.github.io/games/aground/): Action Games
+- [Basket Bros](https://classroomresources.github.io/games/basket-bros-27/): Sports Games
+- [Subway Surfers](https://classroomresources.github.io/games/subway-surfers/): Action Games
+- [Run 3](https://classroomresources.github.io/games/run-3/): Action Games
+- [1v1.LOL](https://classroomresources.github.io/games/1v1-lol/): Multiplayer Games
+- [Basketball Stars](https://classroomresources.github.io/games/basketball-stars/): Sports Games
+- [Cookie Clicker](https://classroomresources.github.io/games/cookie-clicker/): Puzzle Games
+- [Magic Tiles 3](https://classroomresources.github.io/games/magic-tiles-3/): Puzzle Games
+- [Retro Bowl](https://classroomresources.github.io/games/retro-bowl/): Sports Games
+- [Tower Square](https://classroomresources.github.io/games/tower-square/): Puzzle Games
+- [Among Us](https://classroomresources.github.io/games/among-us/): Multiplayer Games
+- [Parking Fury 2](https://classroomresources.github.io/games/parking-fury-2/): Racing Games
+- [Tunnel Rush](https://classroomresources.github.io/games/tunnel-rush/): Action Games
+- [Soccer Bros 2](https://classroomresources.github.io/games/soccer-bros-2/): Sports Games
+- [Chrome Dino](https://classroomresources.github.io/games/chrome-dino/): Action Games
 
 ## Machine-readable
 
-- [Full game index](https://unblockedgamesclassroom.github.io/llms-full.txt): all 116 games with controls
-- [games-public.json](https://unblockedgamesclassroom.github.io/games-public.json): structured game data
-- [Sitemap](https://unblockedgamesclassroom.github.io/sitemap.xml) · [New-games feed](https://unblockedgamesclassroom.github.io/feed.xml)
+- [Full game index](https://classroomresources.github.io/llms-full.txt): all 116 games with controls
+- [games-public.json](https://classroomresources.github.io/games-public.json): structured game data
+- [Sitemap](https://classroomresources.github.io/sitemap.xml) · [New-games feed](https://classroomresources.github.io/feed.xml)
 
 Last updated: 2026-12-22

@@ -55,4 +55,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://unblockedgamesclassroom.github.io/sitemap.xml
+Sitemap: https://classroomresources.github.io/sitemap.xml

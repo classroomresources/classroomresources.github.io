@@ -117,3 +117,16 @@ published. Covers are the real catalog gameplay covers, WebP 480x300
 + 320w. Catalog now 114 games. EN + ES + es-MX + en-GB + en-AU pages/
 hubs/home/sitemap/agent files updated together; footer count 114
 everywhere; copy in games-5.json files.
+
+Daily add 2026-12-22: 3Dash Level Editor (action, req_7d 285) +
+Top Speed Racing 3D (racing, req_7d 232), game files in new
+classroom-games-3 repo (classroom-games-2 passed ~800MB target),
+iframes /classroom-games-3/<slug>/. Plants vs Zombies Fusion splash
+stall, City Smash loading 0.00%, Survival Race black screen, Where
+The Water Flows loading stall - none published. 3Dash catalog cover
+was a menu icon, replaced with real gameplay screenshot, source
+https://www.gamezebo.com/news/3dash/ ; Top Speed Racing 3D cover is
+the real catalog gameplay cover. Covers WebP 480x300 + 320w. Catalog
+now 116 games. EN + ES + es-MX + en-GB + en-AU pages/hubs/home/
+sitemap/agent files updated together; footer count 116 everywhere;
+copy in games-5.json files.

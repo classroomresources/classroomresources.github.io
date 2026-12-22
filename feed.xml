@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — new games</title>
 <link href="https://unblockedgamesclassroom.github.io/feed.xml" rel="self"/><link href="https://unblockedgamesclassroom.github.io/"/>
-<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-21T00:00:00Z</updated>
+<id>https://unblockedgamesclassroom.github.io/feed.xml</id><updated>2026-12-22T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>3Dash Level Editor</title>
+<link href="https://unblockedgamesclassroom.github.io/games/3dash-level-editor/"/><id>https://unblockedgamesclassroom.github.io/games/3dash-level-editor/</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse: Menus — play button and level select; Space: Jump; Up arrow: Jump</summary>
+</entry>
+<entry>
+<title>Top Speed Racing 3D</title>
+<link href="https://unblockedgamesclassroom.github.io/games/top-speed-racing-3d/"/><id>https://unblockedgamesclassroom.github.io/games/top-speed-racing-3d/</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Racing Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse: Menus — PAINT, UPGRADE and DRIVE; W / Up arrow: Hold to accelerate; Drag: Steer</summary>
+</entry>
 <entry>
 <title>Super Liquid Soccer</title>
 <link href="https://unblockedgamesclassroom.github.io/games/super-liquid-soccer/"/><id>https://unblockedgamesclassroom.github.io/games/super-liquid-soccer/</id>

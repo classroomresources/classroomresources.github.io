@@ -1,4 +1,4 @@
-# unblockedgamesclassroom.github.io — lite classroom edition
+# classroomresources.github.io — lite classroom edition
 
 Static site (HTML/CSS/JS only, GitHub Pages). Differentiated from unblockedgamesclassroom.com:
 classroom/Chromebook/school title angle, lite catalog (100 games), unique rewritten content.
@@ -14,7 +14,7 @@ kill switch = canonical to .com or noindex if github.io steals .com queries.
 
 ## Hosting model (UBGHyper, chosen 2026-12-15)
 Site repo separate from games. Game files move into project repo(s) under the org
-(served at unblockedgamesclassroom.github.io/<games-repo>/<slug>/, iframe only — page URL stays clean).
+(served at classroomresources.github.io/<games-repo>/<slug>/, iframe only — page URL stays clean).
 All 100 games are <=20MB each (total ~560.7MB) so they fit one project repo under the 1GB Pages limit.
 Large games stay on R2/VPS. Until the move, iframes point at assets.unblockedgamesclassroom.com (TODO comment in each game page).
 

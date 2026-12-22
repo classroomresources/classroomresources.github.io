@@ -1,7 +1,7 @@
 {
   "site": "https://unblockedgamesclassroom.github.io",
-  "updated": "2026-12-21",
-  "count": 114,
+  "updated": "2026-12-22",
+  "count": 116,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1625,6 +1625,39 @@
       "added": "2026-12-21",
       "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/scrap-metal-3.webp",
       "player_url": "/classroom-games-2/scrap-metal-3/"
+    },
+    {
+      "slug": "3dash-level-editor",
+      "title": "3Dash Level Editor",
+      "url": "https://unblockedgamesclassroom.github.io/games/3dash-level-editor/",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "runner",
+        "cube",
+        "3d",
+        "levels"
+      ],
+      "controls": "Mouse: Menus — play button and level select; Space: Jump; Up arrow: Jump",
+      "added": "2026-12-22",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/3dash-level-editor.webp",
+      "player_url": "/classroom-games-3/3dash-level-editor/"
+    },
+    {
+      "slug": "top-speed-racing-3d",
+      "title": "Top Speed Racing 3D",
+      "url": "https://unblockedgamesclassroom.github.io/games/top-speed-racing-3d/",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving",
+        "car",
+        "3d"
+      ],
+      "controls": "Mouse: Menus — PAINT, UPGRADE and DRIVE; W / Up arrow: Hold to accelerate; Drag: Steer",
+      "added": "2026-12-22",
+      "thumbnail": "https://unblockedgamesclassroom.github.io/assets/img/games/top-speed-racing-3d.webp",
+      "player_url": "/classroom-games-3/top-speed-racing-3d/"
     }
   ]
 }

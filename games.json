@@ -1,6 +1,6 @@
 {
  "site": "https://unblockedgamesclassroom.github.io",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2298,6 +2298,51 @@
    "thumbnail": "/assets/img/games/scrap-metal-3.webp",
    "added": "2026-12-21",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/scrap-metal-3/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "3dash-level-editor",
+   "title": "3Dash Level Editor",
+   "category": "action-games",
+   "tags": [
+    "action",
+    "runner",
+    "cube",
+    "3d",
+    "levels"
+   ],
+   "size_mb": 55.7,
+   "req_7d": 285,
+   "page": "/games/3dash-level-editor/",
+   "iframe_src": "/classroom-games-3/3dash-level-editor/",
+   "repo": "classroom-games-3",
+   "games_repo": "classroom-games-3",
+   "thumbnail": "/assets/img/games/3dash-level-editor.webp",
+   "added": "2026-12-22",
+   "thumbnail_source": "https://www.gamezebo.com/news/3dash/",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "top-speed-racing-3d",
+   "title": "Top Speed Racing 3D",
+   "category": "racing-games",
+   "tags": [
+    "racing",
+    "driving",
+    "car",
+    "3d"
+   ],
+   "size_mb": 56.3,
+   "req_7d": 232,
+   "page": "/games/top-speed-racing-3d/",
+   "iframe_src": "/classroom-games-3/top-speed-racing-3d/",
+   "repo": "classroom-games-3",
+   "games_repo": "classroom-games-3",
+   "thumbnail": "/assets/img/games/top-speed-racing-3d.webp",
+   "added": "2026-12-22",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/top-speed-racing-3d/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

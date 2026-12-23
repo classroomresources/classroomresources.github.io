@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 116 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-22.
+> All 118 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-23.
 
 ## Racing Games (17)
 
@@ -53,9 +53,10 @@
 - [Wacky Flip](https://classroomresources.github.io/games/wacky-flip/) — tags: action, flip, parkour; added 2026-12-16; controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus
 - [Wave Rider](https://classroomresources.github.io/games/wave-rider/) — tags: action, surfing, runner; added 2026-12-18; controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens
 
-## Puzzle Games (42)
+## Puzzle Games (43)
 
 - [2048 Cupcakes](https://classroomresources.github.io/games/2048-cupcakes/) — tags: puzzle, numbers; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
+- [9007199254740992](https://classroomresources.github.io/games/9007199254740992/) — tags: puzzle, 2048, numbers, merge; added 2026-12-23; controls: Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button
 - [A Game About Feeding a Black Hole](https://classroomresources.github.io/games/a-game-about-feeding-a-black-hole/) — tags: puzzle, physics; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Ages of Conflict](https://classroomresources.github.io/games/ages-of-conflict/) — tags: puzzle, strategy; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Apes vs Helium](https://classroomresources.github.io/games/apes-vs-helium/) — tags: puzzle, physics; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
@@ -120,11 +121,12 @@
 - [Super Liquid Soccer](https://classroomresources.github.io/games/super-liquid-soccer/) — tags: sports, soccer, football, 3d; added 2026-12-21; controls: W / A / S / D: Move your player; Arrow keys: Move your player; Esc: Pause / exit
 - [Table Tennis Tour](https://classroomresources.github.io/games/table-tennis-tour/) — tags: sports, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 
-## Multiplayer Games (9)
+## Multiplayer Games (10)
 
 - [1v1.LOL](https://classroomresources.github.io/games/1v1-lol/) — tags: multiplayer, shooter, building; added 2026-12-15; controls: W A S D: Move; Mouse: Aim; Left click: Shoot / place building piece; Space: Jump; Q / E / F / V: Build wall, floor, ramp and roof; Shift: Sprint; R: Reload
 - [Among Us](https://classroomresources.github.io/games/among-us/) — tags: multiplayer, social, 2-player; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Bomb Pass](https://classroomresources.github.io/games/bomb-pass/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
+- [Flappy Bird Multiplayer](https://classroomresources.github.io/games/flappy-bird-multiplayer/) — tags: multiplayer, arcade, bird, flappy; added 2026-12-23; controls: Mouse: Name box, OK, play and Select Bird menus; Click / tap: Flap; Keyboard: Type your player name
 - [House of Hazards](https://classroomresources.github.io/games/house-of-hazards/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
 - [Snowball.io](https://classroomresources.github.io/games/snowball-io/) — tags: multiplayer, io; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Territorial.io](https://classroomresources.github.io/games/territorial-io/) — tags: multiplayer, strategy, io; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed

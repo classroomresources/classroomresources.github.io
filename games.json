@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2343,6 +2343,50 @@
    "thumbnail": "/assets/img/games/top-speed-racing-3d.webp",
    "added": "2026-12-22",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/top-speed-racing-3d/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "9007199254740992",
+   "title": "9007199254740992",
+   "category": "puzzle-games",
+   "tags": [
+    "puzzle",
+    "2048",
+    "numbers",
+    "merge"
+   ],
+   "size_mb": 0.1,
+   "req_7d": 272,
+   "page": "/games/9007199254740992/",
+   "iframe_src": "/classroom-games-3/9007199254740992/",
+   "repo": "classroom-games-3",
+   "games_repo": "classroom-games-3",
+   "thumbnail": "/assets/img/games/9007199254740992.webp",
+   "added": "2026-12-23",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/9007199254740992/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "flappy-bird-multiplayer",
+   "title": "Flappy Bird Multiplayer",
+   "category": "multiplayer-games",
+   "tags": [
+    "multiplayer",
+    "arcade",
+    "bird",
+    "flappy"
+   ],
+   "size_mb": 37.0,
+   "req_7d": 193,
+   "page": "/games/flappy-bird-multiplayer/",
+   "iframe_src": "/classroom-games-3/flappy-bird-multiplayer/",
+   "repo": "classroom-games-3",
+   "games_repo": "classroom-games-3",
+   "thumbnail": "/assets/img/games/flappy-bird-multiplayer.webp",
+   "added": "2026-12-23",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/flappy-bird-multiplayer/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

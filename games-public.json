@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-22",
-  "count": 116,
+  "updated": "2026-12-23",
+  "count": 118,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1658,6 +1658,38 @@
       "added": "2026-12-22",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/top-speed-racing-3d.webp",
       "player_url": "/classroom-games-3/top-speed-racing-3d/"
+    },
+    {
+      "slug": "9007199254740992",
+      "title": "9007199254740992",
+      "url": "https://classroomresources.github.io/games/9007199254740992/",
+      "category": "puzzle-games",
+      "tags": [
+        "puzzle",
+        "2048",
+        "numbers",
+        "merge"
+      ],
+      "controls": "Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button",
+      "added": "2026-12-23",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/9007199254740992.webp",
+      "player_url": "/classroom-games-3/9007199254740992/"
+    },
+    {
+      "slug": "flappy-bird-multiplayer",
+      "title": "Flappy Bird Multiplayer",
+      "url": "https://classroomresources.github.io/games/flappy-bird-multiplayer/",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "arcade",
+        "bird",
+        "flappy"
+      ],
+      "controls": "Mouse: Name box, OK, play and Select Bird menus; Click / tap: Flap; Keyboard: Type your player name",
+      "added": "2026-12-23",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/flappy-bird-multiplayer.webp",
+      "player_url": "/classroom-games-3/flappy-bird-multiplayer/"
     }
   ]
 }

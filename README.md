@@ -130,3 +130,13 @@ the real catalog gameplay cover. Covers WebP 480x300 + 320w. Catalog
 now 116 games. EN + ES + es-MX + en-GB + en-AU pages/hubs/home/
 sitemap/agent files updated together; footer count 116 everywhere;
 copy in games-5.json files.
+
+Daily add 2026-12-23: 9007199254740992 (puzzle, req_7d 272) +
+Flappy Bird Multiplayer (multiplayer, req_7d 193), game files in
+classroom-games-3, iframes /classroom-games-3/<slug>/. Dice a Million
+black screen, Flying Gorilla loading stall, Rooftop Run loader
+unresponsive, Break It All Unity framework parse error - none
+published. Covers are the real catalog covers, WebP 480x300 + 320w.
+Catalog now 118 games. EN + ES + es-MX + en-GB + en-AU pages/hubs/
+home/sitemap/agent files updated together; footer count 118
+everywhere; copy in games-5.json files.

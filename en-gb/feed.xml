@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — New Games (UK)</title>
 <link href="https://classroomresources.github.io/en-gb/feed.xml" rel="self"/><link href="https://classroomresources.github.io/en-gb/"/>
-<id>https://classroomresources.github.io/en-gb/feed.xml</id><updated>2026-12-22T00:00:00Z</updated>
+<id>https://classroomresources.github.io/en-gb/feed.xml</id><updated>2026-12-23T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>9007199254740992</title>
+<link href="https://classroomresources.github.io/en-gb/games/9007199254740992/"/><id>https://classroomresources.github.io/en-gb/games/9007199254740992/</id>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button</summary>
+</entry>
+<entry>
+<title>Flappy Bird Multiplayer</title>
+<link href="https://classroomresources.github.io/en-gb/games/flappy-bird-multiplayer/"/><id>https://classroomresources.github.io/en-gb/games/flappy-bird-multiplayer/</id>
+<updated>2026-12-23T00:00:00Z</updated>
+<summary>Multiplayer Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse: Name box, OK, play and Select Bird menus; Click / tap: Flap; Keyboard: Type your player name</summary>
+</entry>
 <entry>
 <title>3Dash Level Editor</title>
 <link href="https://classroomresources.github.io/en-gb/games/3dash-level-editor/"/><id>https://classroomresources.github.io/en-gb/games/3dash-level-editor/</id>

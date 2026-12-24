@@ -140,3 +140,12 @@ published. Covers are the real catalog covers, WebP 480x300 + 320w.
 Catalog now 118 games. EN + ES + es-MX + en-GB + en-AU pages/hubs/
 home/sitemap/agent files updated together; footer count 118
 everywhere; copy in games-5.json files.
+
+Daily add 2026-12-24: Elemental Masters (action, req_7d 174) +
+Adrenaline Challenge (racing, req_7d 173), game files in
+classroom-games-3, iframes /classroom-games-3/<slug>/. Kingdom Rush +
+Johnny Upgrade Ruffle wasm missing, Meteor 60 Seconds blank white,
+Force Race splash stall - none published. Covers are the real catalog
+covers, WebP 480x300 + 320w. Catalog now 120 games. EN + ES + es-MX +
+en-GB + en-AU pages/hubs/home/sitemap/agent files updated together;
+footer count 120 everywhere; copy in games-5.json files.

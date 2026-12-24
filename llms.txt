@@ -1,6 +1,6 @@
 # Unblocked Games Classroom
 
-> Free browser games picked for school Chromebooks. 118 games, no downloads, no sign-up. A lite classroom edition.
+> Free browser games picked for school Chromebooks. 120 games, no downloads, no sign-up. A lite classroom edition.
 
 ## Key pages
 
@@ -14,8 +14,8 @@
 
 ## Categories
 
-- [Racing Games](https://classroomresources.github.io/racing-games/): 17 games
-- [Action Games](https://classroomresources.github.io/action-games/): 28 games
+- [Racing Games](https://classroomresources.github.io/racing-games/): 18 games
+- [Action Games](https://classroomresources.github.io/action-games/): 29 games
 - [Puzzle Games](https://classroomresources.github.io/puzzle-games/): 43 games
 - [Sports Games](https://classroomresources.github.io/sports-games/): 19 games
 - [Multiplayer Games](https://classroomresources.github.io/multiplayer-games/): 10 games
@@ -41,8 +41,8 @@
 
 ## Machine-readable
 
-- [Full game index](https://classroomresources.github.io/llms-full.txt): all 118 games with controls
+- [Full game index](https://classroomresources.github.io/llms-full.txt): all 120 games with controls
 - [games-public.json](https://classroomresources.github.io/games-public.json): structured game data
 - [Sitemap](https://classroomresources.github.io/sitemap.xml) · [New-games feed](https://classroomresources.github.io/feed.xml)
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24

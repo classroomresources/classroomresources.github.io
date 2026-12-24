@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2387,6 +2387,50 @@
    "thumbnail": "/assets/img/games/flappy-bird-multiplayer.webp",
    "added": "2026-12-23",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/flappy-bird-multiplayer/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "elemental-masters",
+   "title": "Elemental Masters",
+   "category": "action-games",
+   "tags": [
+    "action",
+    "fire",
+    "fighting",
+    "levels"
+   ],
+   "size_mb": 23.0,
+   "req_7d": 174,
+   "page": "/games/elemental-masters/",
+   "iframe_src": "/classroom-games-3/elemental-masters/",
+   "repo": "classroom-games-3",
+   "games_repo": "classroom-games-3",
+   "thumbnail": "/assets/img/games/elemental-masters.webp",
+   "added": "2026-12-24",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/elemental-masters/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "adrenaline-challenge",
+   "title": "Adrenaline Challenge",
+   "category": "racing-games",
+   "tags": [
+    "racing",
+    "bike",
+    "dirt-bike",
+    "stunts"
+   ],
+   "size_mb": 7.0,
+   "req_7d": 173,
+   "page": "/games/adrenaline-challenge/",
+   "iframe_src": "/classroom-games-3/adrenaline-challenge/",
+   "repo": "classroom-games-3",
+   "games_repo": "classroom-games-3",
+   "thumbnail": "/assets/img/games/adrenaline-challenge.webp",
+   "added": "2026-12-24",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/adrenaline-challenge/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

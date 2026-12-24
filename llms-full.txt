@@ -1,9 +1,10 @@
 # Unblocked Games Classroom — full game index
 
-> All 118 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-23.
+> All 120 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-24.
 
-## Racing Games (17)
+## Racing Games (18)
 
+- [Adrenaline Challenge](https://classroomresources.github.io/games/adrenaline-challenge/) — tags: racing, bike, dirt-bike, stunts; added 2026-12-24; controls: Up / Down arrows: Accelerate / brake; Right / Left arrows: Lean forward / lean back; Space: Bunny hop; Enter / P / M: Restart / pause / menu
 - [Drag Racing Club](https://classroomresources.github.io/games/drag-racing-club/) — tags: racing, cars; added 2026-12-15; controls: Up arrow or W: Accelerate; Space or E: Shift gear; Mouse: Menus, tuning and bets
 - [Drift Boss](https://classroomresources.github.io/games/drift-boss/) — tags: racing, driving; added 2026-12-15; controls: Space or mouse hold: Drift / turn; Release: Straighten up; Touch hold: Drift on touch screens
 - [Drive Mad](https://classroomresources.github.io/games/drive-mad/) — tags: racing, physics; added 2026-12-15; controls: Up arrow or W: Accelerate; Down arrow or S: Brake / reverse; Left / Right arrow: Tilt in the air
@@ -22,7 +23,7 @@
 - [Top Speed Racing 3D](https://classroomresources.github.io/games/top-speed-racing-3d/) — tags: racing, driving, car, 3d; added 2026-12-22; controls: Mouse: Menus — PAINT, UPGRADE and DRIVE; W / Up arrow: Hold to accelerate; Drag: Steer
 - [Traffic Jam 3D](https://classroomresources.github.io/games/traffic-jam-3d/) — tags: racing, driving, traffic, 3d; added 2026-12-19; controls: Mouse: Menus — NEXT, mode and level select; A / left arrow: Steer left; D / right arrow: Steer right
 
-## Action Games (28)
+## Action Games (29)
 
 - [3Dash Level Editor](https://classroomresources.github.io/games/3dash-level-editor/) — tags: action, runner, cube, 3d, levels; added 2026-12-22; controls: Mouse: Menus — play button and level select; Space: Jump; Up arrow: Jump
 - [Aground](https://classroomresources.github.io/games/aground/) — tags: action, survival, crafting; added 2026-12-15; controls: A / D or Left / Right arrow: Move; W or Up arrow: Jump / climb; Mouse click: Mine, chop and use items; E: Interact / pick up; Tab or I: Open inventory and crafting
@@ -34,6 +35,7 @@
 - [Death Run 3D](https://classroomresources.github.io/games/death-run-3d/) — tags: action, runner; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Defend the Tank](https://classroomresources.github.io/games/defend-the-tank/) — tags: action, strategy; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Deltarune](https://classroomresources.github.io/games/deltarune/) — tags: action, rpg; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
+- [Elemental Masters](https://classroomresources.github.io/games/elemental-masters/) — tags: action, fire, fighting, levels; added 2026-12-24; controls: Mouse / tap: TAP TO PLAY to start; Tap or hold: Attack the enemy in front of you
 - [Fancy Pants Adventure](https://classroomresources.github.io/games/fancy-pants-adventure/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
 - [Geometry Dash Lite](https://classroomresources.github.io/games/geometry-dash-lite/) — tags: action, rhythm, platformer; added 2026-12-17; controls: Space: Jump; Up arrow: Jump; Mouse click / tap: Jump; Hold: Keep jumping in a row
 - [Knights Arena](https://classroomresources.github.io/games/knights-arena/) — tags: action, arena; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action

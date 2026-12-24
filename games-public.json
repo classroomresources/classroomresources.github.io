@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-23",
-  "count": 118,
+  "updated": "2026-12-24",
+  "count": 120,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1690,6 +1690,38 @@
       "added": "2026-12-23",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/flappy-bird-multiplayer.webp",
       "player_url": "/classroom-games-3/flappy-bird-multiplayer/"
+    },
+    {
+      "slug": "elemental-masters",
+      "title": "Elemental Masters",
+      "url": "https://classroomresources.github.io/games/elemental-masters/",
+      "category": "action-games",
+      "tags": [
+        "action",
+        "fire",
+        "fighting",
+        "levels"
+      ],
+      "controls": "Mouse / tap: TAP TO PLAY to start; Tap or hold: Attack the enemy in front of you",
+      "added": "2026-12-24",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/elemental-masters.webp",
+      "player_url": "/classroom-games-3/elemental-masters/"
+    },
+    {
+      "slug": "adrenaline-challenge",
+      "title": "Adrenaline Challenge",
+      "url": "https://classroomresources.github.io/games/adrenaline-challenge/",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "bike",
+        "dirt-bike",
+        "stunts"
+      ],
+      "controls": "Up / Down arrows: Accelerate / brake; Right / Left arrows: Lean forward / lean back; Space: Bunny hop; Enter / P / M: Restart / pause / menu",
+      "added": "2026-12-24",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/adrenaline-challenge.webp",
+      "player_url": "/classroom-games-3/adrenaline-challenge/"
     }
   ]
 }

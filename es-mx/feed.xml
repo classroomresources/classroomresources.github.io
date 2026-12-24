@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — Juegos nuevos</title>
 <link href="https://classroomresources.github.io/es-mx/feed.xml" rel="self"/><link href="https://classroomresources.github.io/es-mx/"/>
-<id>https://classroomresources.github.io/es-mx/feed.xml</id><updated>2026-12-23T00:00:00Z</updated>
+<id>https://classroomresources.github.io/es-mx/feed.xml</id><updated>2026-12-24T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Elemental Masters</title>
+<link href="https://classroomresources.github.io/es-mx/games/elemental-masters/"/><id>https://classroomresources.github.io/es-mx/games/elemental-masters/</id>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse / toque: TAP TO PLAY para empezar; Tocar o mantener: Atacar al enemigo frente a ti</summary>
+</entry>
+<entry>
+<title>Adrenaline Challenge</title>
+<link href="https://classroomresources.github.io/es-mx/games/adrenaline-challenge/"/><id>https://classroomresources.github.io/es-mx/games/adrenaline-challenge/</id>
+<updated>2026-12-24T00:00:00Z</updated>
+<summary>Racing Games game for school Chromebooks. Free in the browser, no download. Controls: Flechas arriba / abajo: Acelerar / frenar; Flechas derecha / izquierda: Inclinarse adelante / atrás; Espacio: Salto; Enter / P / M: Reiniciar / pausa / menú</summary>
+</entry>
 <entry>
 <title>9007199254740992</title>
 <link href="https://classroomresources.github.io/es-mx/games/9007199254740992/"/><id>https://classroomresources.github.io/es-mx/games/9007199254740992/</id>

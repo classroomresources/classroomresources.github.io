@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2431,6 +2431,50 @@
    "thumbnail": "/assets/img/games/adrenaline-challenge.webp",
    "added": "2026-12-24",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/adrenaline-challenge/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "traffic-tour",
+   "title": "Traffic Tour",
+   "category": "racing-games",
+   "tags": [
+    "racing",
+    "driving",
+    "traffic",
+    "car"
+   ],
+   "size_mb": 65.1,
+   "req_7d": 163,
+   "page": "/games/traffic-tour/",
+   "iframe_src": "/classroom-games-4/traffic-tour/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/traffic-tour.webp",
+   "added": "2026-12-25",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/traffic-tour/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "push-the-square",
+   "title": "Push the Square",
+   "category": "puzzle-games",
+   "tags": [
+    "clicker",
+    "idle",
+    "square",
+    "upgrades"
+   ],
+   "size_mb": 29.8,
+   "req_7d": 124,
+   "page": "/games/push-the-square/",
+   "iframe_src": "/classroom-games-4/push-the-square/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/push-the-square.webp",
+   "added": "2026-12-25",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/push-the-square/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

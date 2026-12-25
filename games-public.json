@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-24",
-  "count": 120,
+  "updated": "2026-12-25",
+  "count": 122,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1722,6 +1722,38 @@
       "added": "2026-12-24",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/adrenaline-challenge.webp",
       "player_url": "/classroom-games-3/adrenaline-challenge/"
+    },
+    {
+      "slug": "traffic-tour",
+      "title": "Traffic Tour",
+      "url": "https://classroomresources.github.io/games/traffic-tour/",
+      "category": "racing-games",
+      "tags": [
+        "racing",
+        "driving",
+        "traffic",
+        "car"
+      ],
+      "controls": "Mouse / tap: Menus, PLAY, NEXT and pop-ups; A / D or arrow keys: Steer left and right; S / down arrow: Brake and slow down; On-screen pedals: Brake and accelerator pedals on screen",
+      "added": "2026-12-25",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/traffic-tour.webp",
+      "player_url": "/classroom-games-4/traffic-tour/"
+    },
+    {
+      "slug": "push-the-square",
+      "title": "Push the Square",
+      "url": "https://classroomresources.github.io/games/push-the-square/",
+      "category": "puzzle-games",
+      "tags": [
+        "clicker",
+        "idle",
+        "square",
+        "upgrades"
+      ],
+      "controls": "Mouse click — Work: Earn money; Mouse click — Push: Shove the square and tip it over; Mouse click — upgrades: Buy Work harder, Ask for a raise, Go to the gym and more",
+      "added": "2026-12-25",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/push-the-square.webp",
+      "player_url": "/classroom-games-4/push-the-square/"
     }
   ]
 }

@@ -149,3 +149,5 @@ Force Race splash stall - none published. Covers are the real catalog
 covers, WebP 480x300 + 320w. Catalog now 120 games. EN + ES + es-MX +
 en-GB + en-AU pages/hubs/home/sitemap/agent files updated together;
 footer count 120 everywhere; copy in games-5.json files.
+
+Daily add 2026-12-25: Traffic Tour (racing, req_7d 163) + Push the Square (puzzle, req_7d 124), game files in new classroom-games-4 repo (classroom-games-3 at ~798.6MB), iframes /classroom-games-4/<slug>/. Red Ball 4 + Dragon Ball Devolution + 1 on 1 Basketball + 4 Wheel Madness Ruffle wasm missing, Telekinesis Quest splash stall, Football Blast loading stall, Car Parking Challenge movement unverified, Ping Pong Chaos menu error - none published. Covers are the real catalog covers, WebP 480x300 + 320w. Catalog now 122 games. EN + ES + es-MX + en-GB + en-AU pages/hubs/home/sitemap/agent files updated together; footer count 122 everywhere; copy in games-5.json files.

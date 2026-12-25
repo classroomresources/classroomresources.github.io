@@ -1,8 +1,8 @@
 # Unblocked Games Classroom — full game index
 
-> All 120 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-24.
+> All 122 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-25.
 
-## Racing Games (18)
+## Racing Games (19)
 
 - [Adrenaline Challenge](https://classroomresources.github.io/games/adrenaline-challenge/) — tags: racing, bike, dirt-bike, stunts; added 2026-12-24; controls: Up / Down arrows: Accelerate / brake; Right / Left arrows: Lean forward / lean back; Space: Bunny hop; Enter / P / M: Restart / pause / menu
 - [Drag Racing Club](https://classroomresources.github.io/games/drag-racing-club/) — tags: racing, cars; added 2026-12-15; controls: Up arrow or W: Accelerate; Space or E: Shift gear; Mouse: Menus, tuning and bets
@@ -22,6 +22,7 @@
 - [Top Speed 3D](https://classroomresources.github.io/games/top-speed-3d/) — tags: racing, driving, car, 3d; added 2026-12-20; controls: Mouse: Click PLAY and the on-screen buttons; W / up arrow: Accelerate; G / H: Change car; M / N: Change map
 - [Top Speed Racing 3D](https://classroomresources.github.io/games/top-speed-racing-3d/) — tags: racing, driving, car, 3d; added 2026-12-22; controls: Mouse: Menus — PAINT, UPGRADE and DRIVE; W / Up arrow: Hold to accelerate; Drag: Steer
 - [Traffic Jam 3D](https://classroomresources.github.io/games/traffic-jam-3d/) — tags: racing, driving, traffic, 3d; added 2026-12-19; controls: Mouse: Menus — NEXT, mode and level select; A / left arrow: Steer left; D / right arrow: Steer right
+- [Traffic Tour](https://classroomresources.github.io/games/traffic-tour/) — tags: racing, driving, traffic, car; added 2026-12-25; controls: Mouse / tap: Menus, PLAY, NEXT and pop-ups; A / D or arrow keys: Steer left and right; S / down arrow: Brake and slow down; On-screen pedals: Brake and accelerator pedals on screen
 
 ## Action Games (29)
 
@@ -55,7 +56,7 @@
 - [Wacky Flip](https://classroomresources.github.io/games/wacky-flip/) — tags: action, flip, parkour; added 2026-12-16; controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus
 - [Wave Rider](https://classroomresources.github.io/games/wave-rider/) — tags: action, surfing, runner; added 2026-12-18; controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens
 
-## Puzzle Games (43)
+## Puzzle Games (44)
 
 - [2048 Cupcakes](https://classroomresources.github.io/games/2048-cupcakes/) — tags: puzzle, numbers; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [9007199254740992](https://classroomresources.github.io/games/9007199254740992/) — tags: puzzle, 2048, numbers, merge; added 2026-12-23; controls: Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button
@@ -90,6 +91,7 @@
 - [Pizza Clicker](https://classroomresources.github.io/games/pizza-clicker/) — tags: puzzle, idle; added 2026-12-15; controls: Mouse click / tap: Bake pizzas and buy upgrades
 - [Planet Clicker](https://classroomresources.github.io/games/planet-clicker/) — tags: puzzle, idle; added 2026-12-15; controls: Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown
 - [Plinko](https://classroomresources.github.io/games/plinko/) — tags: puzzle, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
+- [Push the Square](https://classroomresources.github.io/games/push-the-square/) — tags: clicker, idle, square, upgrades; added 2026-12-25; controls: Mouse click — Work: Earn money; Mouse click — Push: Shove the square and tip it over; Mouse click — upgrades: Buy Work harder, Ask for a raise, Go to the gym and more
 - [Sandboxels](https://classroomresources.github.io/games/sandboxels/) — tags: puzzle, sandbox; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Sandspiel](https://classroomresources.github.io/games/sandspiel/) — tags: puzzle, sandbox; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Snake](https://classroomresources.github.io/games/snake/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or W A S D: Steer the snake; Swipe: Steer on touch screens; Space: Pause / restart

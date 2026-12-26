@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — Juegos nuevos</title>
 <link href="https://classroomresources.github.io/es-mx/feed.xml" rel="self"/><link href="https://classroomresources.github.io/es-mx/"/>
-<id>https://classroomresources.github.io/es-mx/feed.xml</id><updated>2026-12-25T00:00:00Z</updated>
+<id>https://classroomresources.github.io/es-mx/feed.xml</id><updated>2026-12-26T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Blocky World</title>
+<link href="https://classroomresources.github.io/es-mx/games/blocky-world/"/><id>https://classroomresources.github.io/es-mx/games/blocky-world/</id>
+<updated>2026-12-26T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: W A S D: Moverse por la isla; Arrastrar el mouse: Mirar alrededor; E: Abrir o cerrar el Inventory; TAB: Abrir o cerrar los ajustes; F: Activar o quitar el modo vuelo; Espacio / X: Subir / bajar volando; Shift: Acelerar volando</summary>
+</entry>
+<entry>
+<title>Blocky Snakes</title>
+<link href="https://classroomresources.github.io/es-mx/games/blocky-snakes/"/><id>https://classroomresources.github.io/es-mx/games/blocky-snakes/</id>
+<updated>2026-12-26T00:00:00Z</updated>
+<summary>Multiplayer Games game for school Chromebooks. Free in the browser, no download. Controls: Mover el mouse: Guiar: tu serpiente gira hacia el cursor; Botón PLAY NOW: Empezar como invitado; Botón SNAKE SKIN: Elegir un estilo y apretar SELECT; Botón FULLSCREEN: Jugar en pantalla completa</summary>
+</entry>
 <entry>
 <title>Traffic Tour</title>
 <link href="https://classroomresources.github.io/es-mx/games/traffic-tour/"/><id>https://classroomresources.github.io/es-mx/games/traffic-tour/</id>

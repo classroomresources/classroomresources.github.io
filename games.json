@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2475,6 +2475,50 @@
    "thumbnail": "/assets/img/games/push-the-square.webp",
    "added": "2026-12-25",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/push-the-square/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "blocky-world",
+   "title": "Blocky World",
+   "category": "puzzle-games",
+   "tags": [
+    "sandbox",
+    "blocks",
+    "building",
+    "3d"
+   ],
+   "size_mb": 40.6,
+   "req_7d": 0,
+   "page": "/games/blocky-world/",
+   "iframe_src": "/classroom-games-4/blocky-world/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/blocky-world.webp",
+   "added": "2026-12-26",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/blocky-world/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "blocky-snakes",
+   "title": "Blocky Snakes",
+   "category": "multiplayer-games",
+   "tags": [
+    "multiplayer",
+    "snake",
+    "io",
+    "arena"
+   ],
+   "size_mb": 11.3,
+   "req_7d": 0,
+   "page": "/games/blocky-snakes/",
+   "iframe_src": "/classroom-games-4/blocky-snakes/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/blocky-snakes.webp",
+   "added": "2026-12-26",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/blocky-snakes/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

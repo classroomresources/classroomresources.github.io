@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-25",
-  "count": 122,
+  "updated": "2026-12-26",
+  "count": 124,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1754,6 +1754,38 @@
       "added": "2026-12-25",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/push-the-square.webp",
       "player_url": "/classroom-games-4/push-the-square/"
+    },
+    {
+      "slug": "blocky-world",
+      "title": "Blocky World",
+      "url": "https://classroomresources.github.io/games/blocky-world/",
+      "category": "puzzle-games",
+      "tags": [
+        "sandbox",
+        "blocks",
+        "building",
+        "3d"
+      ],
+      "controls": "W A S D: Move around the island; Mouse drag: Look around; E: Open or close the Inventory; TAB: Open or close settings; F: Toggle flight mode; Space / X: Fly up / fly down (flight mode); Shift: Boost while flying",
+      "added": "2026-12-26",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/blocky-world.webp",
+      "player_url": "/classroom-games-4/blocky-world/"
+    },
+    {
+      "slug": "blocky-snakes",
+      "title": "Blocky Snakes",
+      "url": "https://classroomresources.github.io/games/blocky-snakes/",
+      "category": "multiplayer-games",
+      "tags": [
+        "multiplayer",
+        "snake",
+        "io",
+        "arena"
+      ],
+      "controls": "Mouse move: Steer — your snake curves toward the cursor; PLAY NOW button: Start a run as a guest; SNAKE SKIN button: Pick a skin, then SELECT; FULLSCREEN button: Play in fullscreen",
+      "added": "2026-12-26",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/blocky-snakes.webp",
+      "player_url": "/classroom-games-4/blocky-snakes/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 122 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-25.
+> All 124 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-26.
 
 ## Racing Games (19)
 
@@ -56,7 +56,7 @@
 - [Wacky Flip](https://classroomresources.github.io/games/wacky-flip/) — tags: action, flip, parkour; added 2026-12-16; controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus
 - [Wave Rider](https://classroomresources.github.io/games/wave-rider/) — tags: action, surfing, runner; added 2026-12-18; controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens
 
-## Puzzle Games (44)
+## Puzzle Games (45)
 
 - [2048 Cupcakes](https://classroomresources.github.io/games/2048-cupcakes/) — tags: puzzle, numbers; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [9007199254740992](https://classroomresources.github.io/games/9007199254740992/) — tags: puzzle, 2048, numbers, merge; added 2026-12-23; controls: Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button
@@ -65,6 +65,7 @@
 - [Apes vs Helium](https://classroomresources.github.io/games/apes-vs-helium/) — tags: puzzle, physics; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Bee Swarm Simulator](https://classroomresources.github.io/games/bee-swarm-simulator-unblocked/) — tags: puzzle, idle; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 - [Block Blast](https://classroomresources.github.io/games/block-blast/) — tags: puzzle, blocks; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
+- [Blocky World](https://classroomresources.github.io/games/blocky-world/) — tags: sandbox, blocks, building, 3d; added 2026-12-26; controls: W A S D: Move around the island; Mouse drag: Look around; E: Open or close the Inventory; TAB: Open or close settings; F: Toggle flight mode; Space / X: Fly up / fly down (flight mode); Shift: Boost while flying
 - [Bloxors](https://classroomresources.github.io/games/bloxors/) — tags: puzzle, blocks; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Bloxorz](https://classroomresources.github.io/games/bloxorz/) — tags: puzzle, block, logic; added 2026-12-19; controls: Arrow keys: Roll the block; Mouse: Menus — Start New Game, Load Stage, Skip Instructions
 - [Burger Clicker](https://classroomresources.github.io/games/burger-clicker/) — tags: puzzle, idle; added 2026-12-15; controls: Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown
@@ -125,10 +126,11 @@
 - [Super Liquid Soccer](https://classroomresources.github.io/games/super-liquid-soccer/) — tags: sports, soccer, football, 3d; added 2026-12-21; controls: W / A / S / D: Move your player; Arrow keys: Move your player; Esc: Pause / exit
 - [Table Tennis Tour](https://classroomresources.github.io/games/table-tennis-tour/) — tags: sports, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 
-## Multiplayer Games (10)
+## Multiplayer Games (11)
 
 - [1v1.LOL](https://classroomresources.github.io/games/1v1-lol/) — tags: multiplayer, shooter, building; added 2026-12-15; controls: W A S D: Move; Mouse: Aim; Left click: Shoot / place building piece; Space: Jump; Q / E / F / V: Build wall, floor, ramp and roof; Shift: Sprint; R: Reload
 - [Among Us](https://classroomresources.github.io/games/among-us/) — tags: multiplayer, social, 2-player; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
+- [Blocky Snakes](https://classroomresources.github.io/games/blocky-snakes/) — tags: multiplayer, snake, io, arena; added 2026-12-26; controls: Mouse move: Steer — your snake curves toward the cursor; PLAY NOW button: Start a run as a guest; SNAKE SKIN button: Pick a skin, then SELECT; FULLSCREEN button: Play in fullscreen
 - [Bomb Pass](https://classroomresources.github.io/games/bomb-pass/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
 - [Flappy Bird Multiplayer](https://classroomresources.github.io/games/flappy-bird-multiplayer/) — tags: multiplayer, arcade, bird, flappy; added 2026-12-23; controls: Mouse: Name box, OK, play and Select Bird menus; Click / tap: Flap; Keyboard: Type your player name
 - [House of Hazards](https://classroomresources.github.io/games/house-of-hazards/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown

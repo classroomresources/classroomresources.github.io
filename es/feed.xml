@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — Juegos nuevos</title>
 <link href="https://classroomresources.github.io/es/feed.xml" rel="self"/><link href="https://classroomresources.github.io/es/"/>
-<id>https://classroomresources.github.io/es/feed.xml</id><updated>2026-12-26T00:00:00Z</updated>
+<id>https://classroomresources.github.io/es/feed.xml</id><updated>2026-12-27T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Stack</title>
+<link href="https://classroomresources.github.io/es/games/stack/"/><id>https://classroomresources.github.io/es/games/stack/</id>
+<updated>2026-12-27T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Clic del ratón: Colocar el bloque que se desliza; Barra espaciadora: Colocar el bloque / empezar de nuevo tras Game Over; Botón Start: Empezar una partida</summary>
+</entry>
+<entry>
+<title>Woodoku</title>
+<link href="https://classroomresources.github.io/es/games/woodoku/"/><id>https://classroomresources.github.io/es/games/woodoku/</id>
+<updated>2026-12-27T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Arrastrar con el ratón: Tomar una pieza de la bandeja y soltarla en el tablero; Botón de deshacer: Quitar tu última colocación; Botón RESTART: Empezar un tablero nuevo</summary>
+</entry>
 <entry>
 <title>Blocky World</title>
 <link href="https://classroomresources.github.io/es/games/blocky-world/"/><id>https://classroomresources.github.io/es/games/blocky-world/</id>

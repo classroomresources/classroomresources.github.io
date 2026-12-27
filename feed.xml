@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — new games</title>
 <link href="https://classroomresources.github.io/feed.xml" rel="self"/><link href="https://classroomresources.github.io/"/>
-<id>https://classroomresources.github.io/feed.xml</id><updated>2026-12-26T00:00:00Z</updated>
+<id>https://classroomresources.github.io/feed.xml</id><updated>2026-12-27T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Stack</title>
+<link href="https://classroomresources.github.io/games/stack/"/><id>https://classroomresources.github.io/games/stack/</id>
+<updated>2026-12-27T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse click: Place the sliding block; Spacebar: Place the block / start over after Game Over; Start button: Begin a run</summary>
+</entry>
+<entry>
+<title>Woodoku</title>
+<link href="https://classroomresources.github.io/games/woodoku/"/><id>https://classroomresources.github.io/games/woodoku/</id>
+<updated>2026-12-27T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse drag: Pick up a tray piece and drop it on the board; Undo button: Take back your last placement; RESTART button: Start a fresh board</summary>
+</entry>
 <entry>
 <title>Blocky World</title>
 <link href="https://classroomresources.github.io/games/blocky-world/"/><id>https://classroomresources.github.io/games/blocky-world/</id>

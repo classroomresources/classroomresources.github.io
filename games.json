@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2519,6 +2519,50 @@
    "thumbnail": "/assets/img/games/blocky-snakes.webp",
    "added": "2026-12-26",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/blocky-snakes/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "stack",
+   "title": "Stack",
+   "category": "puzzle-games",
+   "tags": [
+    "stacking",
+    "blocks",
+    "timing",
+    "tower"
+   ],
+   "size_mb": 0.8,
+   "req_7d": 0,
+   "page": "/games/stack/",
+   "iframe_src": "/classroom-games-4/stack/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/stack.webp",
+   "added": "2026-12-27",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/stack/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "woodoku",
+   "title": "Woodoku",
+   "category": "puzzle-games",
+   "tags": [
+    "blocks",
+    "sudoku",
+    "board",
+    "wooden"
+   ],
+   "size_mb": 0.05,
+   "req_7d": 0,
+   "page": "/games/woodoku/",
+   "iframe_src": "/classroom-games-4/woodoku/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/woodoku.webp",
+   "added": "2026-12-27",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/woodoku/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

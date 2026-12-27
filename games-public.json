@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-26",
-  "count": 124,
+  "updated": "2026-12-27",
+  "count": 126,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1786,6 +1786,38 @@
       "added": "2026-12-26",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/blocky-snakes.webp",
       "player_url": "/classroom-games-4/blocky-snakes/"
+    },
+    {
+      "slug": "stack",
+      "title": "Stack",
+      "url": "https://classroomresources.github.io/games/stack/",
+      "category": "puzzle-games",
+      "tags": [
+        "stacking",
+        "blocks",
+        "timing",
+        "tower"
+      ],
+      "controls": "Mouse click: Place the sliding block; Spacebar: Place the block / start over after Game Over; Start button: Begin a run",
+      "added": "2026-12-27",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/stack.webp",
+      "player_url": "/classroom-games-4/stack/"
+    },
+    {
+      "slug": "woodoku",
+      "title": "Woodoku",
+      "url": "https://classroomresources.github.io/games/woodoku/",
+      "category": "puzzle-games",
+      "tags": [
+        "blocks",
+        "sudoku",
+        "board",
+        "wooden"
+      ],
+      "controls": "Mouse drag: Pick up a tray piece and drop it on the board; Undo button: Take back your last placement; RESTART button: Start a fresh board",
+      "added": "2026-12-27",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/woodoku.webp",
+      "player_url": "/classroom-games-4/woodoku/"
     }
   ]
 }

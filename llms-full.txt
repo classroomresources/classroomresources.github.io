@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 124 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-26.
+> All 126 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-27.
 
 ## Racing Games (19)
 
@@ -56,7 +56,7 @@
 - [Wacky Flip](https://classroomresources.github.io/games/wacky-flip/) — tags: action, flip, parkour; added 2026-12-16; controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus
 - [Wave Rider](https://classroomresources.github.io/games/wave-rider/) — tags: action, surfing, runner; added 2026-12-18; controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens
 
-## Puzzle Games (45)
+## Puzzle Games (47)
 
 - [2048 Cupcakes](https://classroomresources.github.io/games/2048-cupcakes/) — tags: puzzle, numbers; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [9007199254740992](https://classroomresources.github.io/games/9007199254740992/) — tags: puzzle, 2048, numbers, merge; added 2026-12-23; controls: Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button
@@ -99,7 +99,9 @@
 - [Solitaire](https://classroomresources.github.io/games/solitare/) — tags: puzzle, cards; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Spend Jeff Bezos Money](https://classroomresources.github.io/games/spend-jeff-bezos-money/) — tags: puzzle, clicker; added 2026-12-15; controls: Left click: Earn and collect; Mouse: Buy upgrades; Space: Quick action where shown
 - [Spiral Roll](https://classroomresources.github.io/games/spiral-roll/) — tags: puzzle, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
+- [Stack](https://classroomresources.github.io/games/stack/) — tags: stacking, blocks, timing, tower; added 2026-12-27; controls: Mouse click: Place the sliding block; Spacebar: Place the block / start over after Game Over; Start button: Begin a run
 - [Tower Square](https://classroomresources.github.io/games/tower-square/) — tags: puzzle, stacking; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
+- [Woodoku](https://classroomresources.github.io/games/woodoku/) — tags: blocks, sudoku, board, wooden; added 2026-12-27; controls: Mouse drag: Pick up a tray piece and drop it on the board; Undo button: Take back your last placement; RESTART button: Start a fresh board
 - [Wordle](https://classroomresources.github.io/games/wordle/) — tags: puzzle, words; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [World's Hardest Game](https://classroomresources.github.io/games/world-s-hardest-game/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or W A S D: Move the red square
 - [World's Hardest Game 2](https://classroomresources.github.io/games/world-s-hardest-game-2/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens

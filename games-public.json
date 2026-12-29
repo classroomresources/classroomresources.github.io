@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-28",
-  "count": 128,
+  "updated": "2026-12-29",
+  "count": 130,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1850,6 +1850,38 @@
       "added": "2026-12-28",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/core-ball.webp",
       "player_url": "/classroom-games-4/core-ball/"
+    },
+    {
+      "slug": "bit-planes",
+      "title": "Bit Planes",
+      "url": "https://classroomresources.github.io/games/bit-planes/",
+      "category": "multiplayer-games",
+      "tags": [
+        "planes",
+        "dogfight",
+        "arena",
+        "shooting"
+      ],
+      "controls": "A / D or arrow keys: Steer your plane; Mouse click: Shoot; Start button: Join the match",
+      "added": "2026-12-29",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/bit-planes.webp",
+      "player_url": "/classroom-games-4/bit-planes/"
+    },
+    {
+      "slug": "exo",
+      "title": "Exo",
+      "url": "https://classroomresources.github.io/games/exo/",
+      "category": "action-games",
+      "tags": [
+        "tower-defense",
+        "space",
+        "strategy",
+        "waves"
+      ],
+      "controls": "Mouse click: Place buildings, continue tutorial; Mouse drag / W A S D: Pan around the planet; Mouse wheel: Zoom in and out",
+      "added": "2026-12-29",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/exo.webp",
+      "player_url": "/classroom-games-4/exo/"
     }
   ]
 }

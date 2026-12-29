@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2607,6 +2607,50 @@
    "thumbnail": "/assets/img/games/core-ball.webp",
    "added": "2026-12-28",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/core-ball/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "bit-planes",
+   "title": "Bit Planes",
+   "category": "multiplayer-games",
+   "tags": [
+    "planes",
+    "dogfight",
+    "arena",
+    "shooting"
+   ],
+   "size_mb": 0.26,
+   "req_7d": 0,
+   "page": "/games/bit-planes/",
+   "iframe_src": "/classroom-games-4/bit-planes/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/bit-planes.webp",
+   "added": "2026-12-29",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/bit-planes/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "exo",
+   "title": "Exo",
+   "category": "action-games",
+   "tags": [
+    "tower-defense",
+    "space",
+    "strategy",
+    "waves"
+   ],
+   "size_mb": 0.09,
+   "req_7d": 0,
+   "page": "/games/exo/",
+   "iframe_src": "/classroom-games-4/exo/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/exo.webp",
+   "added": "2026-12-29",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/exo/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

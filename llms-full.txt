@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 128 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-28.
+> All 130 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-29.
 
 ## Racing Games (19)
 
@@ -24,7 +24,7 @@
 - [Traffic Jam 3D](https://classroomresources.github.io/games/traffic-jam-3d/) — tags: racing, driving, traffic, 3d; added 2026-12-19; controls: Mouse: Menus — NEXT, mode and level select; A / left arrow: Steer left; D / right arrow: Steer right
 - [Traffic Tour](https://classroomresources.github.io/games/traffic-tour/) — tags: racing, driving, traffic, car; added 2026-12-25; controls: Mouse / tap: Menus, PLAY, NEXT and pop-ups; A / D or arrow keys: Steer left and right; S / down arrow: Brake and slow down; On-screen pedals: Brake and accelerator pedals on screen
 
-## Action Games (29)
+## Action Games (30)
 
 - [3Dash Level Editor](https://classroomresources.github.io/games/3dash-level-editor/) — tags: action, runner, cube, 3d, levels; added 2026-12-22; controls: Mouse: Menus — play button and level select; Space: Jump; Up arrow: Jump
 - [Aground](https://classroomresources.github.io/games/aground/) — tags: action, survival, crafting; added 2026-12-15; controls: A / D or Left / Right arrow: Move; W or Up arrow: Jump / climb; Mouse click: Mine, chop and use items; E: Interact / pick up; Tab or I: Open inventory and crafting
@@ -37,6 +37,7 @@
 - [Defend the Tank](https://classroomresources.github.io/games/defend-the-tank/) — tags: action, strategy; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Deltarune](https://classroomresources.github.io/games/deltarune/) — tags: action, rpg; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Elemental Masters](https://classroomresources.github.io/games/elemental-masters/) — tags: action, fire, fighting, levels; added 2026-12-24; controls: Mouse / tap: TAP TO PLAY to start; Tap or hold: Attack the enemy in front of you
+- [Exo](https://classroomresources.github.io/games/exo/) — tags: tower-defense, space, strategy, waves; added 2026-12-29; controls: Mouse click: Place buildings, continue tutorial; Mouse drag / W A S D: Pan around the planet; Mouse wheel: Zoom in and out
 - [Fancy Pants Adventure](https://classroomresources.github.io/games/fancy-pants-adventure/) — tags: action, platformer; added 2026-12-15; controls: Arrow keys or WASD: Run and move; Space / Up: Jump; Down: Crouch or drop
 - [Geometry Dash Lite](https://classroomresources.github.io/games/geometry-dash-lite/) — tags: action, rhythm, platformer; added 2026-12-17; controls: Space: Jump; Up arrow: Jump; Mouse click / tap: Jump; Hold: Keep jumping in a row
 - [Knights Arena](https://classroomresources.github.io/games/knights-arena/) — tags: action, arena; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
@@ -129,10 +130,11 @@
 - [Super Liquid Soccer](https://classroomresources.github.io/games/super-liquid-soccer/) — tags: sports, soccer, football, 3d; added 2026-12-21; controls: W / A / S / D: Move your player; Arrow keys: Move your player; Esc: Pause / exit
 - [Table Tennis Tour](https://classroomresources.github.io/games/table-tennis-tour/) — tags: sports, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 
-## Multiplayer Games (11)
+## Multiplayer Games (12)
 
 - [1v1.LOL](https://classroomresources.github.io/games/1v1-lol/) — tags: multiplayer, shooter, building; added 2026-12-15; controls: W A S D: Move; Mouse: Aim; Left click: Shoot / place building piece; Space: Jump; Q / E / F / V: Build wall, floor, ramp and roof; Shift: Sprint; R: Reload
 - [Among Us](https://classroomresources.github.io/games/among-us/) — tags: multiplayer, social, 2-player; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
+- [Bit Planes](https://classroomresources.github.io/games/bit-planes/) — tags: planes, dogfight, arena, shooting; added 2026-12-29; controls: A / D or arrow keys: Steer your plane; Mouse click: Shoot; Start button: Join the match
 - [Blocky Snakes](https://classroomresources.github.io/games/blocky-snakes/) — tags: multiplayer, snake, io, arena; added 2026-12-26; controls: Mouse move: Steer — your snake curves toward the cursor; PLAY NOW button: Start a run as a guest; SNAKE SKIN button: Pick a skin, then SELECT; FULLSCREEN button: Play in fullscreen
 - [Bomb Pass](https://classroomresources.github.io/games/bomb-pass/) — tags: multiplayer, 2-player; added 2026-12-15; controls: Player 1: WASD: Move / act; Player 2: Arrow keys: Move / act; Space / Enter: Main action where shown
 - [Flappy Bird Multiplayer](https://classroomresources.github.io/games/flappy-bird-multiplayer/) — tags: multiplayer, arcade, bird, flappy; added 2026-12-23; controls: Mouse: Name box, OK, play and Select Bird menus; Click / tap: Flap; Keyboard: Type your player name

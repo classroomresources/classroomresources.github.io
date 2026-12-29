@@ -1,6 +1,6 @@
 # Unblocked Games Classroom — full game index
 
-> All 126 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-27.
+> All 128 free browser games for school Chromebooks. No downloads, no sign-up. Updated 2026-12-28.
 
 ## Racing Games (19)
 
@@ -56,7 +56,7 @@
 - [Wacky Flip](https://classroomresources.github.io/games/wacky-flip/) — tags: action, flip, parkour; added 2026-12-16; controls: Mouse hold / Space hold: Charge your jump; Release: Flip; Touch hold and release: Same moves on touch screens; Mouse click: Menus
 - [Wave Rider](https://classroomresources.github.io/games/wave-rider/) — tags: action, surfing, runner; added 2026-12-18; controls: A / left arrow: Steer left; D / right arrow: Steer right; W / up arrow: Jump; S / down arrow: Dive; Space: Continue past tutorial screens
 
-## Puzzle Games (47)
+## Puzzle Games (48)
 
 - [2048 Cupcakes](https://classroomresources.github.io/games/2048-cupcakes/) — tags: puzzle, numbers; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [9007199254740992](https://classroomresources.github.io/games/9007199254740992/) — tags: puzzle, 2048, numbers, merge; added 2026-12-23; controls: Arrow keys: Slide all tiles up, down, left or right; Mouse: New Game button
@@ -72,6 +72,7 @@
 - [Candy Jump](https://classroomresources.github.io/games/candy-jump/) — tags: puzzle, platformer; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
 - [Connect 3](https://classroomresources.github.io/games/connect-3/) — tags: puzzle, match; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Cookie Clicker](https://classroomresources.github.io/games/cookie-clicker/) — tags: puzzle, idle; added 2026-12-15; controls: Mouse click: Bake cookies / buy upgrades; Touch tap: Same as clicking
+- [Core Ball](https://classroomresources.github.io/games/core-ball/) — tags: timing, pins, reflex, levels; added 2026-12-28; controls: Mouse click: Shoot the next pin into the core; Level button: Start the level; RESET button: Reset your progress
 - [Elastic Man](https://classroomresources.github.io/games/elastic-man/) — tags: puzzle, sandbox; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Fishing Frenzy](https://classroomresources.github.io/games/fishing-frenzy/) — tags: puzzle, arcade; added 2026-12-15; controls: Mouse: Aim / move; Left click: Select, place or shoot; Drag: Move pieces where needed
 - [Google Snake](https://classroomresources.github.io/games/google-snake/) — tags: puzzle, arcade; added 2026-12-15; controls: Arrow keys or WASD: Move / steer; Space: Jump or main action; Touch / swipe: Same moves on touch screens
@@ -142,8 +143,9 @@
 - [UNO](https://classroomresources.github.io/games/uno/) — tags: multiplayer, cards, 2-player; added 2026-12-15; controls: Mouse click / tap: Play a card or draw; UNO button: Call UNO with one card left
 - [Zombs Royale](https://classroomresources.github.io/games/zombs-royale/) — tags: multiplayer, io; added 2026-12-15; controls: WASD or arrow keys: Move; Mouse: Aim; Left click / Space: Main action
 
-## 2 Player Games (1)
+## 2 Player Games (2)
 
 - [Fireboy and Watergirl 4](https://classroomresources.github.io/games/fireboy-and-watergirl-4/) — tags: 2-player, puzzle, platformer; added 2026-12-15; controls: Fireboy: Arrow keys: Move and jump; Watergirl: W A S D: Move and jump; Levers and buttons: Stand on them to open doors
+- [Tube Jumpers](https://classroomresources.github.io/games/tube-jumpers/) — tags: 2-player, tube, water, party; added 2026-12-28; controls: W key: Player 1 ready up / jump; I key: Player 2 ready up / jump; Mouse click: Pick players, colours and start
 
 Contact: avnilotechnologies@gmail.com

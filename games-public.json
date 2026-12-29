@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-27",
-  "count": 126,
+  "updated": "2026-12-28",
+  "count": 128,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1818,6 +1818,38 @@
       "added": "2026-12-27",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/woodoku.webp",
       "player_url": "/classroom-games-4/woodoku/"
+    },
+    {
+      "slug": "tube-jumpers",
+      "title": "Tube Jumpers",
+      "url": "https://classroomresources.github.io/games/tube-jumpers/",
+      "category": "2-player-games",
+      "tags": [
+        "2-player",
+        "tube",
+        "water",
+        "party"
+      ],
+      "controls": "W key: Player 1 ready up / jump; I key: Player 2 ready up / jump; Mouse click: Pick players, colours and start",
+      "added": "2026-12-28",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/tube-jumpers.webp",
+      "player_url": "/classroom-games-4/tube-jumpers/"
+    },
+    {
+      "slug": "core-ball",
+      "title": "Core Ball",
+      "url": "https://classroomresources.github.io/games/core-ball/",
+      "category": "puzzle-games",
+      "tags": [
+        "timing",
+        "pins",
+        "reflex",
+        "levels"
+      ],
+      "controls": "Mouse click: Shoot the next pin into the core; Level button: Start the level; RESET button: Reset your progress",
+      "added": "2026-12-28",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/core-ball.webp",
+      "player_url": "/classroom-games-4/core-ball/"
     }
   ]
 }

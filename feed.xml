@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — new games</title>
 <link href="https://classroomresources.github.io/feed.xml" rel="self"/><link href="https://classroomresources.github.io/"/>
-<id>https://classroomresources.github.io/feed.xml</id><updated>2026-12-27T00:00:00Z</updated>
+<id>https://classroomresources.github.io/feed.xml</id><updated>2026-12-28T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Tube Jumpers</title>
+<link href="https://classroomresources.github.io/games/tube-jumpers/"/><id>https://classroomresources.github.io/games/tube-jumpers/</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<summary>2 Player Games game for school Chromebooks. Free in the browser, no download. Controls: W key: Player 1 ready up / jump; I key: Player 2 ready up / jump; Mouse click: Pick players, colours and start</summary>
+</entry>
+<entry>
+<title>Core Ball</title>
+<link href="https://classroomresources.github.io/games/core-ball/"/><id>https://classroomresources.github.io/games/core-ball/</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Mouse click: Shoot the next pin into the core; Level button: Start the level; RESET button: Reset your progress</summary>
+</entry>
 <entry>
 <title>Stack</title>
 <link href="https://classroomresources.github.io/games/stack/"/><id>https://classroomresources.github.io/games/stack/</id>

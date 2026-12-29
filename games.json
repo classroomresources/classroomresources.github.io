@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2563,6 +2563,50 @@
    "thumbnail": "/assets/img/games/woodoku.webp",
    "added": "2026-12-27",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/woodoku/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "tube-jumpers",
+   "title": "Tube Jumpers",
+   "category": "2-player-games",
+   "tags": [
+    "2-player",
+    "tube",
+    "water",
+    "party"
+   ],
+   "size_mb": 6.3,
+   "req_7d": 0,
+   "page": "/games/tube-jumpers/",
+   "iframe_src": "/classroom-games-4/tube-jumpers/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/tube-jumpers.webp",
+   "added": "2026-12-28",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/tube-jumpers/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "core-ball",
+   "title": "Core Ball",
+   "category": "puzzle-games",
+   "tags": [
+    "timing",
+    "pins",
+    "reflex",
+    "levels"
+   ],
+   "size_mb": 0.03,
+   "req_7d": 0,
+   "page": "/games/core-ball/",
+   "iframe_src": "/classroom-games-4/core-ball/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/core-ball.webp",
+   "added": "2026-12-28",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/core-ball/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

@@ -1,6 +1,6 @@
 {
  "site": "https://classroomresources.github.io",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "model": "UBGHyper: site repo separate; games move to project repo(s) <=20MB each set; large games stay R2/VPS",
  "games": [
   {
@@ -2651,6 +2651,50 @@
    "thumbnail": "/assets/img/games/exo.webp",
    "added": "2026-12-29",
    "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/exo/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "elastic-face",
+   "title": "Elastic Face",
+   "category": "puzzle-games",
+   "tags": [
+    "face",
+    "stretch",
+    "funny",
+    "toy"
+   ],
+   "size_mb": 0.54,
+   "req_7d": 0,
+   "page": "/games/elastic-face/",
+   "iframe_src": "/classroom-games-4/elastic-face/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/elastic-face.webp",
+   "added": "2026-12-30",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/elastic-face/catalog-cover.webp",
+   "thumbnail_width": 480,
+   "thumbnail_height": 300
+  },
+  {
+   "slug": "helicopter",
+   "title": "Helicopter",
+   "category": "action-games",
+   "tags": [
+    "helicopter",
+    "cave",
+    "flying",
+    "reflex"
+   ],
+   "size_mb": 6.73,
+   "req_7d": 0,
+   "page": "/games/helicopter/",
+   "iframe_src": "/classroom-games-4/helicopter/",
+   "repo": "classroom-games-4",
+   "games_repo": "classroom-games-4",
+   "thumbnail": "/assets/img/games/helicopter.webp",
+   "added": "2026-12-30",
+   "thumbnail_source": "https://assets.unblockedgamesclassroom.com/games/mirror/helicopter/catalog-cover.webp",
    "thumbnail_width": 480,
    "thumbnail_height": 300
   }

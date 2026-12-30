@@ -1,7 +1,7 @@
 {
   "site": "https://classroomresources.github.io",
-  "updated": "2026-12-29",
-  "count": 130,
+  "updated": "2026-12-30",
+  "count": 132,
   "games": [
     {
       "slug": "subway-surfers",
@@ -1882,6 +1882,38 @@
       "added": "2026-12-29",
       "thumbnail": "https://classroomresources.github.io/assets/img/games/exo.webp",
       "player_url": "/classroom-games-4/exo/"
+    },
+    {
+      "slug": "elastic-face",
+      "title": "Elastic Face",
+      "url": "https://classroomresources.github.io/games/elastic-face/",
+      "category": "puzzle-games",
+      "tags": [
+        "face",
+        "stretch",
+        "funny",
+        "toy"
+      ],
+      "controls": "Mouse click and drag: Pull and stretch the skin; Release mouse: Let the face wobble back; Quality: Medium / High: Change graphics quality",
+      "added": "2026-12-30",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/elastic-face.webp",
+      "player_url": "/classroom-games-4/elastic-face/"
+    },
+    {
+      "slug": "helicopter",
+      "title": "Helicopter",
+      "url": "https://classroomresources.github.io/games/helicopter/",
+      "category": "action-games",
+      "tags": [
+        "helicopter",
+        "cave",
+        "flying",
+        "reflex"
+      ],
+      "controls": "Hold mouse button: Climb up; Release mouse button: Sink down; Click: Start and restart after a crash",
+      "added": "2026-12-30",
+      "thumbnail": "https://classroomresources.github.io/assets/img/games/helicopter.webp",
+      "player_url": "/classroom-games-4/helicopter/"
     }
   ]
 }

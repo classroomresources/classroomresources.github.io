@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Unblocked Games Classroom — Juegos nuevos</title>
 <link href="https://classroomresources.github.io/es-mx/feed.xml" rel="self"/><link href="https://classroomresources.github.io/es-mx/"/>
-<id>https://classroomresources.github.io/es-mx/feed.xml</id><updated>2026-12-29T00:00:00Z</updated>
+<id>https://classroomresources.github.io/es-mx/feed.xml</id><updated>2026-12-30T00:00:00Z</updated>
 <author><name>Unblocked Games Classroom</name></author>
+<entry>
+<title>Elastic Face</title>
+<link href="https://classroomresources.github.io/es-mx/games/elastic-face/"/><id>https://classroomresources.github.io/es-mx/games/elastic-face/</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<summary>Puzzle Games game for school Chromebooks. Free in the browser, no download. Controls: Clic y arrastrar con el mouse: Tirar y estirar la piel; Soltar el mouse: Dejar que la cara vuelva temblando; Quality: Medium / High: Cambiar la calidad gráfica</summary>
+</entry>
+<entry>
+<title>Helicopter</title>
+<link href="https://classroomresources.github.io/es-mx/games/helicopter/"/><id>https://classroomresources.github.io/es-mx/games/helicopter/</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<summary>Action Games game for school Chromebooks. Free in the browser, no download. Controls: Mantener el botón del mouse: Subir; Soltar el botón del mouse: Bajar; Clic: Empezar y reintentar tras chocar</summary>
+</entry>
 <entry>
 <title>Bit Planes</title>
 <link href="https://classroomresources.github.io/es-mx/games/bit-planes/"/><id>https://classroomresources.github.io/es-mx/games/bit-planes/</id>
